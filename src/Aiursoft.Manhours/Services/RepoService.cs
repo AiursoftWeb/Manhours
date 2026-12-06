@@ -198,11 +198,8 @@ public class RepoService(
         string repoName,
         string workPath)
     {
-        logger.LogInformation("Getting commits for repo: {Repo} on {Path}", repoName, workPath);
-        var commits = await workspaceManager.GetCommits(workPath);
-
-        logger.LogInformation("Calculating work time for repo: {Repo} on {Path}", repoName, workPath);
-        return WorkTimeService.CalculateWorkTime(commits);
+        logger.LogInformation("Streaming commits and calculating work time for repo: {Repo} on {Path}", repoName, workPath);
+        return await WorkTimeService.CalculateWorkTimeFromGitRepoAsync(workPath);
     }
 
     /// <summary>
@@ -334,17 +331,18 @@ public class RepoService(
             // Ensure repo is on disk and fresh
             await EnsureRepoFreshOnDisk(repoName, repoUrl, workPath);
 
-            logger.LogInformation("Getting commits for repo: {Repo} on {Path}", repoName, workPath);
-            var commits = await workspaceManager.GetCommits(workPath);
-
-            logger.LogInformation("Calculating work time for repo: {Repo} on {Path} in range {Start} to {End}",
+            var isWhitelisted = await whitelistService.IsWhitelistedAsync(repoUrl);
+            logger.LogInformation("Streaming commits for repo: {Repo} on {Path} in range {Start} to {End}",
                 repoName, workPath, startDate, endDate);
-            var stats = WorkTimeService.CalculateWorkTimeInRange(commits, startDate, endDate);
+            var (stats, totalStats) = await WorkTimeService.CalculateWorkTimeInRangeFromGitRepoAsync(
+                workPath,
+                startDate,
+                endDate,
+                includeTotalStats: isWhitelisted);
 
             // Update total stats in DB — only for whitelisted repos
-            if (await whitelistService.IsWhitelistedAsync(repoUrl))
+            if (isWhitelisted && totalStats != null)
             {
-                var totalStats = WorkTimeService.CalculateWorkTime(commits);
                 await UpdateRepoStatsAsync(repoUrl, totalStats);
             }
 

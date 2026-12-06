@@ -55,6 +55,7 @@ public class OriginFailureTests : TestBase
     [DataRow("fatal: unable to access 'https://example.test/repo.git/': GnuTLS, handshake failed: Internal error", "svg")]
     [DataRow("gnutls_handshake() failed: The TLS connection was non-properly terminated.", "git")]
     [DataRow("SSL certificate problem: certificate has expired", "svg")]
+    [DataRow("Cloning into bare repository '.'...\nremote: Not Found\nfatal: repository 'https://github.com/settings.git/' not found", "svg")]
     public async Task SimulatedOriginFailureProducesBadgeAndNoHighSeverityLogs(string failure, string extension)
     {
         var capture = new CaptureProvider();
@@ -101,6 +102,9 @@ public class OriginFailureTests : TestBase
     [DataRow("The requested URL returned error: 401")]
     [DataRow("The requested URL returned error: 403")]
     [DataRow("repository not found")]
+    [DataRow("remote: Not Found")]
+    [DataRow("fatal: repository 'https://github.com/settings.git/' not found")]
+    [DataRow("fatal: repository 'https://example.test/missing.git/' does not exist")]
     [DataRow("Connection timed out")]
     [DataRow("GnuTLS, handshake failed: Internal error")]
     [DataRow("gnutls_handshake() failed: The TLS connection was non-properly terminated.")]

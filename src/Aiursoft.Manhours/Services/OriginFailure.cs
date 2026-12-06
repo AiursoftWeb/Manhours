@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using Aiursoft.GitRunner.Exceptions;
 
 namespace Aiursoft.Manhours.Services;
@@ -5,6 +6,10 @@ namespace Aiursoft.Manhours.Services;
 // Only classify failures from the remote operation, not arbitrary local Git or application errors.
 public static class OriginFailure
 {
+    private static readonly Regex MissingRepositoryRegex = new(
+        @"fatal:\s+repository\s+'[^']+'\s+(not found|does not exist)",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
     public static bool IsOriginFailure(Exception exception)
     {
         if (exception is not GitCommandException git)
@@ -30,11 +35,13 @@ public static class OriginFailure
             "openssl ssl_connect", "tls connect error",
             "authentication failed", "authentication required", "could not read username",
             "terminal prompts disabled", "repository not found", "repository does not exist",
+            "remote: not found",
             "returned error: 401", "returned error: 403", "returned error: 404",
             "the requested url returned error: 401", "the requested url returned error: 403",
             "the requested url returned error: 404", "access denied", "permission denied"
         ];
-        return markers.Any(marker => output.Contains(marker, StringComparison.OrdinalIgnoreCase));
+        return markers.Any(marker => output.Contains(marker, StringComparison.OrdinalIgnoreCase)) ||
+               MissingRepositoryRegex.IsMatch(output);
     }
 }
 

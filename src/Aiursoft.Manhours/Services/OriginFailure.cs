@@ -31,7 +31,9 @@ public static class OriginFailure
             // TLS 连接失败属于远端访问失败，不应删除本地仓库后重试。
             "gnutls, handshake failed", "gnutls_handshake() failed", "gnutls recv error",
             "ssl connect error", "ssl connection timeout", "ssl certificate problem",
-            "server certificate verification failed", "ssl peer certificate",
+            "ssl certificate verification failed", "server certificate verification failed",
+            "certificate verify failed", "certificate has expired", "self-signed certificate",
+            "ssl peer certificate",
             "openssl ssl_connect", "tls connect error",
             "authentication failed", "authentication required", "could not read username",
             "terminal prompts disabled", "repository not found", "repository does not exist",

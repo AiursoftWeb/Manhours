@@ -55,6 +55,7 @@ public class OriginFailureTests : TestBase
     [DataRow("fatal: unable to access 'https://example.test/repo.git/': GnuTLS, handshake failed: Internal error", "svg")]
     [DataRow("gnutls_handshake() failed: The TLS connection was non-properly terminated.", "git")]
     [DataRow("SSL certificate problem: certificate has expired", "svg")]
+    [DataRow("fatal: unable to access 'https://example.test/repo.git/': SSL certificate verification failed: certificate has expired. (CAfile: /etc/ssl/certs/ca-certificates.crt CRLfile: none)", "svg")]
     [DataRow("Cloning into bare repository '.'...\nremote: Not Found\nfatal: repository 'https://github.com/settings.git/' not found", "svg")]
     public async Task SimulatedOriginFailureProducesBadgeAndNoHighSeverityLogs(string failure, string extension)
     {
@@ -113,6 +114,8 @@ public class OriginFailureTests : TestBase
     [DataRow("SSL connection timeout")]
     [DataRow("SSL certificate problem: unable to get local issuer certificate")]
     [DataRow("server certificate verification failed. CAfile: none CRLfile: none")]
+    [DataRow("SSL certificate verification failed: certificate has expired. (CAfile: /etc/ssl/certs/ca-certificates.crt CRLfile: none)")]
+    [DataRow("certificate verify failed: self-signed certificate in certificate chain")]
     [DataRow("SSL peer certificate or SSH remote key was not OK")]
     [DataRow("OpenSSL SSL_connect: SSL_ERROR_SYSCALL")]
     [DataRow("TLS connect error: error:0A000126:SSL routines::unexpected eof while reading")]

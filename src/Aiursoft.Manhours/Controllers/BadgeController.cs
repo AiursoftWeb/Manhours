@@ -15,19 +15,34 @@ public class BadgeController(
     UserManager<User> userManager)
     : Controller
 {
+    private const int MaxRepoLength = 500;
+    private const int MaxSegmentLength = 200;
     private static readonly Regex RepoNameRegex = new("^[a-zA-Z0-9._/-]+$", RegexOptions.Compiled);
     private static readonly string[] ValidExtensions = ["git", "svg", "json", "html"];
 
     [Route("r/{**repo}")]
-    public async Task<IActionResult> RenderRepo([FromRoute] string repo, [FromQuery] int page = 1)
+    public async Task<IActionResult> RenderRepo([FromRoute] string? repo, [FromQuery] int page = 1)
     {
-        var extension = repo.Split('.').LastOrDefault();
-        if (string.IsNullOrWhiteSpace(extension) || !ValidExtensions.Contains(extension.ToLowerInvariant()))
+        if (string.IsNullOrWhiteSpace(repo) || repo.Length > MaxRepoLength)
+        {
+            logger.LogInformation("Invalid repo (empty or too long): {Length}", repo?.Length ?? 0);
+            return NotFound();
+        }
+
+        var lastDot = repo.LastIndexOf('.');
+        if (lastDot < 0 || lastDot == repo.Length - 1)
+        {
+            logger.LogInformation("Invalid extension in repo: {Repo}", repo);
+            return NotFound();
+        }
+
+        var extension = repo[(lastDot + 1)..];
+        var lowerExtension = extension.ToLowerInvariant();
+        if (!ValidExtensions.Contains(lowerExtension))
         {
             logger.LogInformation("Invalid extension: {Extension}", extension);
             return NotFound();
         }
-        var lowerExtension = extension.ToLowerInvariant();
 
         // Trim path splitters
         repo = repo.Replace('\\', '/').Trim('/');
@@ -35,7 +50,7 @@ public class BadgeController(
         // Trim HTTPS
         if (repo.StartsWith("https://", StringComparison.OrdinalIgnoreCase))
         {
-            repo = repo["https://".Length..];
+            repo = repo["https://".Length..].Trim('/');
         }
 
         // Don't allow '..'
@@ -58,8 +73,23 @@ public class BadgeController(
             return BadRequest("Invalid characters in repo name.");
         }
 
+        var suffixLength = extension.Length + 1;
+        if (repo.Length <= suffixLength)
+        {
+            logger.LogInformation("Invalid repo (missing path before extension): {Repo}", repo);
+            return NotFound();
+        }
+
         var repoWithoutExtension =
-            repo[..(repo.Length - extension.Length - 1)].ToLowerInvariant().Trim().TrimEnd('/');
+            repo[..(repo.Length - suffixLength)].ToLowerInvariant().Trim().TrimEnd('/');
+
+        if (string.IsNullOrWhiteSpace(repoWithoutExtension) ||
+            !repoWithoutExtension.Contains('/', StringComparison.Ordinal) ||
+            repoWithoutExtension.Split('/').Any(segment => segment.Length > MaxSegmentLength))
+        {
+            logger.LogInformation("Invalid repo (incomplete or oversized path segment): {Repo}", repo);
+            return NotFound();
+        }
 
         logger.LogInformation("Requesting repo: {Repo}", repoWithoutExtension);
         var repoUrl = $"https://{repoWithoutExtension}.git";
@@ -134,7 +164,8 @@ public class BadgeController(
 
             // Pagination
             const int pageSize = 50;
-            page = Math.Max(1, page);
+            var maxPage = Math.Max(1, (totalContributors + pageSize - 1) / pageSize);
+            page = Math.Clamp(page, 1, maxPage);
             var pagedContributors = allContributors
                 .Skip((page - 1) * pageSize)
                 .Take(pageSize)

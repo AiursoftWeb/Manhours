@@ -341,4 +341,48 @@ public class BadgeControllerTests
         Assert.Contains("42", svg);
         Assert.DoesNotContain("error", svg);
     }
+
+    [TestMethod]
+    [DataRow("/r")]
+    [DataRow("/r/")]
+    [DataRow("/r/.svg")]
+    [DataRow("/r/a/.svg")]
+    [DataRow("/r/https://a/.svg")]
+    [DataRow("/r/https://.svg")]
+    public async Task GetBadgeWithEmptyOrIncompleteRepoReturnsNotFound(string path)
+    {
+        var response = await _http.GetAsync(path);
+        Assert.AreEqual(HttpStatusCode.NotFound, response.StatusCode);
+    }
+
+    [TestMethod]
+    [DataRow(260)]
+    [DataRow(520)]
+    public async Task GetBadgeWithOverlyLongRepoReturnsNotFound(int segmentLength)
+    {
+        var path = "/r/github.com/aiursoftweb/" + new string('a', segmentLength) + ".svg";
+        var response = await _http.GetAsync(path);
+        Assert.AreEqual(HttpStatusCode.NotFound, response.StatusCode);
+    }
+
+    [TestMethod]
+    public async Task GetBadgeHtmlWithOverflowingPageClampsSafely()
+    {
+        const string repoName = "gitlab.aiursoft.com/aiursoft/page-overflow-test";
+        var stats = new RepoStats
+        {
+            TotalWorkTime = TimeSpan.FromHours(10),
+            Contributors =
+            [
+                new ContributorStat { Name = "OnlyContributor", Email = "only@example.com", WorkTime = TimeSpan.FromHours(10) }
+            ]
+        };
+        var cache = _server!.Services.GetRequiredService<IMemoryCache>();
+        cache.Set($"RepoStatsFullMemory_https://{repoName}.git", stats);
+
+        var response = await _http.GetAsync($"/r/{repoName}.html?page={int.MaxValue}");
+        Assert.AreEqual(HttpStatusCode.OK, response.StatusCode);
+        var html = await response.Content.ReadAsStringAsync();
+        Assert.Contains("OnlyContributor", html);
+    }
 }

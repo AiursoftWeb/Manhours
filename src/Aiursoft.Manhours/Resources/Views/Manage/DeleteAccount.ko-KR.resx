@@ -34,7 +34,7 @@
     <value>계정 데이터 삭제</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>이 작업은 서버에서 귀하의 모든 데이터를 영구적으로 삭제합니다. 여기에는 프로필, 댓글, 좋아요 및 즐겨찾기가 포함됩니다. 이 작업은 되돌릴 수 없습니다.</value>
+    <value>이 작업은 서버에서 모든 사용자 데이터를 영구적으로 삭제합니다. 여기에는 프로필, 댓글, 좋아요 및 즐겨찾기가 포함됩니다. 이 작업은 되돌릴 수 없습니다.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>네, 내 계정 삭제하기</value>

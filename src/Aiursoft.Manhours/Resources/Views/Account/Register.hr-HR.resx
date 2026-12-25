@@ -28,10 +28,10 @@
     <value>Potvrdite svoju lozinku</value>
   </data>
   <data name="Create Account" xml:space="preserve">
-    <value>Stvori račun</value>
+    <value>Izradi račun</value>
   </data>
   <data name="Create a password" xml:space="preserve">
-    <value>Kreirajte lozinku</value>
+    <value>Izradite lozinku</value>
   </data>
   <data name="Email Address" xml:space="preserve">
     <value>E-mail adresa</value>
@@ -40,7 +40,7 @@
     <value>Unesite svoju e-mail adresu</value>
   </data>
   <data name="Get Started" xml:space="preserve">
-    <value>Započni</value>
+    <value>Počnite</value>
   </data>
   <data name="Join us now to start your journey." xml:space="preserve">
     <value>Pridružite nam se odmah i započnite svoje putovanje.</value>
@@ -49,7 +49,7 @@
     <value>Lozinka</value>
   </data>
   <data name="Sign in" xml:space="preserve">
-    <value>Prijavi se</value>
+    <value>Prijava</value>
   </data>
 
 </root>

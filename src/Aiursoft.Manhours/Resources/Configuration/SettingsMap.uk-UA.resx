@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Дозволити користувачеві змінювати прізвисько</value>
+    <value>Дозволити користувачеві змінювати нікнейм</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Дозволити користувачам змінювати свій прізвисько на сторінці керування профілем.</value>
+    <value>Дозволити користувачам змінювати свій нікнейм на сторінці керування профілем.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL домашньої сторінки бренду</value>
@@ -49,7 +49,7 @@
     <value>Домени білого списку репозиторіїв</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Номер ліцензії ICP для користувачів Китайської Народної Республіки. Залиште порожнім, щоб приховати.</value>
+    <value>Номер ліцензії ICP для користувачів материкового Китаю. Залиште порожнім, щоб приховати.</value>
   </data>
   <data name="The URL of the company or project. E.g. https://www.aiursoft.com" xml:space="preserve">
     <value>URL компанії або проекту. Наприклад: https://www.aiursoft.com</value>
@@ -61,10 +61,10 @@
     <value>Назва бренду компанії або проекту. Наприклад: Aiursoft.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Логотип проекту, який відображається в навбарі та підвалі. Підтримується jpg, png, svg.</value>
+    <value>Логотип проекту, який відображається в навбарі та футері. Підтримується jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Назва проекту, яка відображається на фронтенді.</value>
+    <value>Назва проекту, що відображається на фронтенді.</value>
   </data>
 
 </root>

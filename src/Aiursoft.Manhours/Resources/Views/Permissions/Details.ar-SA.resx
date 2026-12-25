@@ -31,13 +31,13 @@
     <value>البريد الإلكتروني</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>لا توجد أدوار تحتوي على هذه الصلاحية.</value>
+    <value>لا توجد أدوار تمتلك هذا الإذن.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>لا يوجد مستخدمين يمتلكون هذه الصلاحية.</value>
+    <value>لا يوجد مستخدمون لديهم هذا الإذن.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>تفاصيل الصلاحية</value>
+    <value>تفاصيل الإذن</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
     <value>معلومات الصلاحية</value>
@@ -52,19 +52,19 @@
     <value>اسم الدور</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>الأدوار التي تم منحها هذه الصلاحية</value>
+    <value>الأدوار التي تمتلك هذا الإذن</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>الأدوار التالية تم منحها هذه الصلاحية.</value>
+    <value>تم منح الأدوار التالية هذا الإذن.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>المستخدمون التاليون لديهم هذا الصلاحية من خلال عضويتهم في الأدوار.</value>
+    <value>يتمتع المستخدمون التاليون بهذا الإذن من خلال عضويتهم في الأدوار.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>اسم المستخدم</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
-    <value>المستخدمون الذين لديهم هذه الصلاحية</value>
+    <value>المستخدمون الذين لديهم هذا الإذن</value>
   </data>
 
 </root>

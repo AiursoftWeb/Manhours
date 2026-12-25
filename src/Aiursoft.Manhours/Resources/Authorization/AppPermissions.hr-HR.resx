@@ -25,16 +25,16 @@
     <value>Dodaj nove korisnike</value>
   </data>
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
-    <value>Omogućuje dodjelu ili uklanjanje uloga za bilo kojeg korisnika.</value>
+    <value>Omogućuje dodjeljivanje ili uklanjanje uloga za bilo kojeg korisnika.</value>
   </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
-    <value>Omogućuje izmjenu imena uloga i njihovih dodijeljenih dopuštenja.</value>
+    <value>Omogućuje izmjenu imena uloga i njihovih dodijeljenih dozvola.</value>
   </data>
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
-    <value>Omogućuje izmjenu korisničkih podataka, poput e-pošte i uloga, te može i ponovno postaviti korisničke lozinke.</value>
+    <value>Omogućuje izmjenu korisničkih podataka poput e-pošte i uloga, te omogućuje i ponovno postavljanje korisničkih lozinki.</value>
   </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
-    <value>Dozvolava trajno brisanje uloga.</value>
+    <value>Omogućuje trajno brisanje uloga.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Omogućuje trajno brisanje korisničkih računa.</value>
@@ -43,7 +43,7 @@
     <value>Omogućuje pregled i izmjenu globalnih postavki aplikacije.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
-    <value>Omogućuje pregled informacija i postavki sustavne razine.</value>
+    <value>Omogućuje pregled informacija i postavki na razini sustava.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
     <value>Omogućuje pregled nadzorne ploče pozadinskih poslova i upravljanje poslovima.</value>
@@ -55,7 +55,7 @@
     <value>Omogućuje pregled popisa svih korisnika.</value>
   </data>
   <data name="Allows viewing the list of roles and their assigned permissions." xml:space="preserve">
-    <value>Omogućuje pregled popisa uloga i njihovih dodijeljenih dozvola.</value>
+    <value>Omogućuje pregled popisa uloga i njihovih dodijeljenih dopuštenja.</value>
   </data>
   <data name="Assign Roles to Users" xml:space="preserve">
     <value>Dodijeli uloge korisnicima</value>
@@ -70,16 +70,16 @@
     <value>Uredi informacije o ulozi</value>
   </data>
   <data name="Edit User Information" xml:space="preserve">
-    <value>Uredi korisničke podatke</value>
+    <value>Uređivanje korisničkih informacija</value>
   </data>
   <data name="Grants permission to create new roles." xml:space="preserve">
     <value>Daje dopuštenje za stvaranje novih uloga.</value>
   </data>
   <data name="Grants permission to create new user accounts." xml:space="preserve">
-    <value>Odobrava dopuštenje za kreiranje novih korisničkih računa.</value>
+    <value>Odobrava dopuštenje za stvaranje novih korisničkih računa.</value>
   </data>
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
-    <value>Daje dopuštenje za ponovno pokretanje instance aplikacije. Može uzrokovati prekide dostupnosti, ali će se sve postavke i predmemori ponovno učitati.</value>
+    <value>Dodjeljuje dopuštenje za ponovno pokretanje instance aplikacije. Može uzrokovati prekide dostupnosti, ali će se sve postavke i predmemorija ponovno učitati.</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>Upravljanje globalnim postavkama</value>
@@ -97,10 +97,10 @@
     <value>Ponovno pokreni ovu aplikaciju</value>
   </data>
   <data name="View Background Jobs" xml:space="preserve">
-    <value>Prikaži pozadinske poslove</value>
+    <value>Pregled pozadinskih poslova</value>
   </data>
   <data name="View System Context" xml:space="preserve">
-    <value>Prikaz konteksta sustava</value>
+    <value>Pregled konteksta sustava</value>
   </data>
 
 </root>

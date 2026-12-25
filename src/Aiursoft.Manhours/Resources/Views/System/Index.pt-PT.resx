@@ -70,7 +70,7 @@
     <value>Modo GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Número de Alças</value>
+    <value>Nº de identificadores</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Cabeçalho</value>
@@ -82,7 +82,7 @@
     <value>É HTTPS</value>
   </data>
   <data name="Local Port" xml:space="preserve">
-    <value>Porto Local</value>
+    <value>Porta Local</value>
   </data>
   <data name="Machine Name" xml:space="preserve">
     <value>Nome da Máquina</value>
@@ -163,7 +163,7 @@
     <value>Isto irá encerrar a aplicação de forma controlada. Espera-se que um gestor de processos a reinicie.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>Número de Fios de Execução</value>
+    <value>Número de Threads</value>
   </data>
   <data name="Uptime" xml:space="preserve">
     <value>Tempo de atividade</value>

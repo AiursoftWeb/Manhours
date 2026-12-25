@@ -34,7 +34,7 @@
     <value>त्रुटि।</value>
   </data>
   <data name="If you believe you should have access, please contact your system administrator. Or try signing out and signing in again." xml:space="preserve">
-    <value>यदि आपको लगता है कि आपको पहुंच की आवश्यकता है, तो कृपया अपने सिस्टम प्रबंधक से संपर्क करें। या फिर लॉग आउट करें और फिर से लॉग इन करने का प्रयास करें।</value>
+    <value>यदि आपको लगता है कि आपको पहुंच के अधिकार होने चाहिए, तो कृपया अपने सिस्टम प्रबंधक से संपर्क करें। या फिर लॉग आउट करें और फिर से लॉग इन करने का प्रयास करें।</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
     <value>कृपया URL की जाँच करें और फिर से प्रयास करें। यदि आपको लगता है कि यह सर्वर त्रुटि है, तो कृपया सपोर्ट से संपर्क करें।</value>
@@ -64,7 +64,7 @@
     <value>हमें खेद है, आपके अनुरोध को संसाधित करते समय कुछ गलत हो गया।</value>
   </data>
   <data name="Your browser sent a request that this server could not understand." xml:space="preserve">
-    <value>आपका ब्राउज़र एक अनुरोध भेजा जिसे इस सर्वर ने समझ नहीं पाया।</value>
+    <value>आपके ब्राउज़र ने एक ऐसा अनुरोध भेजा जिसे यह सर्वर समझ नहीं सका।</value>
   </data>
 
 </root>

@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>परमिशन्स पर वापस जाएं</value>
+    <value>अनुमतियों पर वापस जाएं</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>विवरण</value>
   </data>
   <data name="Display Name" xml:space="preserve">
-    <value>प्रदर्शन नाम</value>
+    <value>प्रदर्शित नाम</value>
   </data>
   <data name="Email" xml:space="preserve">
     <value>ईमेल</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>इस अधिकार के लिए कोई भी भूमिका नहीं है।</value>
+    <value>किसी भी भूमिका के पास यह अनुमति नहीं है।</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>कोई उपयोगकर्ता इस अनुमति के साथ नहीं है।</value>
+    <value>किसी भी उपयोगकर्ता के पास यह अनुमति नहीं है।</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>अनुमति विवरण</value>
@@ -46,25 +46,25 @@
     <value>अनुमति कुंजी</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>अनुमति नाम</value>
+    <value>अनुमति का नाम</value>
   </data>
   <data name="Role Name" xml:space="preserve">
-    <value>भूमिका नाम</value>
+    <value>भूमिका का नाम</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>इस अनुमति के साथ कार्यभार</value>
+    <value>इस अनुमति वाली भूमिकाएँ</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>निम्नलिखित भूमिकाओं को इस अनुमति दे दी गई है।</value>
+    <value>निम्नलिखित भूमिकाओं को यह अनुमति प्रदान की गई है।</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>निम्नलिखित उपयोगकर्ता अपनी भूमिका सदस्यता के माध्यम से इस अनुमति के साथ हैं।</value>
+    <value>निम्नलिखित उपयोगकर्ताओं को उनकी भूमिका सदस्यता के माध्यम से यह अनुमति प्राप्त है।</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>उपयोगकर्ता नाम</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
-    <value>इस अनुमति के साथ उपयोगकर्ता</value>
+    <value>इस अनुमति वाले उपयोगकर्ता</value>
   </data>
 
 </root>

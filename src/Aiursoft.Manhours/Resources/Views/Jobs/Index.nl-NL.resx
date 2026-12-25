@@ -31,7 +31,7 @@
     <value>Geannuleerd</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Maakt testjobs aan in verschillende wachtrijen (15-30s slaap, 10% foutenpercentage). Jobs in verschillende wachtrijen worden parallel uitgevoerd.</value>
+    <value>Maakt testtaken aan in verschillende wachtrijen (15-30s wachttijd, 10% foutpercentage). Taken in verschillende wachtrijen worden parallel uitgevoerd.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Mislukt</value>
@@ -43,16 +43,16 @@
     <value>Taaknaam</value>
   </data>
   <data name="Last run" xml:space="preserve">
-    <value>Laatst uitgevoerd</value>
+    <value>Laatste uitvoering</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>Bewaak en beheer achtergrondtaakwachtrijen en hun uitvoeringsstatus.</value>
+    <value>Monitor en beheer achtergrondtaakwachtrijen en hun uitvoeringsstatus.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Bewerk en beheer achtergrondtaakwachtrijen. Voer een geregistreerde taak handmatig uit of laat de scheduler deze automatisch uitvoeren.</value>
+    <value>Monitor en beheer achtergrondtaakwachtrijen. Start elke geregistreerde taak handmatig of laat de scheduler deze automatisch uitvoeren.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
-    <value>Nog niet uitgevoerd</value>
+    <value>Niet uitgevoerd</value>
   </data>
   <data name="New Job A" xml:space="preserve">
     <value>Nieuwe taak A</value>
@@ -67,7 +67,7 @@
     <value>Geen taken</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
-    <value>Er zijn geen taken uitgevoerd in het laatste uur.</value>
+    <value>Er zijn in het laatste uur geen taken uitgevoerd.</value>
   </data>
   <data name="Pending" xml:space="preserve">
     <value>Wachten</value>
@@ -85,7 +85,7 @@
     <value>In wachtrij gezet op</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Recent Execution History</value>
+    <value>Recente uitvoeringsgeschiedenis</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>Geregistreerde taken</value>
@@ -97,7 +97,7 @@
     <value>Succes</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
-    <value>Nu uitvoeren</value>
+    <value>Nu activeren</value>
   </data>
   <data name="last hour" xml:space="preserve">
     <value>laatste uur</value>

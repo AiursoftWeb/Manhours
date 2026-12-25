@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Benutzer dürfen Nickname anpassen</value>
+    <value>Benutzer-Nickname bearbeiten erlauben</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Benutzern erlauben, ihren Spitznamen auf der Seite zur Profilverwaltung anzupassen.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Brand-Startseite-URL</value>
+    <value>Marken-Startseiten-URL</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Markenname</value>
@@ -40,16 +40,16 @@
     <value>Nur Repositories aus diesen Domains werden in der Datenbank gespeichert und in die Statistik einbezogen. Trennen Sie mehrere Domains mit Semikolons (;). Repositories aus anderen Domains können weiterhin Badges generieren, werden aber nicht gespeichert. Standard: github.com;gitlab.com</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>Projekt-Logo</value>
+    <value>Projektlogo</value>
   </data>
   <data name="Project Name" xml:space="preserve">
-    <value>Projekttitel</value>
+    <value>Projektname</value>
   </data>
   <data name="Repo Whitelist Domains" xml:space="preserve">
     <value>Repo-Whitelist-Domains</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Die ICP-Lizenznummer für Nutzer in der VR China. Leer lassen, um sie auszublenden.</value>
+    <value>Die ICP-Lizenznummer für Nutzer in der Volksrepublik China. Leer lassen, um sie auszublenden.</value>
   </data>
   <data name="The URL of the company or project. E.g. https://www.aiursoft.com" xml:space="preserve">
     <value>Die URL des Unternehmens oder Projekts. Zum Beispiel: https://www.aiursoft.com</value>

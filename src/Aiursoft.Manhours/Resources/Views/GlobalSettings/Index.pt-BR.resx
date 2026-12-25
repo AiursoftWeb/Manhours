@@ -43,7 +43,7 @@
     <value>Configurações Globais</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Gerenciar configurações globais do aplicativo. Substituições de configuração são somente leitura.</value>
+    <value>Gerenciar configurações globais do aplicativo. As substituições de configuração são somente leitura.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Não configurado</value>
@@ -64,7 +64,7 @@
     <value>Configuração do Sistema</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>Este ajuste é substituído pela configuração.</value>
+    <value>Esta definição é sobrescrita pela configuração.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Valor</value>

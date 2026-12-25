@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>Torna alle autorizzazioni</value>
+    <value>Torna ai Permessi</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Descrizione</value>
@@ -31,40 +31,40 @@
     <value>Email</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Nessun ruolo ha questo permesso.</value>
+    <value>Nessun ruolo ha questa autorizzazione.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>Nessun utente ha questo permesso.</value>
+    <value>Nessun utente ha questa autorizzazione.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Dettagli autorizzazione</value>
+    <value>Dettagli Permesso</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Informazioni sulla permesso</value>
+    <value>Informazioni sull'autorizzazione</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
-    <value>Chiave autorizzazione</value>
+    <value>Chiave Permesso</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Nome autorizzazione</value>
+    <value>Nome Permesso</value>
   </data>
   <data name="Role Name" xml:space="preserve">
-    <value>Nome ruolo</value>
+    <value>Nome Ruolo</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
     <value>Ruoli con questa autorizzazione</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>I seguenti ruoli hanno ricevuto questo permesso.</value>
+    <value>I seguenti ruoli hanno ottenuto questa autorizzazione.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>I seguenti utenti hanno questo permesso tramite i loro incarichi.</value>
+    <value>Gli utenti seguenti hanno questa autorizzazione tramite l'appartenenza ai loro ruoli.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Nome utente</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
-    <value>Utenti con questo permesso</value>
+    <value>Utenti con questa autorizzazione</value>
   </data>
 
 </root>

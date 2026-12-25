@@ -34,7 +34,7 @@
     <value>Удалить данные аккаунта</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Это действие навсегда удалит все ваши данные с наших серверов. Сюда входят ваш профиль, комментарии, лайки и избранные элементы. Это действие нельзя отменить.</value>
+    <value>Это действие навсегда удалит все ваши данные с наших серверов. Сюда входят ваш профиль, комментарии, лайки и избранное. Это действие нельзя отменить.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>Да, удалить мой аккаунт</value>

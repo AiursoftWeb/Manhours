@@ -49,7 +49,7 @@
     <value>允许查看后台任务仪表板并管理任务。</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>允许查看所有权限及其分配给角色和用户的列表。</value>
+    <value>允许查看所有权限及其对角色和用户的分配列表。</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>允许查看所有用户的列表。</value>

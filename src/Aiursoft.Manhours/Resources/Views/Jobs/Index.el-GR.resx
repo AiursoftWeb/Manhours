@@ -22,7 +22,7 @@
     <value>Ενέργειες</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Background Jobs</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
@@ -31,7 +31,7 @@
     <value>Ακυρώθηκε</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Δημιουργεί δοκιμαστικές εργασίες σε διαφορετικές ουρές (15-30 δευτερόλεπτα ύπνου, 10% ρυθμός αποτυχίας). Οι εργασίες σε διαφορετικές ουρές εκτελούνται παράλληλα.</value>
+    <value>Δημιουργεί δοκιμαστικές εργασίες σε διαφορετικές ουρές (αναμονή 15-30 δευτ., ποσοστό αποτυχίας 10%). Οι εργασίες σε διαφορετικές ουρές εκτελούνται παράλληλα.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Απέτυχε</value>
@@ -49,7 +49,7 @@
     <value>Παρακολουθήστε και διαχειριστείτε ουρές εργασιών στο παρασκήνιο και την κατάσταση εκτέλεσής τους.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Παρακολουθήστε και διαχειριστείτε τις ουρές εργασιών παρασκηνίου. Εκτελέστε οποιαδήποτε εγγεγραμμένη εργασία χειροκίνητα ή αφήστε τον προγραμματιστή να την εκτελέσει αυτόματα.</value>
+    <value>Παρακολούθηση και διαχείριση ουρών εργασιών παρασκηνίου. Εκκινήστε οποιαδήποτε καταχωρημένη εργασία χειροκίνητα ή επιτρέψτε στον προγραμματιστή να την εκτελεί αυτόματα.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Δεν εκτελέστηκε</value>
@@ -58,37 +58,37 @@
     <value>Νέο Έργο Α</value>
   </data>
   <data name="New Job B" xml:space="preserve">
-    <value>Νέο Έργο Β</value>
+    <value>Νέο Έργο B</value>
   </data>
   <data name="No background jobs are registered. Add jobs using services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs." xml:space="preserve">
-    <value>Δεν έχουν εγγραφεί τρέχουσες εργασίες. Προσθέστε εργασίες χρησιμοποιώντας τις services.AddBackgroundJob&lt;TJob&gt;() στο Startup.cs.</value>
+    <value>Δεν έχουν καταχωρηθεί εργασίες παρασκηνίου. Προσθέστε εργασίες χρησιμοποιώντας τις services.AddBackgroundJob&lt;TJob&gt;() στο Startup.cs.</value>
   </data>
   <data name="No jobs" xml:space="preserve">
-    <value>Κανένα εργασίες</value>
+    <value>Καμία εργασία</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
     <value>Δεν έχουν εκτελεστεί εργασίες την τελευταία ώρα.</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Εκκρεμεί</value>
+    <value>Αναμονή</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Εκτέλεση</value>
+    <value>Επεξεργασία</value>
   </data>
   <data name="Queue" xml:space="preserve">
-    <value>Πίνακας</value>
+    <value>Δομή αναμονής</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>Όνομα Ουράς</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>Ουράστηκε στις</value>
+    <value>Προστέθηκε στην Ουρά Στις</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Πρόσφατη Ιστορική Εκτέλεση</value>
+    <value>Πρόσφατο Ιστορικό Εκτελέσεων</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
-    <value>Εγγεγραμμένες Δουλειές</value>
+    <value>Εγγεγραμμένες Εργασίες</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Κατάσταση</value>

@@ -52,7 +52,7 @@
     <value>एप्लिकेशन चलाने के लिए `dotnet run` निष्पादित करें।</value>
   </data>
   <data name="Execute `npm install` at `wwwroot` folder." xml:space="preserve">
-    <value>wwwroot` फोल्डर में `npm install` चलाएँ।</value>
+    <value>`wwwroot` फ़ोल्डर में `npm install` चलाएँ।</value>
   </data>
   <data name="First, install Docker. Then run the following commands in a Linux shell:" xml:space="preserve">
     <value>सबसे पहले Docker स्थापित करें। फिर निम्नलिखित आदेशों को Linux शेल में चलाएं।</value>
@@ -73,7 +73,7 @@
     <value>ManHours एक टूल है जो आपके रिपॉजिटरी के लिए बैज बनाने के लिए उपयोग किया जाता है। एक नए रिपॉजिटरी को स्कैन करते समय, आप इसे बनाने में कितना समय लगा इसे देख सकते हैं। इसे अपने सर्वर पर डेप्लॉय करें, ब्राउज़र में ManHours खोलें, और अपने प्रोजेक्ट्स के लिए बैज तुरंत जनरेट करें।</value>
   </data>
   <data name="Open the `.sln` file." xml:space="preserve">
-    <value>.sln` फ़ाइल खोलें।</value>
+    <value>`.sln` फ़ाइल खोलें।</value>
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>या कस्टम पोर्ट के साथ:</value>

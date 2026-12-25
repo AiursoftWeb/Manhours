@@ -34,10 +34,10 @@
     <value>Radera kontodata</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Denna åtgärd raderar permanent alla dina data från våra servrar. Detta inkluderar din profil, kommentarer, gillanden och favoriter. Denna åtgärd kan inte ångras.</value>
+    <value>Denna åtgärd kommer att radera all din data permanent från våra servrar. Detta inkluderar din profil, kommentarer, gillanden och favoriter. Denna åtgärd kan inte ångras.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>Ja, radera mitt konto</value>
+    <value>Ja, ta bort mitt konto</value>
   </data>
 
 </root>

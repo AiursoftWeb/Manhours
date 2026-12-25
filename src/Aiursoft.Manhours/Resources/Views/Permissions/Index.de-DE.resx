@@ -22,7 +22,7 @@
     <value>Alle Berechtigungen</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
-    <value>Zu Rollen zugewiesen</value>
+    <value>Rollen zugewiesen</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Beschreibung</value>
@@ -40,7 +40,7 @@
     <value>Berechtigungen</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Berechtigungen werden durch die Anwendung definiert und können nicht bearbeitet oder gelöscht werden. Klicken Sie auf eine Berechtigung, um zu sehen, welche Rollen und Benutzer sie haben.</value>
+    <value>Berechtigungen werden von der Anwendung definiert und können nicht bearbeitet oder gelöscht werden. Klicken Sie auf eine Berechtigung, um zu sehen, welche Rollen und Benutzer sie besitzen.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>Benutzer mit Berechtigung</value>
@@ -49,7 +49,7 @@
     <value>Rolle(n)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
-    <value>Benutzer(in)</value>
+    <value>Benutzer</value>
   </data>
 
 </root>

@@ -31,7 +31,7 @@
     <value>E-mail</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Nenhum papel possui esta permissão.</value>
+    <value>Nenhuma função tem esta permissão.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
     <value>Nenhum usuário tem esta permissão.</value>
@@ -43,22 +43,22 @@
     <value>Informações da Permissão</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
-    <value>Chave de Permissão</value>
+    <value>Chave da Permissão</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
     <value>Nome da Permissão</value>
   </data>
   <data name="Role Name" xml:space="preserve">
-    <value>Nome do Papel</value>
+    <value>Nome da Função</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
     <value>Funções com esta Permissão</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Os seguintes papéis receberam esta permissão.</value>
+    <value>As seguintes funções receberam esta permissão.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Os seguintes usuários têm esta permissão por meio de suas associações de função.</value>
+    <value>Os seguintes usuários têm esta permissão por meio de suas associações a funções.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Nome de Usuário</value>

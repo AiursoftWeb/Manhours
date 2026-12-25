@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>Tilbage til tilladelser</value>
+    <value>Tilbage til Tilladelser</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Beskrivelse</value>
@@ -37,16 +37,16 @@
     <value>Ingen brugere har denne tilladelse.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Retningslinjer for tilladelse</value>
+    <value>Tilladelsesdetaljer</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Tilladelsesinformation</value>
+    <value>Tilladelsesoplysninger</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
     <value>Tilladelsesnøgle</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Rettningsnavn</value>
+    <value>Tilladelsesnavn</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Rollenavn</value>
@@ -55,7 +55,7 @@
     <value>Roller med denne tilladelse</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>De følgende roller har fået denne tilladelse.</value>
+    <value>Følgende roller har fået tildelt denne tilladelse.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
     <value>Følgende brugere har denne tilladelse gennem deres rollemedlemskaber.</value>

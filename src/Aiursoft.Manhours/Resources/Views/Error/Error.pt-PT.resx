@@ -34,7 +34,7 @@
     <value>Erro.</value>
   </data>
   <data name="If you believe you should have access, please contact your system administrator. Or try signing out and signing in again." xml:space="preserve">
-    <value>Se acredita que deveria ter acesso, por favor contacte o seu administrador de sistema. Ou tente sair e voltar a iniciar sessão.</value>
+    <value>Se acredita que deveria ter acesso, por favor contacte o seu administrador de sistema. Ou tente sair da sessão e voltar a iniciar sessão.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
     <value>Por favor, verifique o URL e tente novamente. Se acredita que se trata de um erro do servidor, por favor contacte o suporte.</value>
@@ -55,7 +55,7 @@
     <value>Desculpe, não tem as permissões necessárias para aceder a esta página.</value>
   </data>
   <data name="The page you are looking for might have been removed, had its name changed, or is temporarily unavailable." xml:space="preserve">
-    <value>A página que procura poderá ter sido eliminada, ter mudado de nome ou estar temporariamente indisponível.</value>
+    <value>A página que procura poderá ter sido eliminada, ter tido o nome alterado ou estar temporariamente indisponível.</value>
   </data>
   <data name="Try again" xml:space="preserve">
     <value>Tente novamente</value>

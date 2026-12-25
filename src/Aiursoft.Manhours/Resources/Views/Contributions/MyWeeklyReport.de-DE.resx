@@ -49,13 +49,13 @@
     <value>Fleiß-Score</value>
   </data>
   <data name="Easy workload this week. Didn&apos;t the boss assign you tasks?" xml:space="preserve">
-    <value>Leichte Arbeitsbelastung diese Woche. Hat der Chef dir keine Aufgaben gegeben?</value>
+    <value>Leichte Arbeitsbelastung diese Woche. Hat der Chef Ihnen keine Aufgaben zugewiesen?</value>
   </data>
   <data name="From" xml:space="preserve">
     <value>Von</value>
   </data>
   <data name="Good workload. Seems like you are working hard for your ideals and goals." xml:space="preserve">
-    <value>Gute Arbeitsbelastung. Es scheint, als würdest du hart für deine Ideale und Ziele arbeiten.</value>
+    <value>Gute Arbeitsbelastung. Es scheint, dass Sie hart für Ihre Ideale und Ziele arbeiten.</value>
   </data>
   <data name="Hours" xml:space="preserve">
     <value>Stunden</value>
@@ -64,10 +64,10 @@
     <value>Letzte 7 Tage</value>
   </data>
   <data name="Legendary! Your productivity is off the charts." xml:space="preserve">
-    <value>Legendär! Deine Produktivität sprengt alle Maßstäbe.</value>
+    <value>Legendär! Ihre Produktivität sprengt alle Grenzen.</value>
   </data>
   <data name="Mainstay. Very active. Solid workload. No need to do so much." xml:space="preserve">
-    <value>Stütze. Sehr aktiv. Solide Arbeitsbelastung. Muss nicht so viel tun.</value>
+    <value>Stütze des Teams. Sehr aktiv. Solide Arbeitsbelastung. Sie müssen nicht so viel tun.</value>
   </data>
   <data name="Moderate workload. Seems like you are in a great working atmosphere." xml:space="preserve">
     <value>Mäßige Arbeitsbelastung. Es scheint, als ob Sie in einer großartigen Arbeitsatmosphäre sind.</value>
@@ -118,7 +118,7 @@
     <value>Du bist eine Programmiermaschine! Unglaublicher Einsatz.</value>
   </data>
   <data name="Your work this week has just started. How was your vacation? Are you ready to code?" xml:space="preserve">
-    <value>Deine Arbeit diese Woche hat gerade erst begonnen. Wie war dein Urlaub? Bist du bereit zu programmieren?</value>
+    <value>Ihre Arbeit in dieser Woche hat gerade erst begonnen. Wie war Ihr Urlaub? Sind Sie bereit zum Programmieren?</value>
   </data>
 
 </root>

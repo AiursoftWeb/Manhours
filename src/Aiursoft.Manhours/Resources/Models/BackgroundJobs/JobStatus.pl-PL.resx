@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Cancelled" xml:space="preserve">
-    <value>Anulowano</value>
+    <value>Anulowane</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Niepowodzenie</value>
+    <value>Nieudany</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Oczekujący</value>
+    <value>Oczekujące</value>
   </data>
   <data name="Processing" xml:space="preserve">
     <value>Przetwarzanie</value>

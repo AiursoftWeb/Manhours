@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>Terug naar machtigingen</value>
+    <value>Terug naar Machtigingen</value>
   </data>
   <data name="Description" xml:space="preserve">
-    <value>Beschrijving</value>
+    <value>Omschrijving</value>
   </data>
   <data name="Display Name" xml:space="preserve">
     <value>Weergavenaam</value>
@@ -31,19 +31,19 @@
     <value>E-mail</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Geen rollen hebben deze machtiging.</value>
+    <value>Er zijn geen rollen met deze machtiging.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>Geen gebruikers hebben deze machtiging.</value>
+    <value>Er zijn geen gebruikers met deze machtiging.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>Machtigingsdetails</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Toegangsinformatie</value>
+    <value>Machtigingsinformatie</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
-    <value>Toegangssleutel</value>
+    <value>Machtigingssleutel</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
     <value>Machtigingsnaam</value>
@@ -55,10 +55,10 @@
     <value>Rollen met deze machtiging</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>De volgende rollen hebben deze machtiging ontvangen.</value>
+    <value>De volgende rollen hebben deze toestemming gekregen.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>De volgende gebruikers hebben deze machtiging via hun roltoewijzingen.</value>
+    <value>De volgende gebruikers hebben deze rechten via hun roltoewijzingen.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Gebruikersnaam</value>

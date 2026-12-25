@@ -25,7 +25,7 @@
     <value>Διαμορφωμένο</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
-    <value>Ρυθμισμένο - εισάγετε μια νέα τιμή για αντικατάσταση</value>
+    <value>Διαμορφωμένο - εισαγάγετε μια νέα τιμή για αντικατάσταση</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Περιγραφή</value>
@@ -43,7 +43,7 @@
     <value>Καθολικές Ρυθμίσεις</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Διαχείριση των παγκόσμιων ρυθμίσεων της εφαρμογής. Οι επικαλύψεις ρυθμίσεων είναι μόνο για ανάγνωση.</value>
+    <value>Διαχείριση των γενικών ρυθμίσεων της εφαρμογής. Οι επικαλύψεις ρυθμίσεων είναι μόνο για ανάγνωση.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Μη ρυθμισμένο</value>
@@ -61,7 +61,7 @@
     <value>Ρύθμιση</value>
   </data>
   <data name="System Configuration" xml:space="preserve">
-    <value>Σύστημα Ρυθμίσεων</value>
+    <value>Διαμόρφωση Συστήματος</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
     <value>Αυτή η ρύθμιση αντικαθίσταται από τη διαμόρφωση.</value>

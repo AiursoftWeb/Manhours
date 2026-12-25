@@ -31,28 +31,28 @@
     <value>Avbruten</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Skapar testjobb i olika köer (15-30s sömn, 10% felrate). Jobb i olika köer körs parallellt.</value>
+    <value>Skapar testjobb i olika köer (15–30 s paus, 10 % felfrekvens). Jobb i olika köer körs parallellt.</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Misslyckades</value>
+    <value>Misslyckat</value>
   </data>
   <data name="Finished At" xml:space="preserve">
-    <value>Slutat vid</value>
+    <value>Slutfört kl.</value>
   </data>
   <data name="Job Name" xml:space="preserve">
     <value>Jobbnamn</value>
   </data>
   <data name="Last run" xml:space="preserve">
-    <value>Senaste körning</value>
+    <value>Senast körd</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>Övervaka och hantera bakgrundsjobbköer och deras utförandestatus.</value>
+    <value>Övervaka och hantera köer för bakgrundsjobb och deras körningsstatus.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Övervaka och hantera köer för bakgrundsjobb. Kör ett godkänt jobb manuellt eller låt schemaläggaren köra det automatiskt.</value>
+    <value>Övervaka och hantera köer för bakgrundsuppgifter. Starta vilken registrerad uppgift som helst manuellt eller låt schemaläggaren köra den automatiskt.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
-    <value>Aldrig utförd</value>
+    <value>Aldrig exekverad</value>
   </data>
   <data name="New Job A" xml:space="preserve">
     <value>Nytt jobb A</value>
@@ -67,25 +67,25 @@
     <value>Inga jobb</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
-    <value>Inga jobb har körts den senaste timmen.</value>
+    <value>Inga jobb har körts under den senaste timmen.</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Väntande</value>
+    <value>Väntar</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Pågår</value>
+    <value>Pågående</value>
   </data>
   <data name="Queue" xml:space="preserve">
     <value>Kö</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>könamn</value>
+    <value>Könamn</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>Köat vid</value>
+    <value>Köad kl.</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Senaste körhistoriken</value>
+    <value>Senaste körhistorik</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>Registrerade jobb</value>
@@ -100,7 +100,7 @@
     <value>Kör nu</value>
   </data>
   <data name="last hour" xml:space="preserve">
-    <value>sista timmen</value>
+    <value>senaste timmen</value>
   </data>
 
 </root>

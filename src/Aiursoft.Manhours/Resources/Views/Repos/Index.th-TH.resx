@@ -43,7 +43,7 @@
     <value>รายการที่ฉันมีส่วนร่วมสูงสุด</value>
   </data>
   <data name="My top hard-working collaborated repositories" xml:space="preserve">
-    <value>คลังรหัสที่ฉันร่วมงานด้วยและขยันที่สุด</value>
+    <value>คลังโค้ดที่ฉันร่วมพัฒนาอย่างหนักที่สุด</value>
   </data>
   <data name="My top repositories" xml:space="preserve">
     <value>คลังเก็บข้อมูลยอดนิยมของฉัน</value>
@@ -79,7 +79,7 @@
     <value>ชั่วโมงรวม</value>
   </data>
   <data name="of" xml:space="preserve">
-    <value>ของ</value>
+    <value>จาก</value>
   </data>
   <data name="repositories" xml:space="preserve">
     <value>ที่เก็บโค้ด</value>

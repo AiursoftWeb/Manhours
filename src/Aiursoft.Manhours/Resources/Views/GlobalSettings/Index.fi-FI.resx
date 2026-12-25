@@ -25,13 +25,13 @@
     <value>Määritetty</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
-    <value>Määritetty - syötä uusi arvo korvaamaan</value>
+    <value>Määritetty – syötä uusi arvo korvaamaan</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Kuvaus</value>
   </data>
   <data name="Disabled" xml:space="preserve">
-    <value>Poissa päältä</value>
+    <value>Poistettu käytöstä</value>
   </data>
   <data name="Enabled" xml:space="preserve">
     <value>Käytössä</value>
@@ -43,7 +43,7 @@
     <value>Yleiset asetukset</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Hallinnoi sovelluksen yleisiä asetuksia. Konfiguraatiomuutokset ovat vain lukuun.</value>
+    <value>Hallitse sovelluksen yleisiä asetuksia. Konfiguraatio-ohitukset ovat vain luku -tilassa.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Ei määritetty</value>
@@ -61,10 +61,10 @@
     <value>Asetus</value>
   </data>
   <data name="System Configuration" xml:space="preserve">
-    <value>Järjestelmäasetukset</value>
+    <value>Järjestelmän asetukset</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>Tämä asetus on ohitettu määrityksellä.</value>
+    <value>Tämä asetus ohitetaan määrityksellä.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Arvo</value>

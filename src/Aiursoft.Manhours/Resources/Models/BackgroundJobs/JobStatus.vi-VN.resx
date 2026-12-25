@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Cancelled" xml:space="preserve">
-    <value>Hủy</value>
+    <value>Đã hủy</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Thất bại</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Đang chờ</value>
+    <value>Đang chờ xử lý</value>
   </data>
   <data name="Processing" xml:space="preserve">
     <value>Đang xử lý</value>

@@ -22,7 +22,7 @@
     <value>关于 ManHours</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
-    <value>提交拉取请求前，请先创建个人分支。</value>
+    <value>提交拉取请求前，请先创建个人 Fork。</value>
   </data>
   <data name="Anywhere" xml:space="preserve">
     <value>任何地方</value>
@@ -133,7 +133,7 @@
     <value>我们很重视您的反馈！您可以通过问题追踪器提交建议或功能请求。</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
-    <value>和默认密码是：</value>
+    <value>默认密码是：</value>
   </data>
 
 </root>

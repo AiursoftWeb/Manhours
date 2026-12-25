@@ -37,10 +37,10 @@
     <value>ไม่ระบุชื่อ</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>งานเบื้องหลัง</value>
+    <value>งานพื้นหลัง</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>คำขอผิดพลาด</value>
+    <value>คำขอไม่ถูกต้อง</value>
   </data>
   <data name="Badge Generator" xml:space="preserve">
     <value>ตัวสร้างป้าย</value>
@@ -109,10 +109,10 @@
     <value>ข้อมูล</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>ข้อผิดพลาดภายในเซิร์ฟเวอร์</value>
+    <value>ข้อผิดพลาดของเซิร์ฟเวอร์ภายใน</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>การถูกล็อก</value>
+    <value>บล็อกการเข้าถึง</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>เข้าสู่ระบบ</value>
@@ -139,7 +139,7 @@
     <value>ไม่พบ</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>รายละเอียดสิทธิ์</value>
+    <value>รายละเอียดสิทธิ์การใช้งาน</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>สิทธิ์การเข้าถึง</value>

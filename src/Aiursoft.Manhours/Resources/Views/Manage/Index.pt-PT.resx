@@ -43,7 +43,7 @@
     <value>Eliminar a sua conta</value>
   </data>
   <data name="Delete your account data" xml:space="preserve">
-    <value>Apagar os dados da sua conta</value>
+    <value>Eliminar os dados da sua conta</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>Palavra-passe</value>
@@ -61,7 +61,7 @@
     <value>Não pode alterar a sua palavra-passe porque a autenticação local está desativada. Por favor, edite o seu perfil no fornecedor de autenticação.</value>
   </data>
   <data name="auth provider" xml:space="preserve">
-    <value>provedor de autenticação</value>
+    <value>fornecedor de autenticação</value>
   </data>
 
 </root>

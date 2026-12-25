@@ -31,25 +31,25 @@
     <value>कोई उपयोगकर्ता नहीं</value>
   </data>
   <data name="Not assigned" xml:space="preserve">
-    <value>असाइन नहीं किया गया</value>
+    <value>नियत नहीं</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>अनुमति नाम</value>
+    <value>अनुमति का नाम</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>अनुमतियाँ</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>अनुमतियाँ एप्लिकेशन द्वारा परिभाषित की जाती हैं और संपादित या हटाई नहीं जा सकती हैं। एक अनुमति पर क्लिक करें ताकि आप देख सकें कि कौन सी भूमिकाएँ और उपयोगकर्ता इसे प्राप्त करते हैं।</value>
+    <value>अनुमतियाँ एप्लिकेशन द्वारा परिभाषित की जाती हैं और उन्हें संपादित या हटाया नहीं जा सकता। यह देखने के लिए कि किन भूमिकाओं और उपयोगकर्ताओं के पास यह है, किसी अनुमति पर क्लिक करें।</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>अनुमति वाले उपयोगकर्ता</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>भूमिका(स)</value>
+    <value>भूमिका(एँ)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
-    <value>उपयोगकर्ता(स)</value>
+    <value>उपयोगकर्ता</value>
   </data>
 
 </root>

@@ -25,13 +25,13 @@
     <value>Eșuat</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Așteptat</value>
+    <value>În așteptare</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Prelucrare</value>
+    <value>În curs de procesare</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Succes</value>
+    <value>Reușită</value>
   </data>
 
 </root>

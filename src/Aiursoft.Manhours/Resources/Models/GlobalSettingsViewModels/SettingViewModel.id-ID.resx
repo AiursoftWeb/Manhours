@@ -52,7 +52,7 @@
     <value>{0} wajib diisi.</value>
   </data>
   <data name="Type" xml:space="preserve">
-    <value>Jenis</value>
+    <value>Tipe</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Nilai</value>

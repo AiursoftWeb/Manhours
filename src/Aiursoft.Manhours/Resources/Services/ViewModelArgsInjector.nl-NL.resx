@@ -109,7 +109,7 @@
     <value>Interne serverfout</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>Account vergrendeld</value>
+    <value>Blokkade</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>Inloggen</value>
@@ -136,7 +136,7 @@
     <value>Niet gevonden</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Toegangsrechten details</value>
+    <value>Toegangsdetails</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>Machtigingen</value>

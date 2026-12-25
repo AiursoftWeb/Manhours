@@ -25,7 +25,7 @@
     <value>Consenti agli utenti di modificare il proprio nickname nella pagina di gestione del profilo.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>URL Home del Marchio</value>
+    <value>URL home del marchio</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Nome del marchio</value>
@@ -40,10 +40,10 @@
     <value>Solo le repository di questi domini verranno salvate nel database e incluse nelle statistiche. Separa i domini multipli con punti e virgola (;). Le repository di altri domini possono comunque generare badge, ma non verranno salvate. Predefinito: github.com;gitlab.com</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>Logo del progetto</value>
+    <value>Logo del Progetto</value>
   </data>
   <data name="Project Name" xml:space="preserve">
-    <value>Nome del progetto</value>
+    <value>Nome progetto</value>
   </data>
   <data name="Repo Whitelist Domains" xml:space="preserve">
     <value>Domini nella whitelist dei repository</value>

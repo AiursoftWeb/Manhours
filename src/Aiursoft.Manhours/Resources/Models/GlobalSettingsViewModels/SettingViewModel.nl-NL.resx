@@ -49,7 +49,7 @@
     <value>Submap</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>Het veld {0} is verplicht.</value>
+    <value>{0} is verplicht.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Type</value>

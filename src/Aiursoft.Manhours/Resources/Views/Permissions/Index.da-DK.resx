@@ -31,16 +31,16 @@
     <value>Ingen brugere</value>
   </data>
   <data name="Not assigned" xml:space="preserve">
-    <value>Ikke tilknyttet</value>
+    <value>Ikke tildelt</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Rettningsnavn</value>
+    <value>Tilladelsesnavn</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>Tilladelser</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Tilladelser er defineret af applikationen og kan ikke redigeres eller slettes. Klik på en tilladelse for at se, hvilke roller og brugere har den.</value>
+    <value>Tilladelser er defineret af applikationen og kan ikke redigeres eller slettes. Klik på en tilladelse for at se hvilke roller og brugere, der har den.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>Brugere med tilladelse</value>

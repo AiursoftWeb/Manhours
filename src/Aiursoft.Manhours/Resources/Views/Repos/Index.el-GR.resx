@@ -43,7 +43,7 @@
     <value>Οι Κορυφαίες Μου Συνεισφορές</value>
   </data>
   <data name="My top hard-working collaborated repositories" xml:space="preserve">
-    <value>Οι κορυφαίες συνεργαζόμενες αποθετήριά μου με την μεγαλύτερη εργασία</value>
+    <value>Τα κορυφαία συνεργατικά αποθετήριά μου με τον περισσότερο χρόνο εργασίας</value>
   </data>
   <data name="My top repositories" xml:space="preserve">
     <value>Τα κορυφαία αποθετήριά μου</value>
@@ -58,7 +58,7 @@
     <value>Κατατάσσονται ανάλογα με τις εκτιμώμενες ώρες εργασίας σας</value>
   </data>
   <data name="Repository not tracked?" xml:space="preserve">
-    <value>Αποθετήριο δεν παρακολουθείται;</value>
+    <value>Δεν παρακολουθείται το αποθετήριο;</value>
   </data>
   <data name="Showing" xml:space="preserve">
     <value>Εμφάνιση</value>

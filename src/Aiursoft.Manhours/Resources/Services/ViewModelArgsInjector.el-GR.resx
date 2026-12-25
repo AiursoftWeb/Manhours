@@ -34,10 +34,10 @@
     <value>Ανώνυμος</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Ημερήσιες Εργασίες</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Λάθος αίτημα</value>
+    <value>Λάθος Αίτημα</value>
   </data>
   <data name="Badge Generator" xml:space="preserve">
     <value>Δημιουργός Σημάτων</value>
@@ -106,10 +106,10 @@
     <value>Πληροφορίες</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>Internal Server Error</value>
+    <value>Εσωτερικό Σφάλμα Διακομιστή</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>Κλείδωμα</value>
+    <value>Μπλοκάρισμα</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>Σύνδεση</value>
@@ -184,7 +184,7 @@
     <value>Πρότυπο</value>
   </data>
   <data name="Top Repos" xml:space="preserve">
-    <value>Κορυφαία Repos</value>
+    <value>Κορυφαία Αποθετήρια</value>
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>Μη Εξουσιοδοτημένος</value>

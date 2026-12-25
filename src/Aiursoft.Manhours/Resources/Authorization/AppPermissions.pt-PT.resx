@@ -40,7 +40,7 @@
     <value>Permite a eliminação permanente de contas de utilizador.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
-    <value>Permite visualizar e modificar as definições globais da aplicação.</value>
+    <value>Permite visualizar e modificar as configurações globais da aplicação.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Permite visualizar informações e definições a nível do sistema.</value>

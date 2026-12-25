@@ -43,7 +43,7 @@
     <value>确认应用重启</value>
   </data>
   <data name="Created" xml:space="preserve">
-    <value>创建时间</value>
+    <value>已创建</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
     <value>危险区域</value>
@@ -70,7 +70,7 @@
     <value>GC 模式</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>句柄计数</value>
+    <value>句柄数</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>请求头</value>

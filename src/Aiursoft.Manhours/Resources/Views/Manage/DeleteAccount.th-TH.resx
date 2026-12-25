@@ -25,7 +25,7 @@
     <value>ยกเลิก</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>โซนอันตราย</value>
+    <value>พื้นที่อันตราย</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>ลบบัญชี</value>
@@ -37,7 +37,7 @@
     <value>การดำเนินการนี้จะลบข้อมูลทั้งหมดของคุณออกจากเซิร์ฟเวอร์ของเราอย่างถาวร ซึ่งรวมถึงโปรไฟล์ ความคิดเห็น การกดถูกใจ และรายการโปรดของคุณ การดำเนินการนี้ไม่สามารถย้อนกลับได้</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>ใช่ ลบบัญชีของฉัน</value>
+    <value>ใช่, ลบบัญชีของฉัน</value>
   </data>
 
 </root>

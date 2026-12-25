@@ -22,10 +22,10 @@
     <value>Ακυρώθηκε</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Αποτυχία</value>
+    <value>Απέτυχε</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Εκκρεμής</value>
+    <value>Σε αναμονή</value>
   </data>
   <data name="Processing" xml:space="preserve">
     <value>Επεξεργασία</value>

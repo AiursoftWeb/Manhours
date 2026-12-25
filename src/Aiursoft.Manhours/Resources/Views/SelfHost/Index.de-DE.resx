@@ -64,7 +64,7 @@
     <value>GitLab</value>
   </data>
   <data name="Image" xml:space="preserve">
-    <value>Bild</value>
+    <value>Image</value>
   </data>
   <data name="Live Demo" xml:space="preserve">
     <value>Live Demo</value>
@@ -121,7 +121,7 @@
     <value>Der Standard-Benutzername ist:</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
-    <value>Der folgende Skript installiert bzw. aktualisiert diese App auf Ihrem Ubuntu-Server. Unterstützt wird Ubuntu 25.04.</value>
+    <value>Das folgende Skript installiert/aktualisiert diese App auf Ihrem Ubuntu-Server. Unterstützt Ubuntu 25.04.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Wert</value>

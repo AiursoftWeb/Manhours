@@ -58,7 +58,7 @@
     <value>Szczegóły profilu</value>
   </data>
   <data name="This user has no effective permissions." xml:space="preserve">
-    <value>Ten użytkownik nie ma żadnych skutecznych uprawnień.</value>
+    <value>Ten użytkownik nie ma żadnych obowiązujących uprawnień.</value>
   </data>
   <data name="This user has not been assigned any roles." xml:space="preserve">
     <value>Ten użytkownik nie ma przypisanych żadnych ról.</value>

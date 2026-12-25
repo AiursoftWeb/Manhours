@@ -37,10 +37,10 @@
     <value>Quản lý Vai trò</value>
   </data>
   <data name="No permissions" xml:space="preserve">
-    <value>Không có quyền hạn</value>
+    <value>Không có quyền</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>Quyền hạn</value>
+    <value>Quyền</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Tên vai trò</value>

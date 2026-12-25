@@ -55,7 +55,7 @@
     <value>開始日</value>
   </data>
   <data name="Good workload. Seems like you are working hard for your ideals and goals." xml:space="preserve">
-    <value>良いワークロードです。理想や目標に向かって一生懸命働いているようですね。</value>
+    <value>良い作業量です。理想や目標に向かって一生懸命取り組んでいるようです。</value>
   </data>
   <data name="Hours" xml:space="preserve">
     <value>時間</value>
@@ -94,7 +94,7 @@
     <value>リポジトリが追跡されていませんか？</value>
   </data>
   <data name="To" xml:space="preserve">
-    <value>まで</value>
+    <value>終了日</value>
   </data>
   <data name="Total Commits" xml:space="preserve">
     <value>総コミット数</value>

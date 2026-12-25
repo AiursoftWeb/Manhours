@@ -49,7 +49,7 @@
     <value>Memungkinkan melihat dasbor pekerjaan latar belakang dan mengelola pekerjaan.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Memungkinkan melihat daftar semua izin dan penugasan mereka ke peran serta pengguna.</value>
+    <value>Memungkinkan melihat daftar semua izin dan penugasannya ke peran dan pengguna.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Memungkinkan melihat daftar semua pengguna.</value>

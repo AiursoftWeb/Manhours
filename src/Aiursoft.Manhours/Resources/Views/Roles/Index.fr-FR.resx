@@ -37,10 +37,10 @@
     <value>Gérer les rôles</value>
   </data>
   <data name="No permissions" xml:space="preserve">
-    <value>Aucunes autorisations</value>
+    <value>Aucune permission</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>Permissions</value>
+    <value>Autorisations</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Nom du Rôle</value>

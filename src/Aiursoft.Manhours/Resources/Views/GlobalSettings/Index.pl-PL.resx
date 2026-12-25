@@ -43,13 +43,13 @@
     <value>Ustawienia globalne</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Zarządzaj globalnymi ustawieniami aplikacji. Przesłonięcia konfiguracji są tylko do odczytu.</value>
+    <value>Zarządzaj globalnymi ustawieniami aplikacji. Przesłanianie konfiguracji jest tylko do odczytu.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Nieskonfigurowane</value>
   </data>
   <data name="Reset" xml:space="preserve">
-    <value>Reset</value>
+    <value>Resetuj</value>
   </data>
   <data name="Reset to default" xml:space="preserve">
     <value>Reset do domyślnych</value>
@@ -64,7 +64,7 @@
     <value>Konfiguracja systemu</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>To ustawienie jest zastąpione konfiguracją.</value>
+    <value>Ta opcja została zastąpiona konfiguracją.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Wartość</value>

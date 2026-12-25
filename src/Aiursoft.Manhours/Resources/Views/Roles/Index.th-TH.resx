@@ -40,7 +40,7 @@
     <value>ไม่มีสิทธิ์</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>สิทธิ์การใช้งาน</value>
+    <value>สิทธิ์</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>ชื่อบทบาท</value>

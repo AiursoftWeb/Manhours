@@ -70,7 +70,7 @@
     <value>貢献者</value>
   </data>
   <data name="of" xml:space="preserve">
-    <value>の</value>
+    <value>/</value>
   </data>
 
 </root>

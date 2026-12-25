@@ -43,7 +43,7 @@
     <value>グローバル設定</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>グローバルなアプリケーション設定を管理します。構成のオーバーライドは読み取り専用です。</value>
+    <value>グローバルアプリケーション設定を管理します。構成のオーバーライドは読み取り専用です。</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>未設定</value>

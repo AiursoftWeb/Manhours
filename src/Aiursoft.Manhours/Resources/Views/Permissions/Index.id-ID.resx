@@ -31,7 +31,7 @@
     <value>Tidak ada pengguna</value>
   </data>
   <data name="Not assigned" xml:space="preserve">
-    <value>Tidak ditugaskan</value>
+    <value>Belum ditetapkan</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
     <value>Nama Izin</value>
@@ -40,16 +40,16 @@
     <value>Izin</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Izin ditentukan oleh aplikasi dan tidak dapat diedit atau dihapus. Klik pada izin untuk melihat peran dan pengguna mana yang memiliki izin tersebut.</value>
+    <value>Izin didefinisikan oleh aplikasi dan tidak dapat diedit atau dihapus. Klik pada suatu izin untuk melihat peran dan pengguna mana yang memilikinya.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>Pengguna dengan Izin</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>peran(s)</value>
+    <value>peran</value>
   </data>
   <data name="user(s)" xml:space="preserve">
-    <value>pengguna(s)</value>
+    <value>pengguna</value>
   </data>
 
 </root>

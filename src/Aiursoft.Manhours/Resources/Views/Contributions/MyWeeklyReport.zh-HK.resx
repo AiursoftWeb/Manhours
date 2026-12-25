@@ -34,7 +34,7 @@
     <value>所有貢獻</value>
   </data>
   <data name="Beyond comprehension. Take a break, for real." xml:space="preserve">
-    <value>難以理解。真係要休息下喇。</value>
+    <value>難以置信。真的需要好好休息一下了。</value>
   </data>
   <data name="Commits" xml:space="preserve">
     <value>提交次數</value>
@@ -46,16 +46,16 @@
     <value>日</value>
   </data>
   <data name="Diligence Score" xml:space="preserve">
-    <value>勤力分數</value>
+    <value>勤奮分數</value>
   </data>
   <data name="Easy workload this week. Didn&apos;t the boss assign you tasks?" xml:space="preserve">
-    <value>今個星期工作量輕鬆。老細冇派工作俾你咩？</value>
+    <value>本週工作量輕鬆。上司沒有指派任務給您嗎？</value>
   </data>
   <data name="From" xml:space="preserve">
     <value>由</value>
   </data>
   <data name="Good workload. Seems like you are working hard for your ideals and goals." xml:space="preserve">
-    <value>工作量唔錯。睇嚟你為咗理想同目標都好努力。</value>
+    <value>工作量不錯。看來您正為理想與目標努力奮鬥。</value>
   </data>
   <data name="Hours" xml:space="preserve">
     <value>小時</value>
@@ -64,13 +64,13 @@
     <value>過去7日</value>
   </data>
   <data name="Legendary! Your productivity is off the charts." xml:space="preserve">
-    <value>傳奇！你嘅生產力爆燈。</value>
+    <value>傳奇級表現！您的生產力突破天際。</value>
   </data>
   <data name="Mainstay. Very active. Solid workload. No need to do so much." xml:space="preserve">
-    <value>主力。非常活躍。工作量紮實。毋須做咁多。</value>
+    <value>中流砥柱。非常活躍。工作量紮實。無需過度操勞。</value>
   </data>
   <data name="Moderate workload. Seems like you are in a great working atmosphere." xml:space="preserve">
-    <value>工作量適中。睇嚟你嘅工作環境幾好。</value>
+    <value>工作量適中。看來您的工作氛圍相當不錯。</value>
   </data>
   <data name="No contributions found in the last 7 days." xml:space="preserve">
     <value>過去7日內未找到任何貢獻記錄。</value>
@@ -79,7 +79,7 @@
     <value>個人檔案詳情</value>
   </data>
   <data name="Quite a bit of work. Improving yourself, but remember to rest." xml:space="preserve">
-    <value>工作量唔少。提升緊自己，但都要記住休息。</value>
+    <value>工作量不少。持續精進之餘，也請記得適時休息。</value>
   </data>
   <data name="Report Period" xml:space="preserve">
     <value>報告期間</value>
@@ -103,22 +103,22 @@
     <value>總工作時數</value>
   </data>
   <data name="Very tired. Rest immediately. Almost the upper limit of normal work pressure. Stop working!" xml:space="preserve">
-    <value>好攰。即刻休息。差唔多到正常工作壓力嘅上限。停手唔好做嘢！</value>
+    <value>非常疲憊，請立即休息。已接近正常工作壓力的上限，請停止工作！</value>
   </data>
   <data name="View Repo" xml:space="preserve">
     <value>查看倉庫</value>
   </data>
   <data name="We are calculating your weekly statistics from the repositories. This might take a few seconds." xml:space="preserve">
-    <value>我哋正喺度從倉庫計算你嘅每週統計數據。呢個過程可能需要幾秒鐘。</value>
+    <value>我們正在從儲存庫計算您的每週統計數據，這可能需要數秒鐘。</value>
   </data>
   <data name="Work Hours" xml:space="preserve">
     <value>工作時數</value>
   </data>
   <data name="You are a coding machine! Unbelievable dedication." xml:space="preserve">
-    <value>你係一部編碼機器！難以置信嘅投入。</value>
+    <value>您簡直是編碼機器！令人難以置信的投入程度。</value>
   </data>
   <data name="Your work this week has just started. How was your vacation? Are you ready to code?" xml:space="preserve">
-    <value>你今個禮拜嘅工作先啱啱開始。放假放成點？準備好寫code未？</value>
+    <value>您本週的工作才剛開始。假期過得如何？準備好開始編碼了嗎？</value>
   </data>
 
 </root>

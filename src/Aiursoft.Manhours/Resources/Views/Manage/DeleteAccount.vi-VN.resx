@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Are you sure you want to delete your account?" xml:space="preserve">
-    <value>Bạn có chắc chắn muốn xóa tài khoản của mình?</value>
+    <value>Bạn có chắc chắn muốn xóa tài khoản của mình không?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Hủy bỏ</value>
@@ -34,10 +34,10 @@
     <value>Xóa Dữ Liệu Tài Khoản</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Hành động này sẽ xóa vĩnh viễn tất cả dữ liệu của bạn khỏi máy chủ của chúng tôi. Điều này bao gồm hồ sơ, bình luận, lượt thích và mục yêu thích của bạn. Hành động này không thể hoàn tác.</value>
+    <value>Hành động này sẽ xóa vĩnh viễn tất cả dữ liệu của bạn khỏi máy chủ của chúng tôi. Điều này bao gồm hồ sơ, bình luận, thích và mục yêu thích của bạn. Hành động này không thể hoàn tác.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>Vâng, hãy xóa tài khoản của tôi</value>
+    <value>Vâng, xóa tài khoản của tôi</value>
   </data>
 
 </root>

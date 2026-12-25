@@ -25,7 +25,7 @@
     <value>提交 Pull Request 前，請先建立個人的 Fork。</value>
   </data>
   <data name="Anywhere" xml:space="preserve">
-    <value>任意處</value>
+    <value>任何地方</value>
   </data>
   <data name="Binary path" xml:space="preserve">
     <value>執行檔路徑</value>
@@ -70,7 +70,7 @@
     <value>即時演示</value>
   </data>
   <data name="ManHours is a tool to generate a badge for your repository. When skimming a                                new repository, you can see how much time went into creating it. Deploy this on your                                server, open ManHours in your browser, and generate badges for your projects                                instantly." xml:space="preserve">
-    <value>ManHours 是一個用來為您的程式庫產生徽章的工具。當您快速瀏覽新的程式庫時，可以看見建立它所花費的時間。將此部署在您的伺服器上，於瀏覽器中開啟 ManHours，立即為您的專案產生徽章。</value>
+    <value>ManHours 是一款為您的儲存庫產生徽章的工具。當瀏覽新的儲存庫時，您可以一眼看出建立該專案所投入的時間。將它部署在您的伺服器上，在瀏覽器中開啟 ManHours，即可立即為您的專案產生徽章。</value>
   </data>
   <data name="Open the `.sln` file." xml:space="preserve">
     <value>開啟 `.sln` 檔案。</value>
@@ -112,7 +112,7 @@
     <value>在 Visual Studio 中執行</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>自行主機</value>
+    <value>自架設</value>
   </data>
   <data name="That will start a web server at http://localhost:5000 and you can test the app." xml:space="preserve">
     <value>這將啟動位於 http://localhost:5000 的網頁伺服器，您就可以測試應用程式了。</value>
@@ -130,7 +130,7 @@
     <value>前往 http://localhost:5000。</value>
   </data>
   <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
-    <value>我們非常重視您的反饋！您可透過問題追蹤器提交建議或功能需求。</value>
+    <value>我們非常重視您的意見回饋！您可以透過問題追蹤器提交建議或功能請求。</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
     <value>且預設密碼為：</value>

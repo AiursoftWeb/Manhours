@@ -40,7 +40,7 @@
     <value>Vui lòng kiểm tra URL và thử lại. Nếu bạn cho rằng đây là lỗi máy chủ, vui lòng liên hệ bộ phận hỗ trợ.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Vui lòng kiểm tra yêu cầu của bạn và thử lại. Nếu bạn cho rằng đây là lỗi máy chủ, vui lòng liên hệ bộ phận hỗ trợ.</value>
+    <value>Vui lòng kiểm tra yêu cầu của bạn và thử lại. Nếu bạn cho rằng đây là lỗi máy chủ, vui lòng liên hệ hỗ trợ.</value>
   </data>
   <data name="Please contact the administrator for help." xml:space="preserve">
     <value>Vui lòng liên hệ với quản trị viên để được trợ giúp.</value>
@@ -52,10 +52,10 @@
     <value>Mã Yêu Cầu:</value>
   </data>
   <data name="Sorry, you do not have the necessary permissions to access this page." xml:space="preserve">
-    <value>Xin lỗi, bạn không có quyền truy cập cần thiết để truy cập trang này.</value>
+    <value>Xin lỗi, bạn không có quyền truy cập trang này.</value>
   </data>
   <data name="The page you are looking for might have been removed, had its name changed, or is temporarily unavailable." xml:space="preserve">
-    <value>Trang bạn đang tìm có thể đã bị xóa, tên của trang đã được thay đổi hoặc đang tạm thời không khả dụng.</value>
+    <value>Trang bạn đang tìm có thể đã bị xóa, tên của trang đã được đổi hoặc đang tạm thời không khả dụng.</value>
   </data>
   <data name="Try again" xml:space="preserve">
     <value>Thử lại</value>

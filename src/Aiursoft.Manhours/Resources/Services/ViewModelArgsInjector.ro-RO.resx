@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Access Denied" xml:space="preserve">
-    <value>Acces interzis</value>
+    <value>Acces respins</value>
   </data>
   <data name="Admin" xml:space="preserve">
     <value>Administrator</value>
@@ -37,7 +37,7 @@
     <value>Joburi în fundal</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Cerere invalidă</value>
+    <value>Cerere greșită</value>
   </data>
   <data name="Badge Generator" xml:space="preserve">
     <value>Generator de Insigne</value>
@@ -106,7 +106,7 @@
     <value>Informații</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>Eroare Internă a Serverului</value>
+    <value>Eroare internă a serverului</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>Blocare</value>

@@ -25,16 +25,16 @@
     <value>Messaggio di errore</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>ID lavoro</value>
+    <value>ID attività</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>Nome attività</value>
+    <value>Nome lavoro</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>Nome coda</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Coda in data</value>
+    <value>In coda alle</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>Tipo di servizio</value>

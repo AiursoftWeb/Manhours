@@ -115,7 +115,7 @@
     <value>HTML</value>
   </data>
   <data name="HTTP Clone URL" xml:space="preserve">
-    <value>URL Sao chép HTTP</value>
+    <value>URL Clone HTTP</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Xin chào thế giới!</value>
@@ -181,7 +181,7 @@
     <value>Tích hợp OpenID Connect</value>
   </data>
   <data name="Please input the clone url!" xml:space="preserve">
-    <value>Vui lòng nhập URL sao chép!</value>
+    <value>Vui lòng nhập URL clone!</value>
   </data>
   <data name="Preview" xml:space="preserve">
     <value>Xem trước</value>

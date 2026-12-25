@@ -31,13 +31,13 @@
     <value>Cancelado</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Cria trabalhos de teste em filas diferentes (pausa de 15-30s, taxa de falha de 10%). Trabalhos em filas diferentes são executados em paralelo.</value>
+    <value>Cria jobs de teste em filas diferentes (pausa de 15-30s, taxa de falha de 10%). Jobs em filas diferentes são executados em paralelo.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Falhou</value>
   </data>
   <data name="Finished At" xml:space="preserve">
-    <value>Concluído às</value>
+    <value>Finalizado às</value>
   </data>
   <data name="Job Name" xml:space="preserve">
     <value>Nome do Trabalho</value>
@@ -49,7 +49,7 @@
     <value>Monitore e gerencie filas de tarefas em segundo plano e seu status de execução.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Monitore e gerencie filas de jobs em segundo plano. Dispare qualquer job registrado manualmente ou deixe o agendador executá-lo automaticamente.</value>
+    <value>Monitore e gerencie filas de trabalhos em segundo plano. Dispare qualquer trabalho registrado manualmente ou deixe o agendador executá-lo automaticamente.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Nunca executado</value>
@@ -61,13 +61,13 @@
     <value>Novo Trabalho B</value>
   </data>
   <data name="No background jobs are registered. Add jobs using services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs." xml:space="preserve">
-    <value>Nenhum trabalho de fundo está registrado. Adicione trabalhos usando services.AddBackgroundJob&lt;TJob&gt;() em Startup.cs.</value>
+    <value>Nenhum trabalho em segundo plano foi registrado. Adicione trabalhos usando services.AddBackgroundJob&lt;TJob&gt;() no Startup.cs.</value>
   </data>
   <data name="No jobs" xml:space="preserve">
     <value>Nenhum trabalho</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
-    <value>Nenhuma tarefa foi executada na última hora.</value>
+    <value>Nenhum trabalho foi executado na última hora.</value>
   </data>
   <data name="Pending" xml:space="preserve">
     <value>Pendente</value>
@@ -85,7 +85,7 @@
     <value>Enfileirado às</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Histórico de Execução Recente</value>
+    <value>Histórico de Execuções Recentes</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>Trabalhos Registrados</value>
@@ -97,7 +97,7 @@
     <value>Sucesso</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
-    <value>Executar agora</value>
+    <value>Disparar Agora</value>
   </data>
   <data name="last hour" xml:space="preserve">
     <value>última hora</value>

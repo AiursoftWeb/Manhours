@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Access Denied" xml:space="preserve">
-    <value>접근 거부됨</value>
+    <value>액세스 거부됨</value>
   </data>
   <data name="Account Settings" xml:space="preserve">
     <value>계정 설정</value>
@@ -112,7 +112,7 @@
     <value>내부 서버 오류</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>잠금</value>
+    <value>계정 잠금</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>로그인</value>

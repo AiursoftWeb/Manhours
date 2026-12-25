@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>Quay lại quyền hạn</value>
+    <value>Quay lại Quyền</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Mô tả</value>
@@ -31,22 +31,22 @@
     <value>Email</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Không có vai trò nào có quyền hạn này.</value>
+    <value>Không có vai trò nào có quyền này.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
     <value>Không có người dùng nào có quyền này.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Chi tiết quyền hạn</value>
+    <value>Chi tiết quyền</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Thông tin quyền hạn</value>
+    <value>Thông tin Quyền</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
-    <value>Khóa quyền hạn</value>
+    <value>Mã Quyền</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Tên quyền hạn</value>
+    <value>Tên quyền</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Tên vai trò</value>
@@ -58,7 +58,7 @@
     <value>Các vai trò sau đây đã được cấp quyền này.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Các người dùng sau đây có quyền này thông qua các thành viên trong vai trò của họ.</value>
+    <value>Các người dùng sau đây có quyền này thông qua các vai trò của họ.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Tên người dùng</value>

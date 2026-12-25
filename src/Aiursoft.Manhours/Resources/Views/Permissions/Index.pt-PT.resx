@@ -22,7 +22,7 @@
     <value>Todas as Permissões</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
-    <value>Atribuído a Papéis</value>
+    <value>Atribuído a Funções</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Descrição</value>
@@ -40,13 +40,13 @@
     <value>Permissões</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>As permissões são definidas pela aplicação e não podem ser editadas nem eliminadas. Clique numa permissão para ver quais funções e utilizadores a têm.</value>
+    <value>As permissões são definidas pela aplicação e não podem ser editadas ou eliminadas. Clique numa permissão para ver quais funções e utilizadores a possuem.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>Utilizadores com Permissão</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>cargo(s)</value>
+    <value>função(ões)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
     <value>utilizador(es)</value>

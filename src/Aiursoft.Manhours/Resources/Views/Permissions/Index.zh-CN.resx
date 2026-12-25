@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="All Permissions" xml:space="preserve">
-    <value>所有权限</value>
+    <value>全部权限</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
     <value>分配给角色</value>
@@ -40,10 +40,10 @@
     <value>权限</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>权限由应用程序定义，无法编辑或删除。点击权限可查看哪些角色和用户拥有它。</value>
+    <value>权限由应用定义，无法编辑或删除。点击权限可查看哪些角色和用户拥有该权限。</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
-    <value>拥有权限的用户</value>
+    <value>有权限用户</value>
   </data>
   <data name="role(s)" xml:space="preserve">
     <value>角色</value>

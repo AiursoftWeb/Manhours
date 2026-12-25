@@ -64,7 +64,7 @@
     <value>Sisäänrakennettu käyttäjienhallinta</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
-    <value>Tukee täysin Docker-ympäristöä, mikä helpottaa, tehostaa ja luotettavistaa käyttöönottoa.</value>
+    <value>Sisältää täyden Docker-tuen yksinkertaistettuja, johdonmukaisia ja luotettavia käyttöönottoja varten.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Kattava dokumentaatio</value>
@@ -202,7 +202,7 @@
     <value>Arvostelut</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Saatumattomasti integroi minkä tahansa OpenID Connect -palveluntarjoajan kanssa, automaattisen roolisynkronoinnin avulla.</value>
+    <value>Integroi saumattomasti minkä tahansa OpenID Connect -palveluntarjoajan kanssa automaattisella roolisynkronoinnilla.</value>
   </data>
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Älykäs tumma tila, joka mukautuu automaattisesti käyttäjän järjestelmäasetuksiin.</value>

@@ -40,19 +40,19 @@
     <value>Permission Details</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Permission information</value>
+    <value>Permission Information</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
     <value>Permission Key</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Permission name</value>
+    <value>Permission Name</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Role Name</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>Roles with this Permission</value>
+    <value>Roles with this permission</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
     <value>The following roles have been granted this permission.</value>
@@ -61,10 +61,10 @@
     <value>The following users have this permission through their role memberships.</value>
   </data>
   <data name="User Name" xml:space="preserve">
-    <value>User Name</value>
+    <value>User name</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
-    <value>Users with this Permission</value>
+    <value>Users with this permission</value>
   </data>
 
 </root>

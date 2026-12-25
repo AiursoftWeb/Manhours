@@ -97,7 +97,7 @@
     <value>Fonctionnalités</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
-    <value>Intègre un système de gestion de fichiers intégré avec compression automatique des avatars.</value>
+    <value>Propose un système de gestion de fichiers intégré avec compression automatique des avatars.</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Gratuit</value>
@@ -223,7 +223,7 @@
     <value>Il s&apos;agit d&apos;un projet modèle</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Il s&apos;agit d&apos;un projet modèle, d&apos;où nous lançons le voyageur...</value>
+    <value>Il s'agit d'un projet modèle, où nous commençons le voyage...</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>Utilisation</value>

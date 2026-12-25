@@ -40,7 +40,7 @@
     <value>Nessuna autorizzazione</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>Permessi</value>
+    <value>Autorizzazioni</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Nome del Ruolo</value>

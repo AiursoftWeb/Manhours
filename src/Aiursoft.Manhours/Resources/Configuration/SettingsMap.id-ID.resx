@@ -22,10 +22,10 @@
     <value>Izinkan Pengguna Mengatur Nama Panggilan</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Izinkan pengguna menyesuaikan nama panggilan mereka di halaman manajemen profil.</value>
+    <value>Izinkan pengguna menyesuaikan nama panggilan mereka di halaman pengelolaan profil.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>URL Beranda Merek</value>
+    <value>URL Halaman Utama Merek</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Nama Merek</value>
@@ -64,7 +64,7 @@
     <value>Logo proyek yang ditampilkan di navbar dan footer. Mendukung jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Nama proyek yang ditampilkan di antarmuka pengguna.</value>
+    <value>Nama proyek yang ditampilkan di antarmuka pengguna depan</value>
   </data>
 
 </root>

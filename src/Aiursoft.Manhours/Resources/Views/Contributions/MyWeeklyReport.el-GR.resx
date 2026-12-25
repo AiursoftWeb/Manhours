@@ -49,13 +49,13 @@
     <value>Βαθμός Επιμέλειας</value>
   </data>
   <data name="Easy workload this week. Didn&apos;t the boss assign you tasks?" xml:space="preserve">
-    <value>Ελαφριά φόρτωση εργασίας αυτή την εβδομάδα. Δεν σου ανέθεσε εργασίες ο προϊστάμενος;</value>
+    <value>Ελαφρύς φόρτος εργασίας αυτή την εβδομάδα. Δεν σας ανέθεσε εργασίες το αφεντικό;</value>
   </data>
   <data name="From" xml:space="preserve">
     <value>Από</value>
   </data>
   <data name="Good workload. Seems like you are working hard for your ideals and goals." xml:space="preserve">
-    <value>Καλό φόρτο εργασίας. Φαίνεται πως δουλεύεις σκληρά για τα ιδανικά και τους στόχους σου.</value>
+    <value>Καλός φόρτος εργασίας. Φαίνεται ότι εργάζεστε σκληρά για τα ιδανικά και τους στόχους σας.</value>
   </data>
   <data name="Hours" xml:space="preserve">
     <value>Ώρες</value>
@@ -67,10 +67,10 @@
     <value>Θρυλικό! Η παραγωγικότητά σου είναι εκτός των γραφημάτων.</value>
   </data>
   <data name="Mainstay. Very active. Solid workload. No need to do so much." xml:space="preserve">
-    <value>Στήριγμα. Πολύ δραστήριος. Σταθερό φόρτο εργασίας. Δεν χρειάζεται να κάνεις τόσα πολλά.</value>
+    <value>Στυλοβάτης. Πολύ ενεργός. Σταθερός φόρτος εργασίας. Δεν χρειάζεται να κάνετε τόσα πολλά.</value>
   </data>
   <data name="Moderate workload. Seems like you are in a great working atmosphere." xml:space="preserve">
-    <value>Μέτριο φόρτο εργασίας. Φαίνεται ότι είστε σε εξαιρετικό εργασιακό περιβάλλον.</value>
+    <value>Μέτριος φόρτος εργασίας. Φαίνεται ότι βρίσκεστε σε ένα εξαιρετικό εργασιακό περιβάλλον.</value>
   </data>
   <data name="No contributions found in the last 7 days." xml:space="preserve">
     <value>Δεν βρέθηκαν συνεισφορές τις τελευταίες 7 ημέρες.</value>
@@ -91,13 +91,13 @@
     <value>Συνεισφορές Αποθετηρίου (Τελευταίες 7 Ημέρες)</value>
   </data>
   <data name="Repository not tracked?" xml:space="preserve">
-    <value>Αποθετήριο δεν παρακολουθείται;</value>
+    <value>Δεν παρακολουθείται το αποθετήριο;</value>
   </data>
   <data name="To" xml:space="preserve">
     <value>Έως</value>
   </data>
   <data name="Total Commits" xml:space="preserve">
-    <value>Συνολικές Επιβεβαιώσεις</value>
+    <value>Συνολικά Commits</value>
   </data>
   <data name="Total Work Hours" xml:space="preserve">
     <value>Συνολικές Ώρες Εργασίας</value>

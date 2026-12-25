@@ -22,10 +22,10 @@
     <value>Datoteka avatara</value>
   </data>
   <data name="The avatar file is invalid. Please upload it again." xml:space="preserve">
-    <value>Datoteka avatara je neispravna. Molimo vas da je ponovno učitate.</value>
+    <value>Datoteka avatara nije valjana. Molimo vas da je ponovno učitate.</value>
   </data>
   <data name="The avatar file is required." xml:space="preserve">
-    <value>Datoteka s avatarom je obavezna.</value>
+    <value>Datoteka avatara je obavezna.</value>
   </data>
 
 </root>

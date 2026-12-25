@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Completed at" xml:space="preserve">
-    <value>Færdiggjort kl.</value>
+    <value>Afsluttet kl.</value>
   </data>
   <data name="Error message" xml:space="preserve">
-    <value>Fejlbesked</value>
+    <value>Fejlmeddelelse</value>
   </data>
   <data name="Job ID" xml:space="preserve">
     <value>Job-ID</value>
@@ -31,13 +31,13 @@
     <value>Jobnavn</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>Kølnavn</value>
+    <value>Kønavn</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Tidspunkt for kø</value>
+    <value>Køet kl.</value>
   </data>
   <data name="Service type" xml:space="preserve">
-    <value>Service type</value>
+    <value>Tjenestetype</value>
   </data>
   <data name="Started at" xml:space="preserve">
     <value>Startet kl.</value>

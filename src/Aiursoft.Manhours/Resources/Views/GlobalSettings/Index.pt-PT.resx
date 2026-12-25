@@ -40,16 +40,16 @@
     <value>Introduzir segredo</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Configurações Globais</value>
+    <value>Definições Globais</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Gerir as definições globais da aplicação. As substituições de configuração são apenas de leitura.</value>
+    <value>Gerir as definições globais da aplicação. As substituições de configuração são somente leitura.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Não configurado</value>
   </data>
   <data name="Reset" xml:space="preserve">
-    <value>Reiniciar</value>
+    <value>Repor</value>
   </data>
   <data name="Reset to default" xml:space="preserve">
     <value>Repor para predefinição</value>
@@ -58,13 +58,13 @@
     <value>Guardar</value>
   </data>
   <data name="Setting" xml:space="preserve">
-    <value>Configuração</value>
+    <value>Definição</value>
   </data>
   <data name="System Configuration" xml:space="preserve">
     <value>Configuração do Sistema</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>Esta configuração é substituída pela configuração.</value>
+    <value>Esta definição é substituída pela configuração.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Valor</value>

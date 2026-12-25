@@ -34,7 +34,7 @@
     <value>Kontodaten löschen</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Diese Aktion löscht alle Ihre Daten unwiderruflich von unseren Servern. Dies umfasst Ihr Profil, Kommentare, Likes und Favoriten. Diese Aktion kann nicht rückgängig gemacht werden.</value>
+    <value>Diese Aktion löscht alle Ihre Daten dauerhaft von unseren Servern. Dazu gehören Ihr Profil, Kommentare, Likes und Favoriten. Diese Aktion kann nicht rückgängig gemacht werden.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>Ja, mein Konto löschen</value>

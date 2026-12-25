@@ -34,10 +34,10 @@
     <value>Eliminar datos de la cuenta</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Esta acción borrará permanentemente todos sus datos de nuestros servidores. Esto incluye su perfil, comentarios, &quot;me gusta&quot; y favoritos. Esta acción no se puede deshacer.</value>
+    <value>Esta acción borrará permanentemente todos tus datos de nuestros servidores. Esto incluye tu perfil, comentarios, me gusta y favoritos. Esta acción no se puede deshacer.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>Sí, elimina mi cuenta</value>
+    <value>Sí, eliminar mi cuenta</value>
   </data>
 
 </root>

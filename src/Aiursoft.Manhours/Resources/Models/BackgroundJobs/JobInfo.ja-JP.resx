@@ -34,10 +34,10 @@
     <value>キュー名</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>キュー登録日時</value>
+    <value>キューに追加された時刻</value>
   </data>
   <data name="Service type" xml:space="preserve">
-    <value>サービス種別</value>
+    <value>サービスタイプ</value>
   </data>
   <data name="Started at" xml:space="preserve">
     <value>開始時刻</value>

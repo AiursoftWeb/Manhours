@@ -22,7 +22,7 @@
     <value>Alla behörigheter</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
-    <value>Tilldelat roller</value>
+    <value>Tilldelade roller</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Beskrivning</value>
@@ -31,7 +31,7 @@
     <value>Inga användare</value>
   </data>
   <data name="Not assigned" xml:space="preserve">
-    <value>Inte tilldelad</value>
+    <value>Ej tilldelad</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
     <value>Behörighetsnamn</value>
@@ -40,16 +40,16 @@
     <value>Behörigheter</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Behörigheter definieras av programmet och kan inte redigeras eller raderas. Klicka på en behörighet för att se vilka roller och användare som har den.</value>
+    <value>Behörigheterna definieras av applikationen och kan inte redigeras eller raderas. Klicka på en behörighet för att se vilka roller och användare som har den.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>Användare med behörighet</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>roll(roll)</value>
+    <value>roll(er)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
-    <value>användare(n)</value>
+    <value>användare</value>
   </data>
 
 </root>

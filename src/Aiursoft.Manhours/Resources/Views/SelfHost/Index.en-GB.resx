@@ -118,7 +118,7 @@
     <value>That will start a web server at http://localhost:5000 and you can test the app.</value>
   </data>
   <data name="The default username is:" xml:space="preserve">
-    <value>The default username is: admin, and the default password is: admin123.</value>
+    <value>The default username is:</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04.</value>

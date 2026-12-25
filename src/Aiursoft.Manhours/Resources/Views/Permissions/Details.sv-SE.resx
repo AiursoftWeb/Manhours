@@ -31,10 +31,10 @@
     <value>E-post</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Ingen roller har denna behörighet.</value>
+    <value>Inga roller har denna behörighet.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>Ingen användare har denna behörighet.</value>
+    <value>Inga användare har denna behörighet.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>Behörighetsdetaljer</value>
@@ -55,10 +55,10 @@
     <value>Roller med denna behörighet</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Följande roller har fått denna behörighet.</value>
+    <value>Följande roller har beviljats denna behörighet.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Följande användare har denna behörighet genom sina rollmedlemskap.</value>
+    <value>Följande användare har denna behörighet via sina rollmedlemskap.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Användarnamn</value>

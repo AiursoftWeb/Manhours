@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Completed at" xml:space="preserve">
-    <value>Valmis</value>
+    <value>Suoritettu kello</value>
   </data>
   <data name="Error message" xml:space="preserve">
     <value>Virheilmoitus</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>Työn tunnus</value>
+    <value>Tehtävän tunniste</value>
   </data>
   <data name="Job Name" xml:space="preserve">
     <value>Tehtävän nimi</value>
@@ -34,13 +34,13 @@
     <value>Jonon nimi</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Jonoitettu</value>
+    <value>Jonoon lisätty klo</value>
   </data>
   <data name="Service type" xml:space="preserve">
-    <value>Palvelutyypin</value>
+    <value>Palvelutyyppi</value>
   </data>
   <data name="Started at" xml:space="preserve">
-    <value>Käynnistetty</value>
+    <value>Aloitettu</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Tila</value>

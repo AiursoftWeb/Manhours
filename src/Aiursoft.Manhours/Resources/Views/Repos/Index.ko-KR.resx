@@ -79,7 +79,7 @@
     <value>총 시간</value>
   </data>
   <data name="of" xml:space="preserve">
-    <value>의</value>
+    <value>/</value>
   </data>
   <data name="repositories" xml:space="preserve">
     <value>저장소</value>

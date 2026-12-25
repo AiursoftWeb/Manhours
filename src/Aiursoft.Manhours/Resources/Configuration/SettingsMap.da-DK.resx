@@ -19,16 +19,16 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Tillad bruger at ændre nickname</value>
+    <value>Tillad bruger at ændre kælenavn</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Tillad brugere at ændre deres nickname på siden til profilhåndtering.</value>
+    <value>Tillad brugere at ændre deres kælenavn på profiladministrationssiden.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Brand- hjemmeside-URL</value>
+    <value>Brandets hjemmeside-URL</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
-    <value>Brands navn</value>
+    <value>Varenavn</value>
   </data>
   <data name="Dashboard Banner" xml:space="preserve">
     <value>Instrumentbræt Banner</value>
@@ -40,7 +40,7 @@
     <value>Kun lagerpladser fra disse domæner vil blive gemt i databasen og deltage i statistikken. Adskil flere domæner med semikolon (;). Repos fra andre domæner kan stadig generere badges, men vil ikke blive gemt. Standard: github.com;gitlab.com</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>Projekttegn</value>
+    <value>Projektlogo</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Projektnavn</value>
@@ -61,7 +61,7 @@
     <value>Det brandnavn, der hører til virksomheden eller projektet. F.eks. Aiursoft.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Det logo, der vises i navigationen og bunden. Støtter jpg, png, svg.</value>
+    <value>Projektlogoet, der vises i navigationslinjen og sidefoden. Understøtter jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>Navnet på projektet, der vises i brugergrænsefladen.</value>

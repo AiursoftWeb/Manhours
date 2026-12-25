@@ -28,10 +28,10 @@
     <value>Afventer</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Processing</value>
+    <value>Behandles</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Lykket</value>
+    <value>Lykkedes</value>
   </data>
 
 </root>

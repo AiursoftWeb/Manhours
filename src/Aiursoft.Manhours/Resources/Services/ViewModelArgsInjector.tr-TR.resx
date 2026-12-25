@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Access Denied" xml:space="preserve">
-    <value>Erişim Engellendi</value>
+    <value>Erişim Reddedildi</value>
   </data>
   <data name="Admin" xml:space="preserve">
     <value>Yönetici</value>
@@ -64,7 +64,7 @@
     <value>Kullanıcı Oluştur</value>
   </data>
   <data name="Dashboard" xml:space="preserve">
-    <value>Kontrol Paneli</value>
+    <value>Gösterge Paneli</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Hesabı Sil</value>

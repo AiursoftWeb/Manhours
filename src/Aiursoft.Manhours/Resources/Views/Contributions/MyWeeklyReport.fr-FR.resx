@@ -34,10 +34,10 @@
     <value>Toutes les contributions</value>
   </data>
   <data name="Beyond comprehension. Take a break, for real." xml:space="preserve">
-    <value>Incompréhensible. Fais une vraie pause.</value>
+    <value>Au-delà de toute compréhension. Faites une pause, sérieusement.</value>
   </data>
   <data name="Commits" xml:space="preserve">
-    <value>Validations</value>
+    <value>Commits</value>
   </data>
   <data name="Computing..." xml:space="preserve">
     <value>Calcul en cours...</value>
@@ -49,7 +49,7 @@
     <value>Score de Diligence</value>
   </data>
   <data name="Easy workload this week. Didn&apos;t the boss assign you tasks?" xml:space="preserve">
-    <value>Charge de travail légère cette semaine. Le patron ne t&apos;a pas donné de tâches ?</value>
+    <value>Charge de travail légère cette semaine. Le patron ne vous a pas assigné de tâches ?</value>
   </data>
   <data name="From" xml:space="preserve">
     <value>De</value>
@@ -115,10 +115,10 @@
     <value>Heures de travail</value>
   </data>
   <data name="You are a coding machine! Unbelievable dedication." xml:space="preserve">
-    <value>Tu es une machine à coder ! Un dévouement incroyable.</value>
+    <value>Vous êtes une véritable machine à coder ! Un dévouement incroyable.</value>
   </data>
   <data name="Your work this week has just started. How was your vacation? Are you ready to code?" xml:space="preserve">
-    <value>Votre travail de cette semaine vient de commencer. Comment s&apos;est passée votre vacance ? Êtes-vous prêt à coder ?</value>
+    <value>Votre travail de la semaine vient tout juste de commencer. Comment se sont passées vos vacances ? Êtes-vous prêt à coder ?</value>
   </data>
 
 </root>

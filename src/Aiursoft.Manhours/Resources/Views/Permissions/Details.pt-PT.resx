@@ -28,7 +28,7 @@
     <value>Nome de Exibição</value>
   </data>
   <data name="Email" xml:space="preserve">
-    <value>Email</value>
+    <value>E-mail</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
     <value>Nenhuma função tem esta permissão.</value>
@@ -40,7 +40,7 @@
     <value>Detalhes da Permissão</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Informação sobre Permissão</value>
+    <value>Informação da Permissão</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
     <value>Chave de Permissão</value>
@@ -49,16 +49,16 @@
     <value>Nome da Permissão</value>
   </data>
   <data name="Role Name" xml:space="preserve">
-    <value>Nome do Papel</value>
+    <value>Nome da Função</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
     <value>Funções com esta Permissão</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Os seguintes papéis foram autorizados com esta permissão.</value>
+    <value>As seguintes funções receberam esta permissão.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Os seguintes utilizadores têm esta permissão através das suas atribuições de função.</value>
+    <value>Os seguintes utilizadores têm esta permissão através das suas associações a funções.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Nome de Utilizador</value>

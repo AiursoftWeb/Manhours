@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>Retour aux autorisations</value>
+    <value>Retour aux permissions</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Description</value>
@@ -28,13 +28,13 @@
     <value>Nom d&apos;affichage</value>
   </data>
   <data name="Email" xml:space="preserve">
-    <value>Courriel</value>
+    <value>E-mail</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Aucun rôle n&apos;a cette autorisation.</value>
+    <value>Aucun rôle ne possède cette permission.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>Aucun utilisateur n&apos;a cette autorisation.</value>
+    <value>Aucun utilisateur ne dispose de cette autorisation.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>Détails de la permission</value>
@@ -46,25 +46,25 @@
     <value>Clé de permission</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Nom de permission</value>
+    <value>Nom de la permission</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Nom du rôle</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>Rôles ayant cette autorisation</value>
+    <value>Rôles avec cette autorisation</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Les rôles suivants ont reçu cette autorisation.</value>
+    <value>Les rôles suivants ont obtenu cette permission.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Les utilisateurs suivants disposent de cette autorisation grâce à leurs membres dans des rôles.</value>
+    <value>Les utilisateurs suivants ont cette permission via leur appartenance à un rôle.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Nom d&apos;utilisateur</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
-    <value>Utilisateurs ayant cette autorisation</value>
+    <value>Utilisateurs avec cette autorisation</value>
   </data>
 
 </root>

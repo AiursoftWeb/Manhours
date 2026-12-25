@@ -31,34 +31,34 @@
     <value>Correo electrónico</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>No hay roles con este permiso.</value>
+    <value>Ningún rol tiene este permiso.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>No hay usuarios con este permiso.</value>
+    <value>Ningún usuario tiene este permiso.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Detalles de permiso</value>
+    <value>Detalles del Permiso</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Información de permiso</value>
+    <value>Información del Permiso</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
-    <value>Clave de permiso</value>
+    <value>Clave de Permiso</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Nombre del permiso</value>
+    <value>Nombre del Permiso</value>
   </data>
   <data name="Role Name" xml:space="preserve">
-    <value>Nombre de rol</value>
+    <value>Nombre del Rol</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
     <value>Roles con este permiso</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Los siguientes roles han recibido este permiso.</value>
+    <value>Los siguientes roles tienen concedido este permiso.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Los siguientes usuarios tienen este permiso mediante sus pertenencias a roles.</value>
+    <value>Los siguientes usuarios tienen este permiso a través de sus membresías de rol.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Nombre de usuario</value>

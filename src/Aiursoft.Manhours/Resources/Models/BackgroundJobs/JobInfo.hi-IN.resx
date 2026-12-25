@@ -25,22 +25,22 @@
     <value>त्रुटि संदेश</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>कार्य आईडी</value>
+    <value>जॉब आईडी</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>काम का नाम</value>
+    <value>जॉब का नाम</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>पंक्ति का नाम</value>
+    <value>कतार का नाम</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>कतार में</value>
+    <value>पंक्ति में जोड़ा गया</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>सेवा प्रकार</value>
   </data>
   <data name="Started at" xml:space="preserve">
-    <value>प्रारंभ</value>
+    <value>शुरू हुआ</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>स्थिति</value>

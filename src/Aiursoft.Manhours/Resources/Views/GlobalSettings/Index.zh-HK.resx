@@ -28,7 +28,7 @@
     <value>已設定 - 輸入新值以取代</value>
   </data>
   <data name="Description" xml:space="preserve">
-    <value>描述</value>
+    <value>說明</value>
   </data>
   <data name="Disabled" xml:space="preserve">
     <value>已停用</value>
@@ -70,7 +70,7 @@
     <value>值</value>
   </data>
   <data name="View Current File" xml:space="preserve">
-    <value>檢視現有檔案</value>
+    <value>查看現有檔案</value>
   </data>
 
 </root>

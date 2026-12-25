@@ -34,10 +34,10 @@
     <value>جميع المساهمات</value>
   </data>
   <data name="Beyond comprehension. Take a break, for real." xml:space="preserve">
-    <value>لا يمكن استيعابها. خذ استراحة، بجدية.</value>
+    <value>يفوق التصوّر. خذ استراحة، بجدية.</value>
   </data>
   <data name="Commits" xml:space="preserve">
-    <value>العمليات</value>
+    <value>الالتزامات</value>
   </data>
   <data name="Computing..." xml:space="preserve">
     <value>جاري الحساب...</value>
@@ -67,7 +67,7 @@
     <value>أسطوري! إنتاجيتك تتجاوز كل التوقعات.</value>
   </data>
   <data name="Mainstay. Very active. Solid workload. No need to do so much." xml:space="preserve">
-    <value>عمود فقري. نشط جدًا. عبء عمل متين. لا حاجة للقيام بالكثير.</value>
+    <value>ركيزة أساسية. نشط جدًا. عبء عمل قوي. لا داعي لكل هذا الجهد.</value>
   </data>
   <data name="Moderate workload. Seems like you are in a great working atmosphere." xml:space="preserve">
     <value>عبء عمل معتدل. يبدو أنك في بيئة عمل رائعة.</value>
@@ -97,7 +97,7 @@
     <value>إلى</value>
   </data>
   <data name="Total Commits" xml:space="preserve">
-    <value>إجمالي التعهدات</value>
+    <value>إجمالي الالتزامات</value>
   </data>
   <data name="Total Work Hours" xml:space="preserve">
     <value>إجمالي ساعات العمل</value>

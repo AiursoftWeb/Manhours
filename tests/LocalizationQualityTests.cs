@@ -117,8 +117,8 @@ public partial class LocalizationQualityTests
         var failures = new List<string>();
         foreach (var (relPath, _, key, value) in EnumerateEntries())
         {
-            var keyPlaceholders = PlaceholderRegex().Matches(key).Select(m => m.Value).OrderBy(x => x).ToList();
-            var valPlaceholders = PlaceholderRegex().Matches(value).Select(m => m.Value).OrderBy(x => x).ToList();
+            var keyPlaceholders = PlaceholderRegex().Matches(key).Select(m => m.Value).OrderBy(x => x, StringComparer.Ordinal).ToList();
+            var valPlaceholders = PlaceholderRegex().Matches(value).Select(m => m.Value).OrderBy(x => x, StringComparer.Ordinal).ToList();
             if (!keyPlaceholders.SequenceEqual(valPlaceholders))
             {
                 failures.Add($"{relPath} [{key}]: placeholder mismatch (expected [{string.Join(",", keyPlaceholders)}], got [{string.Join(",", valPlaceholders)}])");

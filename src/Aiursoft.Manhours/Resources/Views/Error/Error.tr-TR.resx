@@ -37,7 +37,7 @@
     <value>Eğer erişim hakkınız olması gerektiğini düşünüyorsanız, lütfen sistem yöneticinizle iletişime geçin. Veya çıkış yapıp tekrar giriş yapmayı deneyin.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Lütfen URL'yi kontrol edip tekrar deneyin. Eğer bu bir sunucu hatası olduğuna inanıyorsanız, lütfen destek ekibiyle iletişime geçin.</value>
+    <value>Lütfen URL&apos;yi kontrol edip tekrar deneyin. Eğer bu bir sunucu hatası olduğuna inanıyorsanız, lütfen destek ekibiyle iletişime geçin.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
     <value>Lütfen isteğinizi kontrol edin ve tekrar deneyin. Eğer bu bir sunucu hatası olduğuna inanıyorsanız, lütfen destek ekibiyle iletişime geçin.</value>

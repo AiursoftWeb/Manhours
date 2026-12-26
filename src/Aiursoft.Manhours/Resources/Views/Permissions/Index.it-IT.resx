@@ -40,7 +40,7 @@
     <value>Permessi</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>I permessi sono definiti dall'applicazione e non possono essere modificati o eliminati. Clicca su un permesso per vedere quali ruoli e utenti lo possiedono.</value>
+    <value>I permessi sono definiti dall&apos;applicazione e non possono essere modificati o eliminati. Clicca su un permesso per vedere quali ruoli e utenti lo possiedono.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>Utenti con Permesso</value>

@@ -34,7 +34,7 @@
     <value>Commits</value>
   </data>
   <data name="Contributed Repositories" xml:space="preserve">
-    <value>Συνεισφερόμενες Αποθετήρια</value>
+    <value>Αποθετήρια με Συνεισφορές</value>
   </data>
   <data name="Days" xml:space="preserve">
     <value>Ημέρες</value>
@@ -55,10 +55,10 @@
     <value>Αποθετήριο</value>
   </data>
   <data name="Repository not tracked?" xml:space="preserve">
-    <value>Αποθετήριο δεν παρακολουθείται;</value>
+    <value>Δεν παρακολουθείται το αποθετήριο;</value>
   </data>
   <data name="Total Commits" xml:space="preserve">
-    <value>Συνολικές Επιτροπές</value>
+    <value>Συνολικά Commits</value>
   </data>
   <data name="Total Work Hours" xml:space="preserve">
     <value>Συνολικές Ώρες Εργασίας</value>

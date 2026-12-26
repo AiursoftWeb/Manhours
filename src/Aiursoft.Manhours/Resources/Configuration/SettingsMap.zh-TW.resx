@@ -22,7 +22,7 @@
     <value>允許使用者修改暱稱</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>允許使用者在個人資料管理頁面中調整其暱稱。</value>
+    <value>允許使用者在個人檔案管理頁面中調整其暱稱。</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>品牌首頁網址</value>
@@ -37,7 +37,7 @@
     <value>ICP編號</value>
   </data>
   <data name="Only repositories from these domains will be persisted to the database and participate in statistics. Separate multiple domains with semicolons (;). Repos from other domains can still generate badges but won&apos;t be stored. Default: github.com;gitlab.com" xml:space="preserve">
-    <value>僅保留來自這些網域的程式碼庫至資料庫並納入統計。多個網域請以分號 (;) 分隔。其他網域的程式碼庫仍可產生徽章，但不會儲存。預設值：github.com;gitlab.com</value>
+    <value>僅來自這些網域的儲存庫會被持久化到資料庫並顯示於熱門儲存庫。多個網域請以逗號分隔（例如：github.com,gitlab.aiursoft.com）。來自其他網域的儲存庫仍可產生徽章，但不會被儲存。</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>專案標誌</value>
@@ -46,7 +46,7 @@
     <value>專案名稱</value>
   </data>
   <data name="Repo Whitelist Domains" xml:space="preserve">
-    <value>存放庫白名單網域</value>
+    <value>儲存庫白名單網域</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>適用於中國大陸使用者的 ICP 備案號碼。留空則隱藏。</value>

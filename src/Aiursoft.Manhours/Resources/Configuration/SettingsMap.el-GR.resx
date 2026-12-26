@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Επιτροπή Ρύθμισης Ονόματος Χρήστη</value>
+    <value>Να Επιτρέπεται στον Χρήστη η Αλλαγή Ψευδωνύμου</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Επιτρέψτε στους χρήστες να τροποποιήσουν το ψευδώνυμό τους στη σελίδα διαχείρισης προφίλ.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>URL Αρχικής Σελίδας Εταιρείας</value>
+    <value>URL αρχικής σελίδας εμπορικού σήματος</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Όνομα Εταιρείας</value>
@@ -34,10 +34,10 @@
     <value>Πίνακας Ειδοποίησης</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
-    <value>Αριθμός ΑΔΚ</value>
+    <value>Αριθμός ICP</value>
   </data>
   <data name="Only repositories from these domains will be persisted to the database and participate in statistics. Separate multiple domains with semicolons (;). Repos from other domains can still generate badges but won&apos;t be stored. Default: github.com;gitlab.com" xml:space="preserve">
-    <value>Μόνο αποθετήρια από αυτές τις domains θα αποθηκεύονται στη βάση δεδομένων και θα συμμετέχουν στα στατιστικά. Διαχωρίστε πολλαπλά domains με ερωτηματικά (;). Τα αποθετήρια από άλλες domains μπορούν ακόμα να δημιουργήσουν σήματα αλλά δεν θα αποθηκεύονται. Προεπιλογή: github.com;gitlab.com</value>
+    <value>Μόνο αποθετήρια από αυτούς τους τομείς θα αποθηκεύονται στη βάση δεδομένων και θα εμφανίζονται στα Κορυφαία Αποθετήρια. Διαχωρίστε πολλαπλούς τομείς με κόμματα (π.χ. github.com,gitlab.aiursoft.com). Αποθετήρια από άλλους τομείς μπορούν ακόμα να δημιουργούν σήματα αλλά δεν θα αποθηκεύονται.</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Λογότυπο Έργου</value>
@@ -49,7 +49,7 @@
     <value>Τομείς Λευκής Λίστας Αποθετηρίου</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Ο αριθμός άδειας ICP για χρήστες της Κίνας. Αφήστε κενό για να κρυφτεί.</value>
+    <value>Ο αριθμός άδειας ICP για χρήστες της κυρίως Κίνας. Αφήστε κενό για να κρυφτεί.</value>
   </data>
   <data name="The URL of the company or project. E.g. https://www.aiursoft.com" xml:space="preserve">
     <value>Η διεύθυνση της εταιρείας ή του έργου. Π.χ. https://www.aiursoft.com</value>
@@ -61,7 +61,7 @@
     <value>Το όνομα του σήματος της εταιρείας ή του έργου. Π.χ. Aiursoft.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Το λογότυπο του έργου που εμφανίζεται στην ναβιγατόρια και τον ποδόσκαλο. Υποστηρίζει jpg, png, svg.</value>
+    <value>Το λογότυπο του έργου που εμφανίζεται στη γραμμή πλοήγησης και στο υποσέλιδο. Υποστηρίζει jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>Το όνομα του έργου που εμφανίζεται στο frontend.</value>

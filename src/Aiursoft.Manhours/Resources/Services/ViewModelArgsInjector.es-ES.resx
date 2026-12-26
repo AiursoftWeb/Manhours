@@ -58,7 +58,7 @@
     <value>Haga clic para iniciar sesión</value>
   </data>
   <data name="Contributions" xml:space="preserve">
-    <value>Aportaciones</value>
+    <value>Contribuciones</value>
   </data>
   <data name="Create Role" xml:space="preserve">
     <value>Crear Rol</value>
@@ -97,7 +97,7 @@
     <value>Características</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Configuración global</value>
+    <value>Ajustes globales</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>Inicio</value>

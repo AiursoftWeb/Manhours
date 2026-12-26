@@ -25,7 +25,7 @@
     <value>Anuluj</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>Strefa Niebezpieczeństwa</value>
+    <value>Strefa zagrożenia</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Usuń konto</value>
@@ -34,7 +34,7 @@
     <value>Usuń dane konta</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Ta operacja trwale usunie wszystkie Twoje dane z naszych serwerów. Obejmuje to Twój profil, komentarze, polubienia oraz ulubione elementy. Tej operacji nie można cofnąć.</value>
+    <value>Ta czynność spowoduje trwałe usunięcie wszystkich Twoich danych z naszych serwerów. Obejmuje to Twój profil, komentarze, polubienia oraz ulubione elementy. Tej operacji nie można cofnąć.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>Tak, usuń moje konto</value>

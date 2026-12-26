@@ -49,7 +49,7 @@
     <value>Permite vizualizarea panoului de control al sarcinilor în fundal și gestionarea sarcinilor.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Permite vizualizarea listei tuturor permisiunilor și a atribuirilor lor către roluri și utilizatori.</value>
+    <value>Permite vizualizarea listei tuturor permisiunilor și a atribuirilor acestora către roluri și utilizatori.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Permite vizualizarea listei cu toți utilizatorii.</value>

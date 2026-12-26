@@ -31,10 +31,10 @@
     <value>Отменено</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Создает тестовые задания в разных очередях (задержка 15–30 сек, 10% вероятность сбоя). Задания в разных очередях выполняются параллельно.</value>
+    <value>Создает тестовые задания в разных очередях (задержка 15–30 секунд, 10% вероятность сбоя). Задания в разных очередях выполняются параллельно.</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Не выполнено</value>
+    <value>Не удалось</value>
   </data>
   <data name="Finished At" xml:space="preserve">
     <value>Завершено в</value>
@@ -46,13 +46,13 @@
     <value>Последний запуск</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>Мониторинг и управление очередями фоновых задач и их статусом выполнения.</value>
+    <value>Мониторинг и управление очередями фоновых заданий и их статусом выполнения.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
     <value>Мониторинг и управление очередями фоновых задач. Запускайте любую зарегистрированную задачу вручную или позвольте планировщику выполнять её автоматически.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
-    <value>Никогда не выполнялось</value>
+    <value>Никогда не выполнялся</value>
   </data>
   <data name="New Job A" xml:space="preserve">
     <value>Новая задача A</value>
@@ -67,13 +67,13 @@
     <value>Нет заданий</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
-    <value>За последний час не было выполнено ни одной задачи.</value>
+    <value>Нет выполненных заданий за последний час.</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Ожидает</value>
+    <value>Ожидание</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Выполняется</value>
+    <value>Обработка</value>
   </data>
   <data name="Queue" xml:space="preserve">
     <value>Очередь</value>
@@ -82,7 +82,7 @@
     <value>Имя очереди</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>В очереди в</value>
+    <value>Поставлено в очередь</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
     <value>Последняя история выполнения</value>
@@ -91,16 +91,16 @@
     <value>Зарегистрированные задания</value>
   </data>
   <data name="Status" xml:space="preserve">
-    <value>Состояние</value>
+    <value>Статус</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Успех</value>
+    <value>Успешно</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
     <value>Запустить сейчас</value>
   </data>
   <data name="last hour" xml:space="preserve">
-    <value>последнего часа</value>
+    <value>последний час</value>
   </data>
 
 </root>

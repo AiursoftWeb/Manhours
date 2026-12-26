@@ -25,22 +25,22 @@
     <value>Fehlermeldung</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>Auftrags-ID</value>
+    <value>Job-ID</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>Auftragsname</value>
+    <value>Job-Name</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>Warteschlangenname</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Warteschlange bei</value>
+    <value>In der Warteschlange seit</value>
   </data>
   <data name="Service type" xml:space="preserve">
-    <value>Servicetyp</value>
+    <value>Diensttyp</value>
   </data>
   <data name="Started at" xml:space="preserve">
-    <value>Startzeitpunkt</value>
+    <value>Gestartet am</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="All Permissions" xml:space="preserve">
-    <value>Sve dopuštenja</value>
+    <value>Sve dozvole</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
     <value>Dodijeljeno ulogama</value>
@@ -31,16 +31,16 @@
     <value>Nema korisnika</value>
   </data>
   <data name="Not assigned" xml:space="preserve">
-    <value>Nije dodijeljeno</value>
+    <value>Nedodijeljeno</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
     <value>Naziv dozvole</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>Dozvole</value>
+    <value>Dopuštenja</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Doze su definirane od strane aplikacije i ne mogu se uređivati niti brisati. Kliknite na dozvolu da biste vidjeli koje uloge i korisnici je imaju.</value>
+    <value>Dozvole definira aplikacija i ne mogu se uređivati niti brisati. Kliknite na dozvolu da biste vidjeli koje uloge i korisnici je imaju.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>Korisnici s dopuštenjem</value>
@@ -49,7 +49,7 @@
     <value>uloga(e)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
-    <value>korisnik(a)</value>
+    <value>korisnik(i)</value>
   </data>
 
 </root>

@@ -112,7 +112,7 @@
     <value>於 Visual Studio 執行</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>自訂主機</value>
+    <value>自架設</value>
   </data>
   <data name="That will start a web server at http://localhost:5000 and you can test the app." xml:space="preserve">
     <value>這會啟動一個位於 http://localhost:5000 的網頁伺服器，您亦可以測試應用程式。</value>
@@ -130,7 +130,7 @@
     <value>瀏覽 http://localhost:5000。</value>
   </data>
   <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
-    <value>我們非常重視您的反饋！您可透過問題追蹤器提交建議或功能請求。</value>
+    <value>我們非常重視您的意見回饋！您可以透過問題追蹤器提交建議或功能請求。</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
     <value>以及預設密碼為：</value>

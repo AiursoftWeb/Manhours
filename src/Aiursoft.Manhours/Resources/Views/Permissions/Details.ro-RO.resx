@@ -28,7 +28,7 @@
     <value>Nume afișat</value>
   </data>
   <data name="Email" xml:space="preserve">
-    <value>Email</value>
+    <value>E-mail</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
     <value>Niciun rol nu are această permisiune.</value>
@@ -37,34 +37,34 @@
     <value>Niciun utilizator nu are această permisiune.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Detalii permisiune</value>
+    <value>Detalii Permisiune</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Informații despre permisiune</value>
+    <value>Informații despre Permisiune</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
-    <value>Cheie permisiune</value>
+    <value>Cheie de Permisiune</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Nume permisiune</value>
+    <value>Denumirea permisiunii</value>
   </data>
   <data name="Role Name" xml:space="preserve">
-    <value>Nume rol</value>
+    <value>Nume Rol</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>Roluri cu această permisiune</value>
+    <value>Roluri cu această Permisiune</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
     <value>Următoarele roluri au primit această permisiune.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Următoarele utilizatori au această permisiune prin membrarea lor în roluri.</value>
+    <value>Următorii utilizatori au această permisiune prin apartenența la roluri.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Nume utilizator</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
-    <value>Utilizatori cu această permisiune</value>
+    <value>Utilizatorii cu această Permisiune</value>
   </data>
 
 </root>

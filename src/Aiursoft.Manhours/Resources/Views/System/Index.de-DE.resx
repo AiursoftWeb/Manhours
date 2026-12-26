@@ -52,7 +52,7 @@
     <value>Datenbankmigrationen</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
-    <value>Anzahl der Datenbanktabellen</value>
+    <value>Zeilenanzahl der Datenbanktabellen</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Verzeichnis</value>
@@ -70,7 +70,7 @@
     <value>GC-Modus</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Anzahl der Handles</value>
+    <value>Handle-Anzahl</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Header</value>
@@ -118,10 +118,10 @@
     <value>Entfernte IP-Adresse</value>
   </data>
   <data name="Remote Port" xml:space="preserve">
-    <value>Remote Port</value>
+    <value>Entfernter Port</value>
   </data>
   <data name="Request HTTP Headers" xml:space="preserve">
-    <value>Angeforderte HTTP-Header</value>
+    <value>HTTP-Header der Anfrage</value>
   </data>
   <data name="Request Properties" xml:space="preserve">
     <value>Anfrageeigenschaften</value>
@@ -166,7 +166,7 @@
     <value>Thread-Anzahl</value>
   </data>
   <data name="Uptime" xml:space="preserve">
-    <value>Laufzeit</value>
+    <value>Betriebszeit</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Benutzername</value>

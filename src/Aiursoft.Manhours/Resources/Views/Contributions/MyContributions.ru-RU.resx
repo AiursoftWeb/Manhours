@@ -28,7 +28,7 @@
     <value>Добавить репозиторий сейчас</value>
   </data>
   <data name="All Contributions" xml:space="preserve">
-    <value>Все вклады</value>
+    <value>Весь вклад</value>
   </data>
   <data name="Commits" xml:space="preserve">
     <value>Коммиты</value>
@@ -46,7 +46,7 @@
     <value>Мои вклады</value>
   </data>
   <data name="No contributions found yet. Start coding!" xml:space="preserve">
-    <value>Пока нет вкладов. Начните программировать!</value>
+    <value>Вклада пока нет. Начните писать код!</value>
   </data>
   <data name="Profile Details" xml:space="preserve">
     <value>Детали профиля</value>

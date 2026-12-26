@@ -22,16 +22,16 @@
     <value>Avbruten</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Misslyckad</value>
+    <value>Misslyckades</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Väntar</value>
+    <value>Väntande</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Bearbetas</value>
+    <value>Bearbetar</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Slutförd</value>
+    <value>Klar</value>
   </data>
 
 </root>

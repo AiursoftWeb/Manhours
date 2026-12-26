@@ -34,7 +34,7 @@
     <value>Poista tilin tiedot</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Tämä toiminto poistaa kaikki tietosi palvelimiltamme pysyvästi. Tietoihin kuuluvat profiilisi, kommenttisi, tykkäyksesi ja suosikkisi. Tätä toimintoa ei voi peruuttaa.</value>
+    <value>Tämä toiminto poistaa kaikki tietosi pysyvästi palvelimiltamme. Tähän sisältyvät profiilisi, kommenttisi, tykkäyksesi ja suosikkisi. Tätä toimintoa ei voi peruuttaa.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>Kyllä, poista tilini</value>

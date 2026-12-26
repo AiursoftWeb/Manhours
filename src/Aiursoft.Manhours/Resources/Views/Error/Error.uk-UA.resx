@@ -37,10 +37,10 @@
     <value>Якщо ви вважаєте, що маєте доступ, зверніться до адміністратора системи. Або спробуйте вийти з системи та увійти знову.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Будь ласка, перевірте URL-адресу та спробуйте ще раз. Якщо ви вважаєте, що це помилка сервера, будь ласка, зв’яжіться з підтримкою.</value>
+    <value>Будь ласка, перевірте URL-адресу та спробуйте ще раз. Якщо ви вважаєте, що це помилка сервера, будь ласка, зверніться до підтримки.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Будь ласка, перевірте свій запит і спробуйте ще раз. Якщо ви вважаєте, що це помилка сервера, будь ласка, зверніться до підтримки.</value>
+    <value>Будь ласка, перевірте ваш запит і спробуйте ще раз. Якщо ви вважаєте, що це помилка сервера, будь ласка, зверніться до підтримки.</value>
   </data>
   <data name="Please contact the administrator for help." xml:space="preserve">
     <value>Будь ласка, зверніться до адміністратора за допомогою.</value>
@@ -64,7 +64,7 @@
     <value>Нам дуже шкода, сталася помилка під час обробки вашого запиту.</value>
   </data>
   <data name="Your browser sent a request that this server could not understand." xml:space="preserve">
-    <value>Ваш браузер надіслав запит, який цей сервер не може зрозуміти.</value>
+    <value>Ваш браузер надіслав запит, який цей сервер не міг зрозуміти.</value>
   </data>
 
 </root>

@@ -37,7 +37,7 @@
     <value>Esta ação apagará permanentemente todos os seus dados dos nossos servidores. Isso inclui seu perfil, comentários, curtidas e favoritos. Esta ação não pode ser desfeita.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>Sim, exclua minha conta</value>
+    <value>Sim, excluir minha conta</value>
   </data>
 
 </root>

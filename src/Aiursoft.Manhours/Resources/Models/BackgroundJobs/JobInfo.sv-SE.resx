@@ -19,28 +19,28 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Completed at" xml:space="preserve">
-    <value>Slutförd kl.</value>
+    <value>Klar vid</value>
   </data>
   <data name="Error message" xml:space="preserve">
-    <value>Felmeldning</value>
+    <value>Felmeddelande</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>Job-ID</value>
+    <value>Jobb-ID</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>Jobnamn</value>
+    <value>Jobbnamn</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>Könamn</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Köad vid</value>
+    <value>Köad kl.</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>Tjänsttyp</value>
   </data>
   <data name="Started at" xml:space="preserve">
-    <value>Startad vid</value>
+    <value>Startad kl.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>

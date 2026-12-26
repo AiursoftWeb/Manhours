@@ -22,7 +22,7 @@
     <value>เสร็จสิ้นเมื่อ</value>
   </data>
   <data name="Error message" xml:space="preserve">
-    <value>ข้อความผิดพลาด</value>
+    <value>ข้อความข้อผิดพลาด</value>
   </data>
   <data name="Job ID" xml:space="preserve">
     <value>รหัสงาน</value>
@@ -34,13 +34,13 @@
     <value>ชื่อคิว</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>คิวเมื่อ</value>
+    <value>เข้าคิวเมื่อ</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>ประเภทบริการ</value>
   </data>
   <data name="Started at" xml:space="preserve">
-    <value>เริ่มเมื่อ</value>
+    <value>เริ่มต้นที่</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>สถานะ</value>

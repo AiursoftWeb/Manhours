@@ -34,13 +34,13 @@
     <value>隊列名稱</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>排隊時間</value>
+    <value>加入佇列時間</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>服務類型</value>
   </data>
   <data name="Started at" xml:space="preserve">
-    <value>開始時間</value>
+    <value>開始於</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>狀態</value>

@@ -85,13 +85,13 @@
     <value>ช่วงเวลาการรายงาน</value>
   </data>
   <data name="Repository" xml:space="preserve">
-    <value>ที่เก็บรหัส</value>
+    <value>ที่เก็บโค้ด</value>
   </data>
   <data name="Repository Contributions (Last 7 Days)" xml:space="preserve">
     <value>ผลงานใน Repository (7 วันที่ผ่านมา)</value>
   </data>
   <data name="Repository not tracked?" xml:space="preserve">
-    <value>ไม่พบการติดตาม Repository?</value>
+    <value>ยังไม่ได้ติดตาม Repository?</value>
   </data>
   <data name="To" xml:space="preserve">
     <value>ถึง</value>

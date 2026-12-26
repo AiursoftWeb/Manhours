@@ -25,16 +25,16 @@
     <value>Açıklama</value>
   </data>
   <data name="Display Name" xml:space="preserve">
-    <value>Görüntüleme Adı</value>
+    <value>Görünen Ad</value>
   </data>
   <data name="Email" xml:space="preserve">
     <value>E-posta</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Bu izne sahip rol yok.</value>
+    <value>Bu izne sahip hiçbir rol bulunmuyor.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>Hiçbir kullanıcı bu izne sahip değil.</value>
+    <value>Bu izne sahip kullanıcı yok.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>İzin Detayları</value>
@@ -52,13 +52,13 @@
     <value>Rol Adı</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>Bu İzne Sahip Roller</value>
+    <value>Bu İzinle İlişkili Roller</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Aşağıdaki roller bu izne sahip hale getirildi.</value>
+    <value>Bu izin aşağıdaki rollere verilmiştir.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Aşağıdaki kullanıcılar, rollerine üyelikleri nedeniyle bu izne sahiptir.</value>
+    <value>Aşağıdaki kullanıcılar bu izne rol üyelikleri aracılığıyla sahiptir.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Kullanıcı Adı</value>

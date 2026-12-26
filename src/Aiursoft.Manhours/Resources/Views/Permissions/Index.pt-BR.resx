@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="All Permissions" xml:space="preserve">
-    <value>Todos os Permissões</value>
+    <value>Todas as Permissões</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
     <value>Atribuído a Funções</value>
@@ -40,13 +40,13 @@
     <value>Permissões</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Permissões são definidas pelo aplicativo e não podem ser editadas ou excluídas. Clique em uma permissão para ver quais funções e usuários têm acesso a ela.</value>
+    <value>As permissões são definidas pelo aplicativo e não podem ser editadas ou excluídas. Clique em uma permissão para ver quais funções e usuários a possuem.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>Usuários com Permissão</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>cargo(s)</value>
+    <value>função(ões)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
     <value>usuário(s)</value>

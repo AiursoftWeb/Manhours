@@ -22,7 +22,7 @@
     <value>Kaikki käyttöoikeudet</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
-    <value>Rooliin määrätty</value>
+    <value>Annettu rooleille</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Kuvaus</value>
@@ -31,25 +31,25 @@
     <value>Ei käyttäjiä</value>
   </data>
   <data name="Not assigned" xml:space="preserve">
-    <value>Ei määritelty</value>
+    <value>Ei määritetty</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
     <value>Käyttöoikeuden nimi</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>Oikeudet</value>
+    <value>Käyttöoikeudet</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Oikeudet määritellään sovelluksella ja niitä ei voi muokata tai poistaa. Klikkaa oikeutta nähdäksesi, mitkä roolit ja käyttäjät sitä käyttävät.</value>
+    <value>Käyttöoikeudet määritellään sovelluksessa, eikä niitä voi muokata tai poistaa. Klikkaa käyttöoikeutta nähdäksesi, mitkä roolit ja käyttäjät sitä käyttävät.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
-    <value>Käyttäjät, joilla on oikeus</value>
+    <value>Käyttäjät, joilla on käyttöoikeus</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>rooli(ka)</value>
+    <value>rooli(a)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
-    <value>käyttäjä(t)</value>
+    <value>käyttäjä(ä)</value>
   </data>
 
 </root>

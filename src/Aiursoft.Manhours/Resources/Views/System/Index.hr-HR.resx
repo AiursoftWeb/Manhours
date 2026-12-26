@@ -61,7 +61,7 @@
     <value>Docker spremnik</value>
   </data>
   <data name="Environment" xml:space="preserve">
-    <value>Environment</value>
+    <value>Okruženje</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
     <value>GC memorija</value>
@@ -70,7 +70,7 @@
     <value>Način GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Broj ručki</value>
+    <value>Broj handleova</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Zaglavlje</value>
@@ -79,13 +79,13 @@
     <value>Domaćin</value>
   </data>
   <data name="Is HTTPS" xml:space="preserve">
-    <value>Je li HTTPS</value>
+    <value>Je HTTPS</value>
   </data>
   <data name="Local Port" xml:space="preserve">
     <value>Lokalni port</value>
   </data>
   <data name="Machine Name" xml:space="preserve">
-    <value>Ime stroja</value>
+    <value>Naziv stroja</value>
   </data>
   <data name="Memory Usage" xml:space="preserve">
     <value>Korištenje memorije</value>
@@ -100,7 +100,7 @@
     <value>Putanja</value>
   </data>
   <data name="Pending: {0}" xml:space="preserve">
-    <value>Za izvođenje: {0}</value>
+    <value>Na čekanju: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>Arhitektura procesa</value>
@@ -136,7 +136,7 @@
     <value>Ponovno pokretanje...</value>
   </data>
   <data name="Rows" xml:space="preserve">
-    <value>Redaka</value>
+    <value>Retci</value>
   </data>
   <data name="Scheme" xml:space="preserve">
     <value>Shema</value>
@@ -148,7 +148,7 @@
     <value>Vrijeme poslužitelja</value>
   </data>
   <data name="Start Time" xml:space="preserve">
-    <value>Vrijeme pokretanja</value>
+    <value>Vrijeme početka</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>Sustav</value>
@@ -160,7 +160,7 @@
     <value>Tablica</value>
   </data>
   <data name="This will gracefully shut down the application. A process manager is expected to restart it." xml:space="preserve">
-    <value>Ovo će uredno zatvoriti aplikaciju. Očekuje se da će upravitelj procesa ponovno pokrenuti aplikaciju.</value>
+    <value>Ovo će uredno zatvoriti aplikaciju. Procesni menadžer trebao bi je ponovno pokrenuti.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
     <value>Broj niti</value>
@@ -178,7 +178,7 @@
     <value>Radni proces</value>
   </data>
   <data name="Yes, Restart Now" xml:space="preserve">
-    <value>Da, pokreni odmah</value>
+    <value>Da, ponovno pokreni odmah</value>
   </data>
 
 </root>

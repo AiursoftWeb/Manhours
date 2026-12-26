@@ -31,7 +31,7 @@
     <value>Cancelado</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Crea trabajos de prueba en diferentes colas (dormir entre 15-30s, tasa de fallo del 10%). Los trabajos en diferentes colas se ejecutan en paralelo.</value>
+    <value>Crea trabajos de prueba en colas diferentes (pausa de 15-30 s, tasa de fallo del 10 %). Los trabajos en colas diferentes se ejecutan en paralelo.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Fallido</value>
@@ -46,7 +46,7 @@
     <value>Última ejecución</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>Supervisar y gestionar colas de trabajos en segundo plano y su estado de ejecución.</value>
+    <value>Supervisar y gestionar las colas de trabajos en segundo plano y su estado de ejecución.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
     <value>Vigila y gestiona las colas de trabajos en segundo plano. Ejecuta manualmente cualquier trabajo registrado o deja que el programador lo ejecute automáticamente.</value>
@@ -94,7 +94,7 @@
     <value>Estado</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Correcto</value>
+    <value>Éxito</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
     <value>Ejecutar ahora</value>

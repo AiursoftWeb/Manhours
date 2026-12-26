@@ -34,7 +34,7 @@
     <value>الترجمات المدعومة بالذكاء الاصطناعي</value>
   </data>
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
-    <value>احقق المزيد مع قالب Aiursoft</value>
+    <value>حقّق المزيد مع قالب Aiursoft</value>
   </data>
   <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>يُعتبر قالب Aiursoft خيارنا النهائي لمشاريع المؤسسات! فهو مصمم خصيصًا للمطورين، ويتميز بخفته مع قوته. يمكننا تخطي جميع الإجراءات الروتينية للمصادقة وإدارة المستخدمين.</value>
@@ -112,7 +112,7 @@
     <value>انتقل إلى لوحة التحكم</value>
   </data>
   <data name="HTML" xml:space="preserve">
-    <value>لغة ترميز النص الفائق</value>
+    <value>HTML</value>
   </data>
   <data name="HTTP Clone URL" xml:space="preserve">
     <value>رابط استنساخ HTTP</value>
@@ -163,7 +163,7 @@
     <value>ساعات العمل</value>
   </data>
   <data name="Markdown" xml:space="preserve">
-    <value>ماركداون</value>
+    <value>Markdown</value>
   </data>
   <data name="Markdown To HTML" xml:space="preserve">
     <value>تحويل Markdown إلى HTML</value>

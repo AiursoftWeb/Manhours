@@ -34,7 +34,7 @@
     <value>สถาปัตยกรรมซีพียู</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>จำนวนแกนซีพียู</value>
+    <value>จำนวนคอร์ซีพียู</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
@@ -94,7 +94,7 @@
     <value>วิธีการ</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>การย้ายข้อมูล</value>
+    <value>การย้ายฐานข้อมูล</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>เส้นทาง</value>

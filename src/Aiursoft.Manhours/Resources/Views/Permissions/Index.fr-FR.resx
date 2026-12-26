@@ -34,16 +34,16 @@
     <value>Non attribué</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Nom de permission</value>
+    <value>Nom de la permission</value>
   </data>
   <data name="Permissions" xml:space="preserve">
-    <value>Permissions</value>
+    <value>Autorisations</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Les autorisations sont définies par l&apos;application et ne peuvent pas être modifiées ni supprimées. Cliquez sur une autorisation pour voir quels rôles et utilisateurs en disposent.</value>
+    <value>Les permissions sont définies par l'application et ne peuvent pas être modifiées ou supprimées. Cliquez sur une permission pour voir quels rôles et utilisateurs la possèdent.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
-    <value>Utilisateurs ayant cette autorisation</value>
+    <value>Utilisateurs avec l'autorisation</value>
   </data>
   <data name="role(s)" xml:space="preserve">
     <value>rôle(s)</value>

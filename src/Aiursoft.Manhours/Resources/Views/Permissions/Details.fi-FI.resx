@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>Takaisin oikeuksia</value>
+    <value>Takaisin käyttöoikeuksiin</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Kuvaus</value>
@@ -31,19 +31,19 @@
     <value>Sähköposti</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Ei rooleista ole tätä oikeutta.</value>
+    <value>Yhdelläkään roolilla ei ole tätä käyttöoikeutta.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>Ei käyttäjiä ole tätä oikeutta.</value>
+    <value>Kenelläkään käyttäjällä ei ole tätä oikeutta.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Oikeuksien tiedot</value>
+    <value>Käyttöoikeuksien tiedot</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Luvan tiedot</value>
+    <value>Käyttöoikeustiedot</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
-    <value>Oikeuskoodi</value>
+    <value>Käyttöoikeuden avain</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
     <value>Käyttöoikeuden nimi</value>
@@ -52,19 +52,19 @@
     <value>Roolin nimi</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>Roolit tämän käyttöoikeuden kanssa</value>
+    <value>Roolit, joilla on tämä käyttöoikeus</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Seuraavat roolit on myönnetty tähän lupaan.</value>
+    <value>Seuraavat roolit ovat saaneet tämän käyttöoikeuden.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Seuraavat käyttäjät ovat tätä oikeutta omistavat roolien jäsenyyksien kautta.</value>
+    <value>Seuraavilla käyttäjillä on tämä käyttöoikeus roolijäsenyyksiensä kautta.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Käyttäjänimi</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
-    <value>Käyttäjät tämän luvan kanssa</value>
+    <value>Käyttäjät, joilla on tämä oikeus</value>
   </data>
 
 </root>

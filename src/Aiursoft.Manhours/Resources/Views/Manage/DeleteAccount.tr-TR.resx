@@ -34,7 +34,7 @@
     <value>Hesap Verilerini Sil</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Bu işlem, tüm verilerinizi sunucularımızdan kalıcı olarak silecektir. Bu, profilinizi, yorumlarınızı, beğenilerinizi ve favorilerinizi içerir. Bu işlem geri alınamaz.</value>
+    <value>Bu işlem, tüm verilerinizi sunucularımızdan kalıcı olarak siler. Bu, profilinizi, yorumlarınızı, beğenilerinizi ve favorilerinizi içerir. Bu işlem geri alınamaz.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>Evet, hesabımı sil</value>

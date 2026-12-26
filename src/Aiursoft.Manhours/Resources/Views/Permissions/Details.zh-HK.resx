@@ -37,7 +37,7 @@
     <value>沒有用戶擁有此權限。</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>權限詳情</value>
+    <value>權限詳細資料</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
     <value>權限資訊</value>
@@ -52,19 +52,19 @@
     <value>角色名稱</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>擁有此權限的角色</value>
+    <value>具有此權限的角色</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>以下角色已獲授予此權限。</value>
+    <value>以下角色已獲此權限。</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>以下用戶因角色成員資格而擁有此權限。</value>
+    <value>以下用戶透過其所屬角色擁有此權限。</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>用戶名</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
-    <value>擁有此權限的使用者</value>
+    <value>擁有此權限的用戶</value>
   </data>
 
 </root>

@@ -49,10 +49,10 @@
     <value>開発 &amp; 手動実行</value>
   </data>
   <data name="Execute `dotnet run` to run the app." xml:space="preserve">
-    <value>dotnet run` を実行してアプリを起動します。</value>
+    <value>`dotnet run` を実行してアプリを起動します。</value>
   </data>
   <data name="Execute `npm install` at `wwwroot` folder." xml:space="preserve">
-    <value>wwwroot` フォルダで `npm install` を実行してください。</value>
+    <value>`wwwroot` フォルダで `npm install` を実行してください。</value>
   </data>
   <data name="First, install Docker. Then run the following commands in a Linux shell:" xml:space="preserve">
     <value>最初に Docker をインストールしてください。その後、次のコマンドを Linux シェルで実行してください。</value>
@@ -70,10 +70,10 @@
     <value>ライブデモ</value>
   </data>
   <data name="ManHours is a tool to generate a badge for your repository. When skimming a                                new repository, you can see how much time went into creating it. Deploy this on your                                server, open ManHours in your browser, and generate badges for your projects                                instantly." xml:space="preserve">
-    <value>ManHours は、リポジトリ用のバッジを生成するためのツールです。新しいリポジトリをスキャンする際に、作成にどれだけの時間がかかったかを確認できます。これをサーバーにデプロイし、ブラウザで ManHours を開き、プロジェクトのバッジを即座に生成できます。</value>
+    <value>ManHours はリポジトリ用のバッジを生成するツールです。新しいリポジトリにざっと目を通す際に、作成にどれだけの時間がかかったかを確認できます。これをサーバーにデプロイし、ブラウザで ManHours を開いて、プロジェクトのバッジを即座に生成できます。</value>
   </data>
   <data name="Open the `.sln` file." xml:space="preserve">
-    <value>.sln` ファイルを開いてください。</value>
+    <value>`.sln` ファイルを開いてください。</value>
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>またはカスタムポートを使用する場合：</value>

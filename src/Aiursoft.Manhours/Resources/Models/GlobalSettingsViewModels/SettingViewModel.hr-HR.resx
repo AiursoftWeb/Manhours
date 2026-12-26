@@ -34,7 +34,7 @@
     <value>Je konfigurirano</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
-    <value>Preuzeto iz konfiguracije</value>
+    <value>Prepisano iz konfiguracije</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>Ključ</value>
@@ -52,7 +52,7 @@
     <value>{0} je obavezan.</value>
   </data>
   <data name="Type" xml:space="preserve">
-    <value>Vrsta</value>
+    <value>Tip</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Vrijednost</value>

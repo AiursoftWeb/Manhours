@@ -25,7 +25,7 @@
     <value>Una panoramica dell&apos;ambiente server dell&apos;applicazione, del processo e del contesto della richiesta corrente.</value>
   </data>
   <data name="Applied / Defined" xml:space="preserve">
-    <value>Applicate / Definite</value>
+    <value>Applicato / Definito</value>
   </data>
   <data name="Are you sure you want to restart the application? This action is irreversible and will terminate all active connections." xml:space="preserve">
     <value>Sei sicuro di voler riavviare l&apos;applicazione? Questa azione è irreversibile e terminerà tutte le connessioni attive.</value>
@@ -94,7 +94,7 @@
     <value>Metodo</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>Migration</value>
+    <value>Migrazione</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>Percorso</value>

@@ -46,10 +46,10 @@
     <value>Ger tillgång att visa systemnivåinformation och inställningar.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
-    <value>Tillåter visning av bakgrundsjobbskärmen och hantering av jobb.</value>
+    <value>Tillåter visning av bakgrundsjobbets instrumentpanel och hantering av jobb.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Tillåter visning av listan över alla behörigheter och deras tilldelningar till roller och användare.</value>
+    <value>Tillåter att visa listan över alla behörigheter och deras tilldelningar till roller och användare.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Tillåter att se listan över alla användare.</value>

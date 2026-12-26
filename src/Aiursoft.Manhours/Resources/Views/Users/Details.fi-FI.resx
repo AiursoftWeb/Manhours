@@ -43,10 +43,10 @@
     <value>Muokkaa tätä käyttäjää</value>
   </data>
   <data name="Effective Permissions" xml:space="preserve">
-    <value>Vaikuttavat käyttöoikeudet</value>
+    <value>Voimassa olevat käyttöoikeudet</value>
   </data>
   <data name="Effective Permissions (from all roles)" xml:space="preserve">
-    <value>Vaikuttavat käyttöoikeudet (kaikista rooleista)</value>
+    <value>Voimassa olevat käyttöoikeudet (kaikista rooleista)</value>
   </data>
   <data name="Email" xml:space="preserve">
     <value>Sähköposti</value>
@@ -58,7 +58,7 @@
     <value>Profiilin tiedot</value>
   </data>
   <data name="This user has no effective permissions." xml:space="preserve">
-    <value>Tällä käyttäjällä ei ole vaikuttavia käyttöoikeuksia.</value>
+    <value>Tällä käyttäjällä ei ole voimassa olevia käyttöoikeuksia.</value>
   </data>
   <data name="This user has not been assigned any roles." xml:space="preserve">
     <value>Tälle käyttäjälle ei ole määritetty yhtään roolia.</value>

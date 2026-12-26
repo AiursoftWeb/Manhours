@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Permitir al usuario cambiar el apodo</value>
+    <value>Permitir al usuario modificar el apodo</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Permitir a los usuarios ajustar su apodo en la página de gestión de perfil.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>URL del sitio web de la marca</value>
+    <value>URL de inicio de la marca</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Nombre de marca</value>
@@ -34,7 +34,7 @@
     <value>Banner del panel de control</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
-    <value>Número de ICP</value>
+    <value>Número ICP</value>
   </data>
   <data name="Only repositories from these domains will be persisted to the database and participate in statistics. Separate multiple domains with semicolons (;). Repos from other domains can still generate badges but won&apos;t be stored. Default: github.com;gitlab.com" xml:space="preserve">
     <value>Solo los repositorios de estos dominios se guardarán en la base de datos y participarán en las estadísticas. Separe varios dominios con puntos y coma (;). Los repositorios de otros dominios aún pueden generar insignias, pero no se almacenarán. Predeterminado: github.com;gitlab.com</value>
@@ -49,7 +49,7 @@
     <value>Dominios de la lista blanca de repositorios</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>El número de licencia ICP para usuarios de la región principal de China. Deje en blanco para ocultarlo.</value>
+    <value>El número de licencia ICP para usuarios de China continental. Déjelo en blanco para ocultarlo.</value>
   </data>
   <data name="The URL of the company or project. E.g. https://www.aiursoft.com" xml:space="preserve">
     <value>La URL de la empresa o proyecto. Por ejemplo: https://www.aiursoft.com</value>
@@ -61,7 +61,7 @@
     <value>El nombre de marca de la empresa o proyecto. Por ejemplo: Aiursoft.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>El logotipo del proyecto mostrado en la barra de navegación y el pie de página. Se admiten formatos jpg, png y svg.</value>
+    <value>El logotipo del proyecto se muestra en la barra de navegación y el pie de página. Se admiten archivos jpg, png y svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>El nombre del proyecto mostrado en la interfaz de usuario.</value>

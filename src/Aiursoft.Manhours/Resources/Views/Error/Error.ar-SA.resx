@@ -34,13 +34,13 @@
     <value>خطأ.</value>
   </data>
   <data name="If you believe you should have access, please contact your system administrator. Or try signing out and signing in again." xml:space="preserve">
-    <value>إذا كنت تعتقد أن لديك الصلاحيات للوصول، يُرجى التواصل مع مسؤول النظام الخاص بك. أو حاول تسجيل الخروج ثم تسجيل الدخول مرة أخرى.</value>
+    <value>إذا كنت تعتقد أن لديك الصلاحية للوصول، يُرجى الاتصال بمدير النظام الخاص بك. أو حاول تسجيل الخروج ثم تسجيل الدخول مرة أخرى.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>يرجى التحقق من عنوان URL والمحاولة مرة أخرى. إذا كنت تعتقد أن هذا خطأ في الخادم، يرجى الاتصال بالدعم.</value>
+    <value>يرجى التحقق من عنوان URL والمحاولة مرة أخرى. إذا كنت تعتقد أن هذه مشكلة في الخادم، فيرجى الاتصال بدعم العملاء.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>يرجى التحقق من طلبك وحاول مرة أخرى. إذا كنت تعتقد أن هذا خطأ في الخادم، يرجى الاتصال بدعم العملاء.</value>
+    <value>يرجى التحقق من طلبك وحاول مرة أخرى. إذا كنت تعتقد أن هذا خطأ في الخادم، يرجى الاتصال بالدعم.</value>
   </data>
   <data name="Please contact the administrator for help." xml:space="preserve">
     <value>يرجى التواصل مع المسؤول للمساعدة.</value>

@@ -52,7 +52,7 @@
     <value>ดำเนินการ `dotnet run` เพื่อรันแอป</value>
   </data>
   <data name="Execute `npm install` at `wwwroot` folder." xml:space="preserve">
-    <value>ดำเนินการ `npm install` ที่โฟลเดอร์ `wwwroot</value>
+    <value>ดำเนินการ `npm install` ที่โฟลเดอร์ `wwwroot`</value>
   </data>
   <data name="First, install Docker. Then run the following commands in a Linux shell:" xml:space="preserve">
     <value>ก่อนอื่น ติดตั้ง Docker แล้วรันคำสั่งต่อไปนี้ใน shell ของ Linux</value>
@@ -64,13 +64,13 @@
     <value>GitLab</value>
   </data>
   <data name="Image" xml:space="preserve">
-    <value>ภาพ</value>
+    <value>อิมเมจ</value>
   </data>
   <data name="Live Demo" xml:space="preserve">
-    <value>ดемอสด</value>
+    <value>เดโมสด</value>
   </data>
   <data name="ManHours is a tool to generate a badge for your repository. When skimming a                                new repository, you can see how much time went into creating it. Deploy this on your                                server, open ManHours in your browser, and generate badges for your projects                                instantly." xml:space="preserve">
-    <value>ManHours เป็นเครื่องมือที่ใช้สร้างบัตรสำหรับรีพอซิทอรีของคุณ ขณะที่กำลังดูรีพอซิทอรีใหม่ ๆ คุณจะเห็นว่าใช้เวลาเท่าใดในการสร้างมัน ติดตั้งบนเซิร์ฟเวอร์ของคุณ แล้วเปิด ManHours ในเบราว์เซอร์ และสร้างบัตรสำหรับโปรเจกต์ของคุณได้ทันที</value>
+    <value>ManHours เป็นเครื่องมือที่ใช้สร้างแบดจ์สำหรับรีพอซิทอรีของคุณ เมื่อเปิดดูรีพอซิทอรีใหม่ คุณจะเห็นได้ว่าใช้เวลาสร้างไปเท่าใด ติดตั้งบนเซิร์ฟเวอร์ของคุณ เปิด ManHours ในเบราว์เซอร์ และสร้างแบดจ์สำหรับโปรเจกต์ของคุณได้ทันที</value>
   </data>
   <data name="Open the `.sln` file." xml:space="preserve">
     <value>เปิดไฟล์ .sln</value>
@@ -91,7 +91,7 @@
     <value>คุณสมบัติ</value>
   </data>
   <data name="Pull Request" xml:space="preserve">
-    <value>ขอร้องให้รวมการเปลี่ยนแปลง</value>
+    <value>Pull Request</value>
   </data>
   <data name="Recommended" xml:space="preserve">
     <value>ที่แนะนำ</value>

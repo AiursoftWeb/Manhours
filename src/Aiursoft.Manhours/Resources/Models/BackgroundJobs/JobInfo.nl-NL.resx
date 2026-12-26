@@ -25,19 +25,19 @@
     <value>Foutmelding</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>Functie-ID</value>
+    <value>Taak-ID</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>Baan naam</value>
+    <value>Taaknaam</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>Wachtrijnaam</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Gekwacht op</value>
+    <value>In de wachtrij geplaatst op</value>
   </data>
   <data name="Service type" xml:space="preserve">
-    <value>Service type</value>
+    <value>Servicetype</value>
   </data>
   <data name="Started at" xml:space="preserve">
     <value>Gestart op</value>

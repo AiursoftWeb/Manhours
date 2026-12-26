@@ -25,7 +25,7 @@
     <value>Повідомлення про помилку</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>ID завдання</value>
+    <value>Ідентифікатор завдання</value>
   </data>
   <data name="Job Name" xml:space="preserve">
     <value>Назва завдання</value>
@@ -34,10 +34,10 @@
     <value>Назва черги</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Очереджено о</value>
+    <value>Додано до черги о</value>
   </data>
   <data name="Service type" xml:space="preserve">
-    <value>Тип служби</value>
+    <value>Тип сервісу</value>
   </data>
   <data name="Started at" xml:space="preserve">
     <value>Почато о</value>

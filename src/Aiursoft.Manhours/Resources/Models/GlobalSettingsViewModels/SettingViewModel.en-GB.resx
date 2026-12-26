@@ -40,7 +40,7 @@
     <value>Key</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Maximum size (MB)</value>
+    <value>Max Size (MB)</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Name</value>
@@ -49,7 +49,7 @@
     <value>Subfolder</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>{0} is required.</value>
+    <value>The {0} is required.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Type</value>

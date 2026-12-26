@@ -73,7 +73,7 @@
     <value>ManHours, depoınız için bir rozet oluşturmak için bir araçtır. Yeni bir depoya göz atarken, onu oluşturmak için ne kadar sürenin harcandığını görebilirsiniz. Bu aracı sunucunuza dağıtın, tarayıcınızda ManHours&apos;u açın ve projeleriniz için rozetleri anında oluşturun.</value>
   </data>
   <data name="Open the `.sln` file." xml:space="preserve">
-    <value>.sln` dosyasını açın.</value>
+    <value>`.sln` dosyasını açın.</value>
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>Veya özel bir port ile:</value>

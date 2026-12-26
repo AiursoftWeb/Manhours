@@ -34,7 +34,7 @@
     <value>Hapus Data Akun</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Tindakan ini akan menghapus semua data Anda secara permanen dari server kami. Hal ini mencakup profil, komentar, suka, dan favorit Anda. Tindakan ini tidak dapat dibatalkan.</value>
+    <value>Tindakan ini akan menghapus semua data Anda secara permanen dari server kami. Hal ini termasuk profil, komentar, suka, dan favorit Anda. Tindakan ini tidak dapat dibatalkan.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>Ya, hapus akun saya</value>

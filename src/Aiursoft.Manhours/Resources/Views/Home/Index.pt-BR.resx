@@ -184,7 +184,7 @@
     <value>Por favor, insira a URL de clone!</value>
   </data>
   <data name="Preview" xml:space="preserve">
-    <value>Visualizar</value>
+    <value>Pré-visualização</value>
   </data>
   <data name="Preview could not be loaded. Select Generate to try again. You can still copy the code below." xml:space="preserve">
     <value>Não foi possível carregar a pré-visualização. Selecione Gerar para tentar novamente. Você ainda pode copiar o código abaixo.</value>

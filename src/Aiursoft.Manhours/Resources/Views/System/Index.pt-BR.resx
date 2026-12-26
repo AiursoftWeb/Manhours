@@ -25,7 +25,7 @@
     <value>Uma visão geral do ambiente de servidor, processo e contexto de solicitação atual da aplicação.</value>
   </data>
   <data name="Applied / Defined" xml:space="preserve">
-    <value>Aplicadas / Definidas</value>
+    <value>Aplicado / Definido</value>
   </data>
   <data name="Are you sure you want to restart the application? This action is irreversible and will terminate all active connections." xml:space="preserve">
     <value>Tem certeza de que deseja reiniciar a aplicação? Esta ação é irreversível e encerrará todas as conexões ativas.</value>
@@ -52,7 +52,7 @@
     <value>Migrações do Banco de Dados</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
-    <value>Contagem de Tabelas do Banco de Dados</value>
+    <value>Contagem de Registros por Tabela</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Diretório</value>
@@ -100,7 +100,7 @@
     <value>Caminho</value>
   </data>
   <data name="Pending: {0}" xml:space="preserve">
-    <value>Pendente: {0}</value>
+    <value>Pendentes: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>Arquitetura do Processo</value>

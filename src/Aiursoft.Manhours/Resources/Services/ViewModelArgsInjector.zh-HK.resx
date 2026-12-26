@@ -40,7 +40,7 @@
     <value>背景工作</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>錯誤請求</value>
+    <value>錯誤的請求</value>
   </data>
   <data name="Badge Generator" xml:space="preserve">
     <value>徽章生成器</value>
@@ -103,7 +103,7 @@
     <value>首頁</value>
   </data>
   <data name="Index" xml:space="preserve">
-    <value>索引</value>
+    <value>首頁</value>
   </data>
   <data name="Info" xml:space="preserve">
     <value>資訊</value>
@@ -112,7 +112,7 @@
     <value>內部伺服器錯誤</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>帳戶被鎖定</value>
+    <value>帳戶暫時停用</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>登入</value>
@@ -136,7 +136,7 @@
     <value>我的每週報告</value>
   </data>
   <data name="Not Found" xml:space="preserve">
-    <value>未找到</value>
+    <value>找不到</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>權限詳情</value>
@@ -151,7 +151,7 @@
     <value>個人檔案</value>
   </data>
   <data name="Profile Settings" xml:space="preserve">
-    <value>檔案設定</value>
+    <value>個人檔案設定</value>
   </data>
   <data name="Register" xml:space="preserve">
     <value>註冊</value>

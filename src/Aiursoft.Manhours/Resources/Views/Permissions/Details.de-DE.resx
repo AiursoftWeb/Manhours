@@ -31,7 +31,7 @@
     <value>E-Mail</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Keine Rollen verfügen über diese Berechtigung.</value>
+    <value>Keine Rollen haben diese Berechtigung.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
     <value>Keine Benutzer haben diese Berechtigung.</value>
@@ -40,7 +40,7 @@
     <value>Berechtigungsdetails</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Berechtigungsinfo</value>
+    <value>Berechtigungsinformationen</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
     <value>Berechtigungsschlüssel</value>
@@ -55,10 +55,10 @@
     <value>Rollen mit dieser Berechtigung</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Die folgenden Rollen haben diese Berechtigung erhalten.</value>
+    <value>Den folgenden Rollen wurde diese Berechtigung erteilt.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Die folgenden Benutzer verfügen über diese Berechtigung über ihre Rollenzugehörigkeiten.</value>
+    <value>Die folgenden Benutzer haben diese Berechtigung durch ihre Rollenzugehörigkeiten.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Benutzername</value>

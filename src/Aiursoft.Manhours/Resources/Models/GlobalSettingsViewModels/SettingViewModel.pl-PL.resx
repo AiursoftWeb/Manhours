@@ -31,7 +31,7 @@
     <value>Opis</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Jest skonfigurowana</value>
+    <value>Jest skonfigurowane</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>Nadpisane przez konfigurację</value>
@@ -40,16 +40,16 @@
     <value>Klucz</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Maksymalny rozmiar (MB)</value>
+    <value>Maks. rozmiar (MB)</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Nazwa</value>
   </data>
   <data name="Subfolder" xml:space="preserve">
-    <value>Podkatalog</value>
+    <value>Podfolder</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>{0} jest wymagane.</value>
+    <value>Pole {0} jest wymagane.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Typ</value>

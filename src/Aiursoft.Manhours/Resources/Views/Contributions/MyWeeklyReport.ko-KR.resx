@@ -52,7 +52,7 @@
     <value>이번 주 업무량이 적네요. 상사가 업무를 할당하지 않았나요?</value>
   </data>
   <data name="From" xml:space="preserve">
-    <value>부터</value>
+    <value>시작일</value>
   </data>
   <data name="Good workload. Seems like you are working hard for your ideals and goals." xml:space="preserve">
     <value>좋은 작업량입니다. 당신의 이상과 목표를 위해 열심히 일하고 계신 것 같습니다.</value>
@@ -94,7 +94,7 @@
     <value>저장소가 추적되지 않나요?</value>
   </data>
   <data name="To" xml:space="preserve">
-    <value>까지</value>
+    <value>종료일</value>
   </data>
   <data name="Total Commits" xml:space="preserve">
     <value>전체 커밋 수</value>

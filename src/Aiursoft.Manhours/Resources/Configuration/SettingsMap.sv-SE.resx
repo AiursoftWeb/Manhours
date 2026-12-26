@@ -25,7 +25,7 @@
     <value>Tillåt användare att ändra sitt smeknamn på sidan för profilhantering.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Varumärkesstartsida URL</value>
+    <value>Hemsida för varumärke</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Varumärke</value>
@@ -64,7 +64,7 @@
     <value>Logotypen för projektet som visas i navigeringsfältet och sidfoten. Stöd för jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Projektets namn som visas i användargränssnittet.</value>
+    <value>Projektets namn som visas i frontend</value>
   </data>
 
 </root>

@@ -28,7 +28,7 @@
     <value>Pozadinski poslovi</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Loš zahtjev</value>
+    <value>Neispravni zahtjev</value>
   </data>
   <data name="Badge Generator" xml:space="preserve">
     <value>Generator značaka</value>
@@ -58,13 +58,13 @@
     <value>Nadzorna ploča</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
-    <value>Brisanje računa</value>
+    <value>Obriši račun</value>
   </data>
   <data name="Delete Role" xml:space="preserve">
-    <value>Brisanje uloge</value>
+    <value>Obriši ulogu</value>
   </data>
   <data name="Delete User" xml:space="preserve">
-    <value>Obriši korisnika</value>
+    <value>Briši korisnika</value>
   </data>
   <data name="Deployment" xml:space="preserve">
     <value>Postavljanje</value>
@@ -79,13 +79,13 @@
     <value>Uredi korisnika</value>
   </data>
   <data name="Error" xml:space="preserve">
-    <value>Pogreška</value>
+    <value>Greška</value>
   </data>
   <data name="Features" xml:space="preserve">
-    <value>Funkcije</value>
+    <value>Funkcionalnosti</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Globalna postavka</value>
+    <value>Globalne postavke</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>Početna</value>
@@ -100,7 +100,7 @@
     <value>Interna pogreška poslužitelja</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>Zaključavanje</value>
+    <value>Blokada</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>Prijava</value>
@@ -121,7 +121,7 @@
     <value>Nije pronađeno</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Detalji dozvola</value>
+    <value>Detalji dopuštenja</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>Dozvole</value>

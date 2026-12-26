@@ -25,7 +25,7 @@
     <value>失败</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>等待中</value>
+    <value>待处理</value>
   </data>
   <data name="Processing" xml:space="preserve">
     <value>处理中</value>

@@ -25,7 +25,7 @@
     <value>Μήνυμα σφάλματος</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>Αριθμός Εργασίας</value>
+    <value>Αναγνωριστικό Εργασίας</value>
   </data>
   <data name="Job Name" xml:space="preserve">
     <value>Όνομα Εργασίας</value>
@@ -34,13 +34,13 @@
     <value>Όνομα Ουράς</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Προστέθηκε στις</value>
+    <value>Τοποθετήθηκε στην ουρά στις</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>Τύπος υπηρεσίας</value>
   </data>
   <data name="Started at" xml:space="preserve">
-    <value>Ξεκίνησε στις</value>
+    <value>Έναρξη στις</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Κατάσταση</value>

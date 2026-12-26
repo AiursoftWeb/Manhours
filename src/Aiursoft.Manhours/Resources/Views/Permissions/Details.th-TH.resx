@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>กลับไปยังสิทธิ์การเข้าถึง</value>
+    <value>กลับไปยังสิทธิ์</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>คำอธิบาย</value>
@@ -34,13 +34,13 @@
     <value>ไม่มีบทบาทใดที่มีสิทธิ์นี้</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>ไม่มีผู้ใช้คนใดมีสิทธิ์นี้</value>
+    <value>ไม่มีผู้ใช้ที่มีสิทธิ์นี้</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>รายละเอียดสิทธิ์</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>ข้อมูลสิทธิ์การเข้าถึง</value>
+    <value>ข้อมูลสิทธิ์</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
     <value>คีย์สิทธิ์</value>
@@ -58,7 +58,7 @@
     <value>บทบาทต่อไปนี้ได้รับสิทธิ์นี้แล้ว</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>ผู้ใช้ต่อไปนี้มีสิทธิ์นี้ผ่านการเป็นสมาชิกบทบาทของพวกเขา</value>
+    <value>ผู้ใช้ต่อไปนี้มีสิทธิ์นี้ผ่านการเป็นสมาชิกในบทบาทของพวกเขา</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>ชื่อผู้ใช้</value>

@@ -46,10 +46,10 @@
     <value>Permet de visualiser les informations et paramètres au niveau du système.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
-    <value>Permet d&apos;afficher le tableau de bord des tâches en arrière-plan et de gérer les tâches.</value>
+    <value>Permet de visualiser le tableau de bord des tâches en arrière-plan et de gérer les tâches.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Permet de visualiser la liste de toutes les autorisations et leurs affectations aux rôles et aux utilisateurs.</value>
+    <value>Permet de visualiser la liste de toutes les permissions ainsi que leur attribution aux rôles et aux utilisateurs.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Permet de consulter la liste de tous les utilisateurs.</value>
@@ -85,7 +85,7 @@
     <value>Gérer les paramètres globaux</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Lire les autorisations</value>
+    <value>Lire les permissions</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Lire les rôles</value>
@@ -97,7 +97,7 @@
     <value>Redémarrer cette application</value>
   </data>
   <data name="View Background Jobs" xml:space="preserve">
-    <value>Afficher les travaux en arrière-plan</value>
+    <value>Visualiser les tâches en arrière-plan</value>
   </data>
   <data name="View System Context" xml:space="preserve">
     <value>Afficher le contexte système</value>

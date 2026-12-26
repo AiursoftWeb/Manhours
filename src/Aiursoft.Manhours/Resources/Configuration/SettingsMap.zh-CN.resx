@@ -25,7 +25,7 @@
     <value>允许用户在个人资料管理页面调整其昵称。</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>品牌主页网址</value>
+    <value>品牌主页链接</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>品牌名称</value>
@@ -40,7 +40,7 @@
     <value>仅持久化来自这些域名的仓库到数据库并参与统计。使用分号 (;) 分隔多个域名。其他域名的仓库仍可生成徽章，但不会被存储。默认值：github.com;gitlab.com</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>项目图标</value>
+    <value>项目标志</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>项目名称</value>
@@ -61,7 +61,7 @@
     <value>公司或项目的品牌名称。例如：Aiursoft。</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>项目在导航栏和页脚中显示的图标。支持 jpg、png、svg 格式。</value>
+    <value>项目在导航栏和页脚中显示的logo。支持jpg、png、svg格式。</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>项目在前端显示的名称。</value>

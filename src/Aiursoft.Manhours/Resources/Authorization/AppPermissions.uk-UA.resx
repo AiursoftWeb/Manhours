@@ -25,7 +25,7 @@
     <value>Додати нових користувачів</value>
   </data>
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
-    <value>Дозволяє призначати або знімати ролі для будь-кого користувача.</value>
+    <value>Дозволяє призначати або знімати ролі для будь-якого користувача.</value>
   </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>Дозволяє змінювати назви ролей та призначені для них дозволи.</value>
@@ -49,7 +49,7 @@
     <value>Дозволяє переглядати панель керування фоновими завданнями та керувати завданнями.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Дозволяє переглядати список усіх дозволів та їхніх призначень ролям та користувачам.</value>
+    <value>Дозволяє переглядати список усіх дозволів та їх призначення ролям і користувачам.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Дозволяє переглядати список усіх користувачів.</value>
@@ -82,10 +82,10 @@
     <value>Надає дозвіл на перезапуск екземпляра програми. Може призвести до перерв у доступності, але всі налаштування та кеш буде перезавантажено.</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
-    <value>Налаштування глобальних параметрів</value>
+    <value>Керування загальними параметрами</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Перегляд дозволів</value>
+    <value>Читати дозволи</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Перегляд ролей</value>

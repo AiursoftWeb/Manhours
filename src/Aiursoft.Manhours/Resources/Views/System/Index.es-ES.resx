@@ -25,13 +25,13 @@
     <value>Una visión general del entorno del servidor de la aplicación, el proceso y el contexto de la solicitud actual.</value>
   </data>
   <data name="Applied / Defined" xml:space="preserve">
-    <value>Aplicadas / Definidas</value>
+    <value>Aplicados / Definidos</value>
   </data>
   <data name="Are you sure you want to restart the application? This action is irreversible and will terminate all active connections." xml:space="preserve">
     <value>¿Estás seguro de que deseas reiniciar la aplicación? Esta acción es irreversible y terminará todas las conexiones activas.</value>
   </data>
   <data name="CPU Architecture" xml:space="preserve">
-    <value>Arquitectura de CPU</value>
+    <value>Arquitectura de la CPU</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
     <value>Núcleos de CPU</value>
@@ -49,10 +49,10 @@
     <value>Zona de Peligro</value>
   </data>
   <data name="Database Migrations" xml:space="preserve">
-    <value>Migraciones de base de datos</value>
+    <value>Migraciones de la base de datos</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
-    <value>Recuento de tablas de la base de datos</value>
+    <value>Recuento de filas por tabla</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Directorio</value>
@@ -61,13 +61,13 @@
     <value>Contenedor de Docker</value>
   </data>
   <data name="Environment" xml:space="preserve">
-    <value>Environment</value>
+    <value>Entorno</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
     <value>Memoria GC</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
-    <value>Modo de GC</value>
+    <value>Modo GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
     <value>Nº de identificadores</value>
@@ -115,7 +115,7 @@
     <value>Recargando página...</value>
   </data>
   <data name="Remote IP" xml:space="preserve">
-    <value>IP remoto</value>
+    <value>IP remota</value>
   </data>
   <data name="Remote Port" xml:space="preserve">
     <value>Puerto remoto</value>
@@ -163,7 +163,7 @@
     <value>Esto apagará la aplicación de forma controlada. Se espera que un gestor de procesos la reinicie.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>Número de subprocesos</value>
+    <value>Contador de hilos</value>
   </data>
   <data name="Uptime" xml:space="preserve">
     <value>Tiempo de actividad</value>

@@ -34,13 +34,13 @@
     <value>Erreur.</value>
   </data>
   <data name="If you believe you should have access, please contact your system administrator. Or try signing out and signing in again." xml:space="preserve">
-    <value>Si vous pensez devoir avoir accès, veuillez contacter votre administrateur système. Sinon, essayez de vous déconnecter puis de vous reconnecter.</value>
+    <value>Si vous pensez que vous devriez avoir accès, veuillez contacter votre administrateur système. Sinon, essayez de vous déconnecter puis de vous reconnecter.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
     <value>Veuillez vérifier l&apos;URL et réessayer. Si vous pensez qu&apos;il s&apos;agit d&apos;une erreur du serveur, veuillez contacter le support.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Veuillez vérifier votre requête et réessayer. Si vous pensez qu&apos;il s&apos;agit d&apos;une erreur du serveur, veuillez contacter le support.</value>
+    <value>Veuillez vérifier votre demande et réessayer. Si vous pensez qu'il s'agit d'une erreur du serveur, veuillez contacter le support.</value>
   </data>
   <data name="Please contact the administrator for help." xml:space="preserve">
     <value>Veuillez contacter l&apos;administrateur pour obtenir de l&apos;aide.</value>

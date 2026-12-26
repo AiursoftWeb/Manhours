@@ -28,19 +28,19 @@
     <value>ID задания</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>Имя задачи</value>
+    <value>Название задачи</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>Имя очереди</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Очередь на</value>
+    <value>Добавлен в очередь в</value>
   </data>
   <data name="Service type" xml:space="preserve">
-    <value>Тип сервиса</value>
+    <value>Тип службы</value>
   </data>
   <data name="Started at" xml:space="preserve">
-    <value>Запущено в</value>
+    <value>Начато в</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Статус</value>

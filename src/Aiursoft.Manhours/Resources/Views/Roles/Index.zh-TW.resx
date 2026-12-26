@@ -37,7 +37,7 @@
     <value>管理角色</value>
   </data>
   <data name="No permissions" xml:space="preserve">
-    <value>沒有權限</value>
+    <value>無權限</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>權限</value>

@@ -19,52 +19,52 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>Επιστροφή στα Δικαιώματα</value>
+    <value>Πίσω στα Δικαιώματα</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Περιγραφή</value>
   </data>
   <data name="Display Name" xml:space="preserve">
-    <value>Όνομα εμφάνισης</value>
+    <value>Εμφανιζόμενο Όνομα</value>
   </data>
   <data name="Email" xml:space="preserve">
-    <value>Email</value>
+    <value>Ηλεκτρονικό ταχυδρομείο</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Δεν υπάρχουν ρόλοι με αυτή την άδεια.</value>
+    <value>Κανένας ρόλος δεν έχει αυτήν την άδεια.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>Δεν υπάρχουν χρήστες με αυτή την άδεια.</value>
+    <value>Κανένας χρήστης δεν έχει αυτήν την άδεια.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Λεπτομέρειες Εξουσιοδότησης</value>
+    <value>Λεπτομέρειες Δικαιώματος</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Πληροφορίες Άδειας</value>
+    <value>Πληροφορίες Δικαιώματος</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
-    <value>Κλειδί Άδειας</value>
+    <value>Κλειδί Δικαιώματος</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Όνομα άδειας</value>
+    <value>Όνομα Δικαιώματος</value>
   </data>
   <data name="Role Name" xml:space="preserve">
     <value>Όνομα Ρόλου</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>Ρόλοι με αυτή την άδεια</value>
+    <value>Ρόλοι με αυτήν την Άδεια</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Οι ακόλουθες ρόλοι έχουν λάβει αυτή την άδεια.</value>
+    <value>Οι παρακάτω ρόλοι έχουν λάβει αυτήν την άδεια.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Οι ακόλουθοι χρήστες διαθέτουν αυτή την άδεια μέσω των μελών των ρόλων τους.</value>
+    <value>Οι παρακάτω χρήστες έχουν αυτήν την άδεια μέσω της συμμετοχής τους σε ρόλους.</value>
   </data>
   <data name="User Name" xml:space="preserve">
-    <value>Όνομα χρήστη</value>
+    <value>Όνομα Χρήστη</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
-    <value>Χρήστες με αυτή την άδεια</value>
+    <value>Χρήστες με αυτήν την Άδεια</value>
   </data>
 
 </root>

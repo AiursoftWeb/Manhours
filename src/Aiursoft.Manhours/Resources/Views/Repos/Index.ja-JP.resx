@@ -79,7 +79,7 @@
     <value>総時間</value>
   </data>
   <data name="of" xml:space="preserve">
-    <value>の</value>
+    <value>/</value>
   </data>
   <data name="repositories" xml:space="preserve">
     <value>リポジトリ</value>

@@ -37,7 +37,7 @@
     <value>Taustatehtävät</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Virheellinen pyyntö</value>
+    <value>Väärä pyyntö</value>
   </data>
   <data name="Badge Generator" xml:space="preserve">
     <value>Merkkigeneraattori</value>
@@ -94,7 +94,7 @@
     <value>Ominaisuudet</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Globaali asetukset</value>
+    <value>Yleiset asetukset</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>Koti</value>
@@ -136,7 +136,7 @@
     <value>Ei löytynyt</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Käyttöoikeuden tiedot</value>
+    <value>Oikeuksien tiedot</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>Oikeudet</value>

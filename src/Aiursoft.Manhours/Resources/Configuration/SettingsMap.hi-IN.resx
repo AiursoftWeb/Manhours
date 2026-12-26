@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>उपयोगकर्ता नाम समायोजित करने की अनुमति दें</value>
+    <value>उपयोगकर्ता को उपनाम समायोजित करने की अनुमति दें</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>प्रोफ़ाइल प्रबंधन पृष्ठ पर उपयोगकर्ताओं को अपना निकनेम समायोजित करने की अनुमति दें।</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>ब्रांड होम यूआरएल</value>
+    <value>ब्रांड होम URL</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>ब्रांड नाम</value>
@@ -34,7 +34,7 @@
     <value>डैशबोर्ड बैनर</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
-    <value>ICP नंबर</value>
+    <value>ICP संख्या</value>
   </data>
   <data name="Only repositories from these domains will be persisted to the database and participate in statistics. Separate multiple domains with semicolons (;). Repos from other domains can still generate badges but won&apos;t be stored. Default: github.com;gitlab.com" xml:space="preserve">
     <value>केवल इन्हीं डोमेन से प्राप्त रिपॉजिटरी ही डेटाबेस में सहेजी जाएँगी और सांख्यिकी में शामिल होंगी। कई डोमेन को अर्धविराम (;) से अलग करें। अन्य डोमेन से प्राप्त रिपॉजिटरी बैज बना सकती हैं, लेकिन उन्हें सहेजा नहीं जाएगा। डीफ़ॉल्ट: github.com;gitlab.com</value>
@@ -49,7 +49,7 @@
     <value>रिपो व्हाइटलिस्ट डोमेन</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>चीन मुख्यभूमि के उपयोगकर्ताओं के लिए ICP लाइसेंस संख्या। छिपाने के लिए खाली छोड़ें।</value>
+    <value>चीन मुख्यभूमि के उपयोगकर्ताओं के लिए ICP लाइसेंस संख्या। छिपाने के लिए खाली छोड़ दें।</value>
   </data>
   <data name="The URL of the company or project. E.g. https://www.aiursoft.com" xml:space="preserve">
     <value>कंपनी या प्रोजेक्ट का URL। उदाहरण: https://www.aiursoft.com</value>
@@ -61,10 +61,10 @@
     <value>कंपनी या प्रोजेक्ट का ब्रांड नाम। उदाहरण: Aiursoft।</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>प्रोजेक्ट का लोगो नेवबार और फुटर में प्रदर्शित किया जाता है। jpg, png, svg का समर्थन करता है।</value>
+    <value>प्रोजेक्ट का लोगो नेवबार और फुटर में प्रदर्शित किया जाता है। jpg, png, svg समर्थित हैं।</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>फ्रंटएंड में दिखाए जाने वाले प्रोजेक्ट का नाम।</value>
+    <value>फ्रंटएंड में प्रदर्शित प्रोजेक्ट का नाम।</value>
   </data>
 
 </root>

@@ -40,7 +40,7 @@
     <value>Avain</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Enimmäiskoko (MB)</value>
+    <value>Maksimikoko (MB)</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Nimi</value>
@@ -49,7 +49,7 @@
     <value>Alikansio</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>{0} on pakollinen.</value>
+    <value>Kenttä {0} on pakollinen.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Tyyppi</value>

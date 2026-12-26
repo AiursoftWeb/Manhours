@@ -52,10 +52,10 @@
     <value>Αυτόματη Ενσωμάτωση Εξαρτήσεων</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
-    <value>Αυτόματη, τεχνητή νοημοσύνη μετάφραση σε 28 γλώσσες για παγκόσμια εμβέλεια.</value>
+    <value>Αυτόματη μετάφραση με τεχνητή νοημοσύνη σε 28 γλώσσες για παγκόσμια εμβέλεια.</value>
   </data>
   <data name="Badge Generator" xml:space="preserve">
-    <value>Δημιουργός Επιγραφών</value>
+    <value>Δημιουργός Σημάτων</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
     <value>Δημιουργήστε το επόμενό σας μεγάλο πράγμα,</value>
@@ -88,7 +88,7 @@
     <value>Εύκολη εναλλαγή μεταξύ παρόχων όπως SQLite, MySQL, SQL Server και μιας βάσης δεδομένων στη μνήμη για δοκιμές.</value>
   </data>
   <data name="Enter the clone url of your git repository to generate a badge for your project." xml:space="preserve">
-    <value>Εισάγετε το URL κλώνος του αποθετηρίου git σας για να δημιουργήσετε ένα σήμα για το έργο σας.</value>
+    <value>Εισαγάγετε το URL κλωνοποίησης του αποθετηρίου Git σας για να δημιουργήσετε ένα σήμα για το έργο σας.</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>Συχνές Ερωτήσεις</value>
@@ -196,7 +196,7 @@
     <value>Διαβάστε το έγγραφο</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Αποκρισιμό Σχεδιασμό</value>
+    <value>Προσαρμόσιμος Σχεδιασμός</value>
   </data>
   <data name="Reviews" xml:space="preserve">
     <value>Κριτικές</value>

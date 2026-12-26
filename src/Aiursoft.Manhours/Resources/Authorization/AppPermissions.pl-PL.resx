@@ -40,16 +40,16 @@
     <value>Pozwala na trwałe usunięcie kont użytkowników.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
-    <value>Zezwala na przeglądanie i modyfikowanie globalnych ustawień aplikacji.</value>
+    <value>Umożliwia przeglądanie i modyfikowanie globalnych ustawień aplikacji.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Pozwala na przeglądanie informacji i ustawień na poziomie systemu.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
-    <value>Zezwala na przeglądanie pulpitów zadań w tle i zarządzanie nimi.</value>
+    <value>Zezwala na przeglądanie panelu zarządzania zadaniami w tle i zarządzanie zadaniami.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Zezwala na przeglądanie listy wszystkich uprawnień oraz przypisanych im ról i użytkowników.</value>
+    <value>Umożliwia przeglądanie listy wszystkich uprawnień oraz ich przypisań do ról i użytkowników.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Pozwala na przeglądanie listy wszystkich użytkowników.</value>
@@ -85,7 +85,7 @@
     <value>Zarządzaj ustawieniami globalnymi</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Odczytaj uprawnienia</value>
+    <value>Odczytaj Uprawnienia</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Wyświetlanie ról</value>

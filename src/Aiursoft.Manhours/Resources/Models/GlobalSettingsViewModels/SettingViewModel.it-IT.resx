@@ -46,7 +46,7 @@
     <value>Nome</value>
   </data>
   <data name="Subfolder" xml:space="preserve">
-    <value>Sotto cartella</value>
+    <value>Sottocartella</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
     <value>{0} è obbligatorio.</value>

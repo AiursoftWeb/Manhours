@@ -31,13 +31,13 @@
     <value>ملغى</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>يُنشئ وظائف اختبار في طوابير مختلفة (استراحة 15-30 ثانية، معدل فشل 10٪). تُنفَّذ الوظائف في الطوابير المختلفة بالتوازي.</value>
+    <value>يُنشئ وظائف اختبار في صفوف مختلفة (استراحة 15-30 ثانية، معدل فشل 10٪). تُنفَّذ الوظائف في الصفوف المختلفة بالتوازي.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>فشل</value>
   </data>
   <data name="Finished At" xml:space="preserve">
-    <value>تم الانتهاء في</value>
+    <value>منتهي في</value>
   </data>
   <data name="Job Name" xml:space="preserve">
     <value>اسم المهمة</value>
@@ -46,13 +46,13 @@
     <value>آخر تشغيل</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>مراقبة و إدارة صفوف المهام الخلفية وحالة تنفيذها.</value>
+    <value>مراقبة وإدارة صفوف المهام الخلفية وحالة تنفيذها.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>راقب وإدارة طوابير المهام الخلفية. قم بتفعيل أي مهمة مسجلة يدويًا أو اترك للمجدول تشغيلها تلقائيًا.</value>
+    <value>مراقبة وإدارة طوابير المهام الخلفية. تشغيل أي مهمة مسجلة يدويًا أو اترك المجدول يقوم بتشغيلها تلقائيًا.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
-    <value>لم يتم تنفيذها بعد</value>
+    <value>لم يتم التنفيذ بعد</value>
   </data>
   <data name="New Job A" xml:space="preserve">
     <value>مهمة جديدة أ</value>
@@ -76,13 +76,13 @@
     <value>جاري المعالجة</value>
   </data>
   <data name="Queue" xml:space="preserve">
-    <value>طابرة</value>
+    <value>طابور</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>اسم الطابور</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>مُنتَظر في</value>
+    <value>أُضيف إلى الطابور في</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
     <value>سجل التنفيذ الأخير</value>
@@ -97,10 +97,10 @@
     <value>نجاح</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
-    <value>شغّل الآن</value>
+    <value>تشغيل الآن</value>
   </data>
   <data name="last hour" xml:space="preserve">
-    <value>آخر ساعة</value>
+    <value>الساعة الماضية</value>
   </data>
 
 </root>

@@ -49,7 +49,7 @@
     <value>バックグラウンドジョブダッシュボードの表示とジョブの管理を許可します。</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>すべての権限およびそれらのロールおよびユーザーへの割り当ての一覧を表示できるようにします。</value>
+    <value>すべての権限とそれらのロールおよびユーザーへの割り当ての一覧を表示できます。</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>すべてのユーザーのリストを表示することを許可します。</value>
@@ -85,7 +85,7 @@
     <value>グローバル設定の管理</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>権限の読み取り</value>
+    <value>権限の閲覧</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>ロールの閲覧</value>

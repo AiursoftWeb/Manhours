@@ -34,7 +34,7 @@
     <value>Αρχιτεκτονική CPU</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Πύρηνοι CPU</value>
+    <value>Πυρήνες CPU</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
@@ -49,10 +49,10 @@
     <value>Ζώνη Κινδύνου</value>
   </data>
   <data name="Database Migrations" xml:space="preserve">
-    <value>Μετατροπές Βάσης Δεδομένων</value>
+    <value>Μεταφορές Βάσης Δεδομένων</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
-    <value>Αριθμοί Πινάκων Βάσης Δεδομένων</value>
+    <value>Πλήθος Πινάκων Βάσης Δεδομένων</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Κατάλογος</value>
@@ -70,7 +70,7 @@
     <value>Λειτουργία GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Αριθμός χειριστών</value>
+    <value>Αριθμός Handles</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Κεφαλίδα</value>
@@ -103,7 +103,7 @@
     <value>Εκκρεμείς: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
-    <value>Αρχιτεκτονική Διαδικασίας</value>
+    <value>Αρχιτεκτονική Διεργασίας</value>
   </data>
   <data name="Property" xml:space="preserve">
     <value>Ιδιότητα</value>
@@ -175,7 +175,7 @@
     <value>Τιμή</value>
   </data>
   <data name="Worker Process" xml:space="preserve">
-    <value>Επεξεργαστής Εργασιών</value>
+    <value>Διεργασία Εργασίας</value>
   </data>
   <data name="Yes, Restart Now" xml:space="preserve">
     <value>Ναι, Επανεκκίνηση Τώρα</value>

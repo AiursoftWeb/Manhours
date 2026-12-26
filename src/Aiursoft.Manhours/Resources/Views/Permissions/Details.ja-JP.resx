@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>権限へ戻る</value>
+    <value>権限に戻る</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>説明</value>
@@ -31,7 +31,7 @@
     <value>メール</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>ロールにこの権限が割り当てられていません。</value>
+    <value>この権限を持つロールはありません。</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
     <value>この権限を持つユーザーはいません。</value>
@@ -58,7 +58,7 @@
     <value>以下のロールにこの権限が付与されています。</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>以下のユーザーは、ロールのメンバーシップを通じてこの権限を持っています。</value>
+    <value>以下のユーザーはロール所属を通じてこの権限を持っています。</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>ユーザー名</value>

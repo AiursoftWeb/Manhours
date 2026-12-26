@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Actions" xml:space="preserve">
-    <value>क्रियाएँ</value>
+    <value>कार्रवाई</value>
   </data>
   <data name="Configured" xml:space="preserve">
-    <value>कॉन्फ़िगर किया गया</value>
+    <value>कॉन्फ़िगर्ड</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
-    <value>कॉन्फ़िगर किया गया - बदलने के लिए एक नया मान दर्ज करें</value>
+    <value>संरचित - बदलने के लिए नया मान दर्ज करें</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>विवरण</value>
@@ -37,16 +37,16 @@
     <value>सक्षम</value>
   </data>
   <data name="Enter secret" xml:space="preserve">
-    <value>गुप्त दर्ज करें</value>
+    <value>गुप्त मान दर्ज करें</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>सार्वभौम सेटिंग्स</value>
+    <value>ग्लोबल सेटिंग्स</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>वैश्विक एप्लिकेशन सेटिंग्स का प्रबंधन करें। कॉन्फ़िगरेशन ओवरराइड्स सिर्फ़ पढ़ने के लिए हैं।</value>
+    <value>सभी अनुप्रयोग सेटिंग्स को प्रबंधित करें। कॉन्फ़िगरेशन ओवरराइड्स सिर्फ़ पढ़ने के लिए हैं।</value>
   </data>
   <data name="Not configured" xml:space="preserve">
-    <value>अनियोजित</value>
+    <value>कॉन्फ़िगर नहीं किया गया</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>रीसेट</value>
@@ -67,7 +67,7 @@
     <value>इस सेटिंग को कॉन्फ़िगरेशन द्वारा ओवरराइड किया गया है।</value>
   </data>
   <data name="Value" xml:space="preserve">
-    <value>मूल्य</value>
+    <value>मान</value>
   </data>
   <data name="View Current File" xml:space="preserve">
     <value>वर्तमान फ़ाइल देखें</value>

@@ -34,7 +34,7 @@
     <value>Διαγραφή δεδομένων λογαριασμού</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Η ενέργεια αυτή θα διαγράψει οριστικά όλα τα δεδομένα σας από τους διακομιστές μας. Αυτό περιλαμβάνει το προφίλ, τα σχόλια, τις αρεσκαιρίες και τα αγαπημένα σας στοιχεία. Η ενέργεια αυτή δεν μπορεί να αναιρεθεί.</value>
+    <value>Αυτή η ενέργεια θα διαγράψει μόνιμα όλα τα δεδομένα σας από τους διακομιστές μας. Αυτό περιλαμβάνει το προφίλ, τα σχόλια, τα likes και τα αγαπημένα σας. Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>Ναι, διαγράψτε τον λογαριασμό μου</value>

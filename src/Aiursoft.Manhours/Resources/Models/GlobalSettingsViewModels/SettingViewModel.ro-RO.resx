@@ -31,7 +31,7 @@
     <value>Descriere</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Este Configurată</value>
+    <value>Este configurat</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>Este suprascrie de configurație</value>
@@ -40,7 +40,7 @@
     <value>Cheie</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Dim. max. (MB)</value>
+    <value>Dimensiune maximă (MB)</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Nume</value>
@@ -49,7 +49,7 @@
     <value>Subdirector</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>Câmpul {0} este obligatoriu.</value>
+    <value>{0} este obligatoriu.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Tip</value>

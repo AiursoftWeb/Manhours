@@ -25,7 +25,7 @@
     <value>Опис</value>
   </data>
   <data name="Display Name" xml:space="preserve">
-    <value>Псевдонім</value>
+    <value>Відображуване ім'я</value>
   </data>
   <data name="Email" xml:space="preserve">
     <value>Електронна пошта</value>
@@ -40,7 +40,7 @@
     <value>Деталі дозволу</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Відомості про дозвіл</value>
+    <value>Інформація про дозвіл</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
     <value>Ключ дозволу</value>
@@ -58,7 +58,7 @@
     <value>Наступні ролі отримали цей дозвіл.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Наступні користувачі мають цю дозволення через їхнє членство в ролях.</value>
+    <value>Наступні користувачі мають цей дозвіл через членство у своїх ролях.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Ім&apos;я користувача</value>

@@ -31,7 +31,7 @@
     <value>キャンセル済み</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>異なるキューにテストジョブを作成します（15〜30秒の待機、10%の失敗率）。異なるキュー内のジョブは並列で実行されます。</value>
+    <value>異なるキューにテストジョブを作成します（15〜30秒のスリープ、10％の失敗率）。異なるキュー内のジョブは並列で実行されます。</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>失敗</value>
@@ -43,13 +43,13 @@
     <value>ジョブ名</value>
   </data>
   <data name="Last run" xml:space="preserve">
-    <value>最終実行</value>
+    <value>直近の実行</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
     <value>バックグラウンドのジョブキューとその実行状態を監視および管理します。</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>バックグラウンドジョブキューを監視および管理します。登録されたジョブを手動でトリガーするか、スケジューラーが自動的に実行するようにします。</value>
+    <value>バックグラウンドジョブキューを監視および管理します。登録されたジョブを手動でトリガーするか、スケジューラーに自動的に実行させます。</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>未実行</value>
@@ -61,13 +61,13 @@
     <value>新しいジョブ B</value>
   </data>
   <data name="No background jobs are registered. Add jobs using services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs." xml:space="preserve">
-    <value>バックグラウンドジョブが登録されていません。Startup.csでservices.AddBackgroundJob&lt;TJob&gt;()を使用してジョブを追加してください。</value>
+    <value>バックグラウンドジョブが登録されていません。Startup.cs で services.AddBackgroundJob&lt;TJob&gt;() を使用してジョブを追加してください。</value>
   </data>
   <data name="No jobs" xml:space="preserve">
     <value>ジョブがありません</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
-    <value>過去1時間以内にジョブは実行されていません。</value>
+    <value>直近1時間でジョブは実行されていません。</value>
   </data>
   <data name="Pending" xml:space="preserve">
     <value>保留中</value>
@@ -97,10 +97,10 @@
     <value>成功</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
-    <value>今すぐトリガー</value>
+    <value>今すぐ実行</value>
   </data>
   <data name="last hour" xml:space="preserve">
-    <value>直近1時間</value>
+    <value>過去1時間</value>
   </data>
 
 </root>

@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Back to Permissions" xml:space="preserve">
-    <value>Powrót do uprawnień</value>
+    <value>Powrót do Uprawnień</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Opis</value>
   </data>
   <data name="Display Name" xml:space="preserve">
-    <value>Nazwa do wyświetlenia</value>
+    <value>Wyświetlana nazwa</value>
   </data>
   <data name="Email" xml:space="preserve">
-    <value>Email</value>
+    <value>E-mail</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Brak ról ma tej uprawnienia.</value>
+    <value>Żadne role nie mają tego uprawnienia.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>Brak użytkowników ma tę uprawnienie.</value>
+    <value>Żaden użytkownik nie ma tego uprawnienia.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>Szczegóły uprawnienia</value>
@@ -43,7 +43,7 @@
     <value>Informacje o uprawnieniu</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
-    <value>Klucz uprawnień</value>
+    <value>Klucz uprawnienia</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
     <value>Nazwa uprawnienia</value>
@@ -52,16 +52,16 @@
     <value>Nazwa roli</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
-    <value>Role z tą uprawnieniem</value>
+    <value>Role z tym uprawnieniem</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Poniższe role otrzymały tę uprawnienie.</value>
+    <value>Następujące role otrzymały to uprawnienie.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Poniższe użytkownicy mają to uprawnienie dzięki swoim przypisaniom do ról.</value>
+    <value>Następujący użytkownicy posiadają to uprawnienie dzięki członkostwu w rolach.</value>
   </data>
   <data name="User Name" xml:space="preserve">
-    <value>Imię użytkownika</value>
+    <value>Nazwa użytkownika</value>
   </data>
   <data name="Users with this Permission" xml:space="preserve">
     <value>Użytkownicy z tym uprawnieniem</value>

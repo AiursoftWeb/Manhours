@@ -22,16 +22,16 @@
     <value>すべての権限</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
-    <value>ロールに割り当て済み</value>
+    <value>ロールに割り当て</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>説明</value>
   </data>
   <data name="No users" xml:space="preserve">
-    <value>ユーザーがいません</value>
+    <value>ユーザーなし</value>
   </data>
   <data name="Not assigned" xml:space="preserve">
-    <value>割り当てられていない</value>
+    <value>未割り当て</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
     <value>権限名</value>
@@ -40,13 +40,13 @@
     <value>権限</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>権限はアプリケーションによって定義されており、編集または削除することはできません。権限をクリックすると、どのロールおよびユーザーがその権限を持っているかを確認できます。</value>
+    <value>権限はアプリケーションによって定義され、編集または削除できません。権限をクリックすると、どのロールやユーザーが権限を持っているかを確認できます。</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
     <value>権限を持つユーザー</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>ロール(s)</value>
+    <value>ロール</value>
   </data>
   <data name="user(s)" xml:space="preserve">
     <value>ユーザー</value>

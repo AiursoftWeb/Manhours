@@ -43,7 +43,7 @@
     <value>Globala inställningar</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Hantera globala programinställningar. Konfigurationsskift är skrivskyddade.</value>
+    <value>Hantera globala programinställningar. Konfigurationsåsidosättningar är skrivskyddade.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Inte konfigurerad</value>
@@ -64,7 +64,7 @@
     <value>Systemkonfiguration</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>Detta inställning åsidosätts av konfiguration.</value>
+    <value>Denna inställning åsidosätts av konfiguration.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Värde</value>

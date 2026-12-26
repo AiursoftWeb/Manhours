@@ -37,7 +37,7 @@
     <value>Керування ролями</value>
   </data>
   <data name="No permissions" xml:space="preserve">
-    <value>Без дозволів</value>
+    <value>Немає дозволів</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>Дозволи</value>

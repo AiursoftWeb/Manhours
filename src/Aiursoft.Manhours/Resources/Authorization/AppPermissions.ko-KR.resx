@@ -46,10 +46,10 @@
     <value>시스템 수준 정보 및 설정을 볼 수 있습니다.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
-    <value>백그라운드 작업 대시보드를 확인하고 작업을 관리할 수 있게 합니다.</value>
+    <value>백그라운드 작업 대시보드를 조회하고 작업을 관리할 수 있습니다.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>모든 권한과 역할 및 사용자에 대한 할당 목록을 확인할 수 있게 합니다.</value>
+    <value>모든 권한 목록과 해당 권한이 역할 및 사용자에게 할당된 내용을 볼 수 있습니다.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>모든 사용자 목록을 볼 수 있습니다.</value>
@@ -85,7 +85,7 @@
     <value>전역 설정 관리</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>권한 보기</value>
+    <value>권한 읽기</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>역할 읽기</value>

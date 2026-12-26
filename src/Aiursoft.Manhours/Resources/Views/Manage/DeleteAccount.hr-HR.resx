@@ -34,7 +34,7 @@
     <value>Obriši podatke računa</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Ova radnja trajno briše sve vaše podatke s naših poslužitelja. To uključuje vaš profil, komentare, lajkove i omiljene. Ova radnja se ne može poništiti.</value>
+    <value>Ova radnja trajno će izbrisati sve vaše podatke s naših poslužitelja. To uključuje vaš profil, komentare, lajkove i omiljene stavke. Ova radnja se ne može poništiti.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>Da, obriši moj račun</value>

@@ -28,7 +28,7 @@
     <value>Nama Tampilan</value>
   </data>
   <data name="Email" xml:space="preserve">
-    <value>Email</value>
+    <value>Surel</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
     <value>Tidak ada peran yang memiliki izin ini.</value>
@@ -55,7 +55,7 @@
     <value>Peran dengan Izin Ini</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Peran berikut telah diberikan izin ini.</value>
+    <value>Peran-peran berikut telah diberikan izin ini.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
     <value>Pengguna berikut memiliki izin ini melalui keanggotaan peran mereka.</value>

@@ -22,7 +22,7 @@
     <value>Sobre ManHours</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
-    <value>Sempre crie um fork pessoal antes de enviar solicitações de pull (PRs).</value>
+    <value>Sempre crie um fork pessoal antes de enviar pull requests (PRs).</value>
   </data>
   <data name="Anywhere" xml:space="preserve">
     <value>Em qualquer lugar</value>
@@ -91,7 +91,7 @@
     <value>Propriedade</value>
   </data>
   <data name="Pull Request" xml:space="preserve">
-    <value>Solicitação de Pull</value>
+    <value>Pull Request</value>
   </data>
   <data name="Recommended" xml:space="preserve">
     <value>Recomendado</value>

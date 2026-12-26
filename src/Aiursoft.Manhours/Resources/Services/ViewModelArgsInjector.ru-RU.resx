@@ -34,7 +34,7 @@
     <value>Аноним</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Фоновые задачи</value>
+    <value>Фоновые задания</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Неверный запрос</value>
@@ -127,7 +127,7 @@
     <value>Генератор бейджей учёта рабочего времени</value>
   </data>
   <data name="My Contributions" xml:space="preserve">
-    <value>Мои вклады</value>
+    <value>Мой вклад</value>
   </data>
   <data name="My Weekly Report" xml:space="preserve">
     <value>Мой еженедельный отчёт</value>

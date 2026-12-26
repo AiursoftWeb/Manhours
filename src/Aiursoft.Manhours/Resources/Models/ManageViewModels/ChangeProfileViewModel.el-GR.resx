@@ -22,7 +22,7 @@
     <value>Όνομα</value>
   </data>
   <data name="The name is required." xml:space="preserve">
-    <value>Το όνομα είναι υποχρεωτικό.</value>
+    <value>Το όνομα είναι απαραίτητο.</value>
   </data>
 
 </root>

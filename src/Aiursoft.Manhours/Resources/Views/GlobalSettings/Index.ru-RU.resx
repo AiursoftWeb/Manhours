@@ -25,7 +25,7 @@
     <value>Настроено</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
-    <value>Настроено — введите новое значение для замены</value>
+    <value>Настроено - введите новое значение для замены</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Описание</value>
@@ -43,7 +43,7 @@
     <value>Глобальные настройки</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Управление глобальными настройками приложения. Переопределения конфигурации доступны только для чтения.</value>
+    <value>Управление глобальными параметрами приложения. Переопределения конфигурации доступны только для чтения.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Не настроено</value>
@@ -64,7 +64,7 @@
     <value>Конфигурация системы</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>Это значение переопределено конфигурацией.</value>
+    <value>Этот параметр переопределяется конфигурацией.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Значение</value>

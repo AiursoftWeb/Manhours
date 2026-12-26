@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="All Permissions" xml:space="preserve">
-    <value>Todos los permisos</value>
+    <value>Todos los Permisos</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
-    <value>Asignado a roles</value>
+    <value>Asignado a Roles</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Descripción</value>
   </data>
   <data name="No users" xml:space="preserve">
-    <value>Sin usuarios</value>
+    <value>Ningún usuario</value>
   </data>
   <data name="Not assigned" xml:space="preserve">
     <value>No asignado</value>
   </data>
   <data name="Permission Name" xml:space="preserve">
-    <value>Nombre de permiso</value>
+    <value>Nombre del Permiso</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>Permisos</value>
@@ -43,7 +43,7 @@
     <value>Los permisos están definidos por la aplicación y no se pueden editar ni eliminar. Haga clic en un permiso para ver qué roles y usuarios lo tienen.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
-    <value>Usuarios con permiso</value>
+    <value>Usuarios con Permiso</value>
   </data>
   <data name="role(s)" xml:space="preserve">
     <value>rol(es)</value>

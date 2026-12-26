@@ -25,7 +25,7 @@
     <value>Natrag na popis uloga</value>
   </data>
   <data name="Delete this Role" xml:space="preserve">
-    <value>Izbriši ovu ulogu</value>
+    <value>Obriši ovu ulogu</value>
   </data>
   <data name="Edit this Role" xml:space="preserve">
     <value>Uredi ovu ulogu</value>
@@ -43,7 +43,7 @@
     <value>Ova uloga nema dodijeljena specifična dopuštenja.</value>
   </data>
   <data name="View" xml:space="preserve">
-    <value>Pregled</value>
+    <value>Prikaži</value>
   </data>
 
 </root>

@@ -88,7 +88,7 @@
     <value>Легко переключайтесь между поставщиками, такими как SQLite, MySQL, SQL Server, и используйте базу данных в памяти для тестирования.</value>
   </data>
   <data name="Enter the clone url of your git repository to generate a badge for your project." xml:space="preserve">
-    <value>Введите URL клона вашего git-репозитория, чтобы сгенерировать бейдж для вашего проекта.</value>
+    <value>Введите URL для клонирования вашего git-репозитория, чтобы сгенерировать бейдж для вашего проекта.</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>ЧАВО</value>

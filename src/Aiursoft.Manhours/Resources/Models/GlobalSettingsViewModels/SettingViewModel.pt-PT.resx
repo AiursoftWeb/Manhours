@@ -31,7 +31,7 @@
     <value>Descrição</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Está configurado</value>
+    <value>Está Configurado</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>É Substituído pela Configuração</value>
@@ -40,7 +40,7 @@
     <value>Chave</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Tamanho Máximo (MB)</value>
+    <value>Tamanho Máx. (MB)</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Nome</value>
@@ -49,7 +49,7 @@
     <value>Subpasta</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>O campo {0} é obrigatório.</value>
+    <value>O {0} é obrigatório.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Tipo</value>

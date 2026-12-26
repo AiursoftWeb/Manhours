@@ -46,7 +46,7 @@
     <value>Permite visualizar información y configuraciones a nivel del sistema.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
-    <value>Permite ver el panel de control de trabajos en segundo plano y gestionar los trabajos.</value>
+    <value>Permite ver el panel de control de trabajos en segundo plano y gestionar trabajos.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
     <value>Permite ver la lista de todos los permisos y sus asignaciones a roles y usuarios.</value>
@@ -85,7 +85,7 @@
     <value>Administrar la configuración global</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Leer permisos</value>
+    <value>Leer Permisos</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Leer Roles</value>

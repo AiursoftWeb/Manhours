@@ -79,7 +79,7 @@
     <value>總時數</value>
   </data>
   <data name="of" xml:space="preserve">
-    <value>的</value>
+    <value>，共</value>
   </data>
   <data name="repositories" xml:space="preserve">
     <value>儲存庫</value>

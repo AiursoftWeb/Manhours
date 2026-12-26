@@ -22,10 +22,10 @@
     <value>Ukończono o</value>
   </data>
   <data name="Error message" xml:space="preserve">
-    <value>Komunikat błędu</value>
+    <value>Komunikat o błędzie</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>ID zadania</value>
+    <value>Identyfikator zadania</value>
   </data>
   <data name="Job Name" xml:space="preserve">
     <value>Nazwa zadania</value>
@@ -34,7 +34,7 @@
     <value>Nazwa kolejki</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Zakolejkowany o</value>
+    <value>W kolejce od</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>Typ usługi</value>

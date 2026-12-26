@@ -22,16 +22,16 @@
     <value>रद्द</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>असफल</value>
+    <value>विफल</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>प्रतीक्षा</value>
+    <value>लंबित</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>प्रोसेसिंग</value>
+    <value>प्रसंस्करण</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>सफल</value>
+    <value>सफलता</value>
   </data>
 
 </root>

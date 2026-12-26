@@ -37,10 +37,10 @@
     <value>プロフィールを変更</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>危険な操作</value>
+    <value>危険ゾーン</value>
   </data>
   <data name="Delete your account" xml:space="preserve">
-    <value>アカウントを削除</value>
+    <value>アカウントを削除する</value>
   </data>
   <data name="Delete your account data" xml:space="preserve">
     <value>アカウントデータを削除する</value>

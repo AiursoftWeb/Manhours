@@ -49,7 +49,7 @@
     <value>允許檢視背景工作儀表板並管理工作。</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>允許檢視所有權限及其指派給角色和使用者的清單。</value>
+    <value>允許檢視所有權限及其分配給角色和使用者的清單。</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>允許檢視所有使用者的清單。</value>

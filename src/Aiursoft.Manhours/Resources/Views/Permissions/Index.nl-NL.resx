@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="All Permissions" xml:space="preserve">
-    <value>Alle rechten</value>
+    <value>Alle Machtigingen</value>
   </data>
   <data name="Assigned to Roles" xml:space="preserve">
     <value>Toegewezen aan rollen</value>
   </data>
   <data name="Description" xml:space="preserve">
-    <value>Beschrijving</value>
+    <value>Omschrijving</value>
   </data>
   <data name="No users" xml:space="preserve">
     <value>Geen gebruikers</value>
@@ -40,13 +40,13 @@
     <value>Machtigingen</value>
   </data>
   <data name="Permissions are defined by the application and cannot be edited or deleted. Click on a permission to see which roles and users have it." xml:space="preserve">
-    <value>Machtigingen worden gedefinieerd door de toepassing en kunnen niet worden bewerkt of verwijderd. Klik op een machtiging om te zien welke rollen en gebruikers erover beschikken.</value>
+    <value>Machtigingen worden gedefinieerd door de applicatie en kunnen niet worden bewerkt of verwijderd. Klik op een machtiging om te zien welke rollen en gebruikers deze hebben.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
-    <value>Gebruikers met machtiging</value>
+    <value>Gebruikers met toestemming</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>rol(en)</value>
+    <value>rol(len)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
     <value>gebruiker(s)</value>

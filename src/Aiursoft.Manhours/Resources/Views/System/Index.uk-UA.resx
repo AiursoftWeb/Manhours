@@ -34,7 +34,7 @@
     <value>Архітектура процесора</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Ядра ЦП</value>
+    <value>Ядра процесора</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Скасувати</value>

@@ -34,7 +34,7 @@
     <value>Slet kontodata</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>Denne handling vil permanent slette alle dine data fra vores servere. Dette inkluderer din profil, kommentarer, likes og favoritter. Denne handling kan ikke fortrydes.</value>
+    <value>Denne handling vil permanent slette alle dine data fra vores servere. Dette omfatter din profil, kommentarer, likes og favoritter. Denne handling kan ikke fortrydes.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
     <value>Ja, slet min konto</value>

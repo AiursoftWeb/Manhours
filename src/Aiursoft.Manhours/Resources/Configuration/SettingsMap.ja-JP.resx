@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>ユーザーがニックネームを調整できるようにする</value>
+    <value>ユーザーがニックネームを変更できるようにする</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>プロフィール管理ページでユーザーがニックネームを変更できるようにする。</value>
+    <value>プロフィール管理ページでユーザーがニックネームを調整できるようにする。</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>ブランド ホーム URL</value>
@@ -61,10 +61,10 @@
     <value>会社またはプロジェクトのブランド名。例: Aiursoft。</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>ナビゲーションバーおよびフッターに表示されるプロジェクトのロゴ。jpg、png、svg形式をサポート。</value>
+    <value>ナビゲーションバーとフッターに表示されるプロジェクトのロゴ。jpg、png、svg形式をサポート。</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>フロントエンドに表示されるプロジェクト名です。</value>
+    <value>フロントエンドに表示されるプロジェクト名</value>
   </data>
 
 </root>

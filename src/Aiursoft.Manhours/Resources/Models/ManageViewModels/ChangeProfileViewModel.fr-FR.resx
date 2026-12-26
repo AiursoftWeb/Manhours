@@ -22,7 +22,7 @@
     <value>Nom</value>
   </data>
   <data name="The name is required." xml:space="preserve">
-    <value>Le nom est requis.</value>
+    <value>Le nom est obligatoire.</value>
   </data>
 
 </root>

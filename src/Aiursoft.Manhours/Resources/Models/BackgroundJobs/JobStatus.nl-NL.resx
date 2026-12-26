@@ -25,13 +25,13 @@
     <value>Mislukt</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Wachten</value>
+    <value>In afwachting</value>
   </data>
   <data name="Processing" xml:space="preserve">
     <value>Verwerken</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Geslaagd</value>
+    <value>Succes</value>
   </data>
 
 </root>

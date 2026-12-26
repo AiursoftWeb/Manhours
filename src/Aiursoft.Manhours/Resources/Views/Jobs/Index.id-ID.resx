@@ -31,7 +31,7 @@
     <value>Dibatalkan</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Menciptakan pekerjaan uji di antrian yang berbeda (istirahat 15-30 detik, tingkat kegagalan 10%). Pekerjaan di antrian yang berbeda berjalan secara paralel.</value>
+    <value>Membuat pekerjaan uji di antrean yang berbeda (istirahat 15-30 detik, tingkat kegagalan 10%). Pekerjaan di antrean yang berbeda berjalan secara paralel.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Gagal</value>
@@ -49,10 +49,10 @@
     <value>Pantau dan kelola antrian pekerjaan latar belakang serta status eksekusinya.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Monitor dan kelola antrean pekerjaan latar belakang. Picu setiap pekerjaan terdaftar secara manual atau biarkan penjadwal menjalankannya secara otomatis.</value>
+    <value>Pantau dan kelola antrean pekerjaan latar belakang. Picu pekerjaan terdaftar apa pun secara manual atau biarkan penjadwal menjalankannya secara otomatis.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
-    <value>Tidak pernah dijalankan</value>
+    <value>Tidak pernah dieksekusi</value>
   </data>
   <data name="New Job A" xml:space="preserve">
     <value>Job Baru A</value>
@@ -61,22 +61,22 @@
     <value>Job Baru B</value>
   </data>
   <data name="No background jobs are registered. Add jobs using services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs." xml:space="preserve">
-    <value>Tidak ada latar belakang pekerjaan yang terdaftar. Tambahkan pekerjaan menggunakan services.AddBackgroundJob&lt;TJob&gt;() di Startup.cs.</value>
+    <value>Tidak ada tugas latar belakang yang terdaftar. Tambahkan tugas menggunakan services.AddBackgroundJob&lt;TJob&gt;() di Startup.cs.</value>
   </data>
   <data name="No jobs" xml:space="preserve">
     <value>Tidak ada pekerjaan</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
-    <value>Tidak ada pekerjaan yang berjalan dalam satu jam terakhir.</value>
+    <value>Tidak ada pekerjaan yang dijalankan dalam satu jam terakhir.</value>
   </data>
   <data name="Pending" xml:space="preserve">
     <value>Menunggu</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Sedang Diproses</value>
+    <value>Memproses</value>
   </data>
   <data name="Queue" xml:space="preserve">
-    <value>Antrian</value>
+    <value>Antrean</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>Nama Antrian</value>
@@ -85,7 +85,7 @@
     <value>Ditambahkan Pada</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Riwayat Eksekusi Terbaru</value>
+    <value>Riwayat Eksekusi Terkini</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>Pekerjaan Terdaftar</value>
@@ -97,7 +97,7 @@
     <value>Berhasil</value>
   </data>
   <data name="Trigger Now" xml:space="preserve">
-    <value>Picu Sekarang</value>
+    <value>Jalankan Sekarang</value>
   </data>
   <data name="last hour" xml:space="preserve">
     <value>jam terakhir</value>

@@ -79,7 +79,7 @@
     <value>Strona dyskusji</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
-    <value>Dockerowany do wdrożenia</value>
+    <value>Skonteneryzowany do wdrożenia</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Dynamiczny Pasek Nawigacyjny</value>

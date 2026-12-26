@@ -40,7 +40,7 @@
     <value>Consente l&apos;eliminazione permanente degli account utente.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
-    <value>Consente la visualizzazione e la modifica delle impostazioni globali dell&apos;applicazione.</value>
+    <value>Consente di visualizzare e modificare le impostazioni globali dell'applicazione.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Consente di visualizzare informazioni e impostazioni a livello di sistema.</value>
@@ -49,7 +49,7 @@
     <value>Consente di visualizzare il dashboard dei processi in background e di gestire i processi.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Consente di visualizzare l&apos;elenco di tutti i permessi e le relative assegnazioni a ruoli e utenti.</value>
+    <value>Consente di visualizzare l'elenco di tutti i permessi e la loro assegnazione a ruoli e utenti.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Consente di visualizzare l&apos;elenco di tutti gli utenti.</value>
@@ -85,7 +85,7 @@
     <value>Gestisci Impostazioni Globali</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Leggi Autorizzazioni</value>
+    <value>Leggere Permessi</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Leggere i ruoli</value>

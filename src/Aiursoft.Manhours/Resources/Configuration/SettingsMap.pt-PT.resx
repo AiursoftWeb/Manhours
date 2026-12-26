@@ -40,7 +40,7 @@
     <value>Apenas repositórios destes domínios serão persistidos na base de dados e participarão nas estatísticas. Separe múltiplos domínios com ponto e vírgula (;). Os repositórios de outros domínios ainda podem gerar badges, mas não serão armazenados. Padrão: github.com;gitlab.com</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>Logó do Projeto</value>
+    <value>Logotipo do Projeto</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Nome do Projeto</value>
@@ -64,7 +64,7 @@
     <value>O logótipo do projeto exibido na barra de navegação e no rodapé. Suporta jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>O nome do projeto apresentado na interface do utilizador.</value>
+    <value>O nome do projeto apresentado na interface de utilizador.</value>
   </data>
 
 </root>

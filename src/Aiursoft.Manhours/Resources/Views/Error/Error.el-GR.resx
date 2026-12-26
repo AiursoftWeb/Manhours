@@ -34,13 +34,13 @@
     <value>Σφάλμα.</value>
   </data>
   <data name="If you believe you should have access, please contact your system administrator. Or try signing out and signing in again." xml:space="preserve">
-    <value>Αν νομίζετε ότι θα πρέπει να έχετε πρόσβαση, παρακαλούμε επικοινωνήστε με τον διαχειριστή του συστήματος. Ή προσπαθήστε να αποσυνδεθείτε και να συνδεθείτε ξανά.</value>
+    <value>Αν νομίζετε ότι θα πρέπει να έχετε πρόσβαση, παρακαλούμε επικοινωνήστε με τον διαχειριστή του συστήματός σας. Ή προσπαθήστε να αποσυνδεθείτε και να συνδεθείτε ξανά.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
     <value>Παρακαλούμε ελέγξτε τη διεύθυνση URL και προσπαθήστε ξανά. Αν νομίζετε ότι πρόκειται για σφάλμα διακομιστή, παρακαλούμε επικοινωνήστε με την υποστήριξη.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Παρακαλώ ελέγξτε την αίτησή σας και προσπαθήστε ξανά. Αν νομίζετε ότι πρόκειται για σφάλμα διακομιστή, παρακαλώ επικοινωνήστε με την υποστήριξη.</value>
+    <value>Παρακαλούμε ελέγξτε την αίτησή σας και προσπαθήστε ξανά. Αν νομίζετε ότι πρόκειται για σφάλμα διακομιστή, παρακαλούμε επικοινωνήστε με την υποστήριξη.</value>
   </data>
   <data name="Please contact the administrator for help." xml:space="preserve">
     <value>Παρακαλώ επικοινωνήστε με τον διαχειριστή για βοήθεια.</value>
@@ -64,7 +64,7 @@
     <value>Συγγνώμη, κάτι πήγε στραβά κατά την επεξεργασία του αιτήματός σας.</value>
   </data>
   <data name="Your browser sent a request that this server could not understand." xml:space="preserve">
-    <value>Ο περιηγητής σας έστειλε αίτημα που αυτός ο διακομιστής δεν μπόρεσε να καταλάβει.</value>
+    <value>Ο περιηγητής σας έστειλε αίτημα που αυτός ο διακομιστής δεν μπόρεσε να κατανοήσει.</value>
   </data>
 
 </root>

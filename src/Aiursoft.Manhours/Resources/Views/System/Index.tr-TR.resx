@@ -43,13 +43,13 @@
     <value>Uygulama Yeniden Başlatmayı Onayla</value>
   </data>
   <data name="Created" xml:space="preserve">
-    <value>Oluşturulma Tarihi</value>
+    <value>Oluşturulma</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
     <value>Tehlike Bölgesi</value>
   </data>
   <data name="Database Migrations" xml:space="preserve">
-    <value>Veritabanı Göçleri</value>
+    <value>Veritabanı Migration'ları</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
     <value>Veritabanı Tablo Sayıları</value>
@@ -61,7 +61,7 @@
     <value>Docker Konteyneri</value>
   </data>
   <data name="Environment" xml:space="preserve">
-    <value>Çevre</value>
+    <value>Ortam</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
     <value>GC Belleği</value>
@@ -70,7 +70,7 @@
     <value>GC Modu</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>İşlemci Sayısı</value>
+    <value>Tanıtıcı (Handle) Sayısı</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Başlık</value>
@@ -94,7 +94,7 @@
     <value>Metod</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>Göç</value>
+    <value>Migration</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>Yol</value>
@@ -163,7 +163,7 @@
     <value>Bu, uygulamayı sorunsuz bir şekilde kapatacaktır. Bir işlem yöneticisinin uygulamayı yeniden başlatması beklenir.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>İş İpliği Sayısı</value>
+    <value>İş Parçacığı Sayısı</value>
   </data>
   <data name="Uptime" xml:space="preserve">
     <value>Çalışma Süresi</value>

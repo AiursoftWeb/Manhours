@@ -34,7 +34,7 @@
     <value>Kiến trúc CPU</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Số lõi CPU</value>
+    <value>Nhân CPU</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Hủy</value>
@@ -100,10 +100,10 @@
     <value>Đường dẫn</value>
   </data>
   <data name="Pending: {0}" xml:space="preserve">
-    <value>Đang chờ: {0}</value>
+    <value>Chờ xử lý: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
-    <value>Kiến trúc tiến trình</value>
+    <value>Kiến trúc quy trình</value>
   </data>
   <data name="Property" xml:space="preserve">
     <value>Thuộc tính</value>

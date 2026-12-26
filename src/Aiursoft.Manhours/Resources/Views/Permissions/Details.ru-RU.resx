@@ -25,22 +25,22 @@
     <value>Описание</value>
   </data>
   <data name="Display Name" xml:space="preserve">
-    <value>Имя для отображения</value>
+    <value>Отображаемое имя</value>
   </data>
   <data name="Email" xml:space="preserve">
-    <value>Почта</value>
+    <value>Электронная почта</value>
   </data>
   <data name="No roles have this permission." xml:space="preserve">
-    <value>Нет ролей, которым назначено это разрешение.</value>
+    <value>Ни одна роль не имеет этого разрешения.</value>
   </data>
   <data name="No users have this permission." xml:space="preserve">
-    <value>Пользователи не имеют этого разрешения.</value>
+    <value>Ни один пользователь не имеет этого разрешения.</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Сведения о разрешении</value>
+    <value>Детали разрешения</value>
   </data>
   <data name="Permission Information" xml:space="preserve">
-    <value>Сведения о разрешении</value>
+    <value>Информация о разрешении</value>
   </data>
   <data name="Permission Key" xml:space="preserve">
     <value>Ключ разрешения</value>
@@ -49,16 +49,16 @@
     <value>Название разрешения</value>
   </data>
   <data name="Role Name" xml:space="preserve">
-    <value>Имя роли</value>
+    <value>Название роли</value>
   </data>
   <data name="Roles with this Permission" xml:space="preserve">
     <value>Роли с этим разрешением</value>
   </data>
   <data name="The following roles have been granted this permission." xml:space="preserve">
-    <value>Следующие роли получили разрешение.</value>
+    <value>Следующим ролям было предоставлено это разрешение.</value>
   </data>
   <data name="The following users have this permission through their role memberships." xml:space="preserve">
-    <value>Следующие пользователи имеют это разрешение благодаря своим членствам в ролях.</value>
+    <value>Следующие пользователи имеют это разрешение благодаря членству в своих ролях.</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Имя пользователя</value>

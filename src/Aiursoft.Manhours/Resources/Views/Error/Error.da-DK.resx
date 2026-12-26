@@ -55,7 +55,7 @@
     <value>Beklager, du har ikke de nødvendige tilladelser til at få adgang til denne side.</value>
   </data>
   <data name="The page you are looking for might have been removed, had its name changed, or is temporarily unavailable." xml:space="preserve">
-    <value>Siden du leder efter, kan være blevet fjernet, have fået et nyt navn eller være midlertidigt utilgængelig.</value>
+    <value>Siden du leder efter, er måske blevet fjernet, har fået et nyt navn, eller er midlertidigt utilgængelig.</value>
   </data>
   <data name="Try again" xml:space="preserve">
     <value>Prøv igen</value>
@@ -64,7 +64,7 @@
     <value>Vi beklager, der opstod en fejl under behandlingen af din anmodning.</value>
   </data>
   <data name="Your browser sent a request that this server could not understand." xml:space="preserve">
-    <value>Din browser sendte en forespørgsel, som denne server ikke kunne forstå.</value>
+    <value>Din browser sendte en anmodning, som denne server ikke kunne forstå.</value>
   </data>
 
 </root>

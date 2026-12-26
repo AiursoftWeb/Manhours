@@ -34,7 +34,7 @@
     <value>Διαδρομή ρυθμίσεων</value>
   </data>
   <data name="Container Context" xml:space="preserve">
-    <value>Περιβάλλον δομής</value>
+    <value>Περιβάλλον Container</value>
   </data>
   <data name="Contribute" xml:space="preserve">
     <value>Συνεισφορά</value>
@@ -43,7 +43,7 @@
     <value>Διαδρομή δεδομένων</value>
   </data>
   <data name="Deploy" xml:space="preserve">
-    <value>Τοποθέτηση</value>
+    <value>Ανάπτυξη</value>
   </data>
   <data name="Development &amp; Manual Run" xml:space="preserve">
     <value>Ανάπτυξη &amp; Εκτέλεση με Χειροκίνητο Τρόπο</value>
@@ -70,13 +70,13 @@
     <value>Ζωντανή Προβολή</value>
   </data>
   <data name="ManHours is a tool to generate a badge for your repository. When skimming a                                new repository, you can see how much time went into creating it. Deploy this on your                                server, open ManHours in your browser, and generate badges for your projects                                instantly." xml:space="preserve">
-    <value>Το ManHours είναι ένα εργαλείο για τη δημιουργία ενός εικονικού σημείου για το αποθετήριό σας. Όταν αναζητάτε ένα νέο αποθετήριο, μπορείτε να δείτε πόσος χρόνος δαπανήθηκε για τη δημιουργία του. Τοποθετήστε το στο δικό σας διακομιστή, ανοίξτε το ManHours στον περιηγητή σας και δημιουργήστε εικονικά σημεία για τα αποθετήριά σας αμέσως.</value>
+    <value>Το ManHours είναι ένα εργαλείο για τη δημιουργία ενός σήματος για το αποθετήριό σας. Όταν περιηγείστε γρήγορα σε ένα νέο αποθετήριο, μπορείτε να δείτε πόσος χρόνος αφιερώθηκε στη δημιουργία του. Αναπτύξτε το στον διακομιστή σας, ανοίξτε το ManHours στο πρόγραμμα περιήγησής σας και δημιουργήστε σήματα για τα έργα σας άμεσα.</value>
   </data>
   <data name="Open the `.sln` file." xml:space="preserve">
     <value>Άνοιγμα του αρχείου `.sln`.</value>
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
-    <value>Ή με ένα προσαρμοσμένο θύρα:</value>
+    <value>Ή με μια προσαρμοσμένη θύρα:</value>
   </data>
   <data name="Ports" xml:space="preserve">
     <value>Θύρες</value>
@@ -133,7 +133,7 @@
     <value>Ενδιαφερόμαστε για τα σχόλιά σας! Μπορείτε να υποβάλετε μια πρόταση ή αίτημα για νέα χαρακτηριστικά μέσω του συστήματος ελέγχου προβλημάτων.</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
-    <value>και το προεπιλεγμένο κωδικός είναι:</value>
+    <value>και ο προεπιλεγμένος κωδικός είναι:</value>
   </data>
 
 </root>

@@ -85,7 +85,7 @@
     <value>Динамічна навігаційна панель</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Легко перемикайтеся між провайдерами, такими як SQLite, MySQL, SQL Server, та базою даних у пам'яті для тестування.</value>
+    <value>Легко перемикайтеся між провайдерами, такими як SQLite, MySQL, SQL Server, та базою даних у пам&apos;яті для тестування.</value>
   </data>
   <data name="Enter the clone url of your git repository to generate a badge for your project." xml:space="preserve">
     <value>Введіть URL-адресу клону вашого git-репозиторію, щоб створити бейдж для вашого проекту.</value>
